@@ -1,0 +1,17 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== Zombicide Godot 4.7.2 Headless Test Suite (Step 1) ===
+PASS: 1. SaveCodec builds valid SHA-256 envelope
+PASS: 2. SaveCodec rejects tampered payload (CHECKSUM_MISMATCH)
+PASS: 3. SaveCodec atomic write + .bak rotation + corrupted primary recovery
+PASS: 4. Deterministic RNG seed & state replay produces identical dice rolls
+PASS: 5. Pass-and-play player ownership & undo ring cap (max 10)
+PASS: 6. Data version stamp loaded from converted data_version.json
+PASS: 7. PolygonMath 0/90/180/270 rotation & point-in-polygon WITH HOLES
+PASS: 8. Manifests verify P1 real assets (BP 18 tiles/54 spawn, S1 18 tiles/42 spawn, zero filename guessing)
+PASS: 9. PackComposer deck obeys count_total, isolates packs, and EXCLUDES King's Mace
+PASS: 10. PackComposer preflight reports uncertain/null tokens and blocks unsupported packs
+PASS: 11. Mission open save & cold-restart recovery round-trip (fan_bp_q0)
+PASS: 12. Offline purity: zero HTTP/WebSocket/network calls in scripts/
+--------------------------------------------------
+RESULT: 12 passed, 0 failed

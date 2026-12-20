@@ -13,6 +13,10 @@ var graph: MovementGraph = null
 var active_survivor_zone: String = ""
 var reachable_zones: Dictionary = {} # zone_id -> {"apCost": int, "path": Array[String]}
 var pending_dest_zone: String = ""
+var is_2p_mode: bool = false
+var active_player_id: String = "p1"
+var active_survivor_index: int = 0
+var survivor_owners: Array[String] = ["p1", "p1", "p2", "p2"]
 
 var _tile_textures: Dictionary = {}
 var _tile_zones: Dictionary = {}
@@ -102,6 +106,18 @@ func set_movement_preview(p_reachable: Dictionary, p_pending_dest: String = "") 
 	reachable_zones = p_reachable
 	pending_dest_zone = p_pending_dest
 	queue_redraw()
+
+
+func set_2p_ownership(p_is_2p: bool, p_active_pid: String, p_owners: Array[String], p_active_idx: int = 0) -> void:
+	is_2p_mode = p_is_2p
+	active_player_id = p_active_pid
+	survivor_owners = p_owners.duplicate()
+	active_survivor_index = p_active_idx
+	queue_redraw()
+
+
+func get_loaded_survivors() -> Array[Dictionary]:
+	return _survivor_textures
 
 
 func _gui_input(event: InputEvent) -> void:
@@ -290,29 +306,53 @@ func _draw() -> void:
 			draw_arc(world_pt, icon_sz * 0.62, 0.0, TAU, 18, badge_col, 2.0, true)
 			draw_string(ThemeDB.fallback_font, world_pt + Vector2(icon_sz * 0.32, -icon_sz * 0.32), "NULL" if is_null_zone else "?", HORIZONTAL_ALIGNMENT_LEFT, -1, 10, badge_col)
 
-	# 6. Draw real survivor standees in non-overlapping 2x2 grid + clear ACTIVE halo & count badge
+	# 6. Draw real survivor standees in non-overlapping 2x2 grid + clear ACTIVE halo & P1/P2 multi-cue badges
 	var standee_h := clampf(50.0 * sc, 34.0, 64.0)
 	var start_pos := _world_to_screen(graph.zones[active_survivor_zone]["worldCentroid"], tf) if graph.zones.has(active_survivor_zone) else orig + Vector2(TILE_PX * 0.5, TILE_PX * 0.5) * sc
 	var grid_offsets: Array[Vector2] = [
-		Vector2(-standee_h * 0.48, -standee_h * 0.22),
-		Vector2(standee_h * 0.48, -standee_h * 0.22),
-		Vector2(-standee_h * 0.48, standee_h * 0.36),
-		Vector2(standee_h * 0.48, standee_h * 0.36),
+		Vector2(-standee_h * 0.52, -standee_h * 0.24),
+		Vector2(standee_h * 0.52, -standee_h * 0.24),
+		Vector2(-standee_h * 0.52, standee_h * 0.40),
+		Vector2(standee_h * 0.52, standee_h * 0.40),
 	]
 	for i in range(_survivor_textures.size()):
 		var tex: Texture2D = _survivor_textures[i]["tex"]
 		var aspect := float(tex.get_width()) / maxf(1.0, float(tex.get_height()))
 		var sz := Vector2(standee_h * aspect, standee_h)
 		var pos: Vector2 = start_pos + grid_offsets[i % grid_offsets.size()]
-		# Active survivor (#0) gets clear gold halo + [ACT] text tag (never color-only!)
-		if i == 0:
-			draw_circle(pos + Vector2(0, 2), standee_h * 0.38, Color(0.98, 0.84, 0.20, 0.32))
-			draw_arc(pos + Vector2(0, 2), standee_h * 0.38, 0.0, TAU, 24, Color(1.0, 0.88, 0.25, 0.98), 2.5, true)
-		draw_texture_rect(tex, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.78), sz), false)
-		if i == 0:
-			var tag_rect := Rect2(pos + Vector2(-18, 6), Vector2(36, 14))
-			draw_rect(tag_rect, Color(0.98, 0.84, 0.20, 0.95), true)
-			draw_string(ThemeDB.fallback_font, pos + Vector2(-14, 17), "ACT", HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(0.05, 0.07, 0.1, 1))
+		var is_active: bool = (i == active_survivor_index) if is_2p_mode else (i == 0)
+
+		if is_2p_mode:
+			var owner_id: String = survivor_owners[i] if i < survivor_owners.size() else "p1"
+			var owner_col: Color = Color(0.22, 0.74, 0.97, 1.0) if owner_id == "p1" else Color(0.96, 0.45, 0.71, 1.0)
+			var badge_txt: String = "P1" if owner_id == "p1" else "P2"
+			var is_mine: bool = (owner_id == active_player_id)
+			var tint: Color = Color(1.0, 1.0, 1.0, 1.0) if is_mine else Color(0.75, 0.78, 0.85, 0.72)
+
+			# Owner ring (color cue) + active gold halo
+			if is_active:
+				draw_circle(pos + Vector2(0, 2), standee_h * 0.42, Color(0.98, 0.84, 0.20, 0.34))
+				draw_arc(pos + Vector2(0, 2), standee_h * 0.42, 0.0, TAU, 24, Color(1.0, 0.88, 0.25, 0.98), 2.8, true)
+			draw_arc(pos + Vector2(0, 2), standee_h * 0.35, 0.0, TAU, 24, owner_col, 2.2, true)
+			draw_texture_rect(tex, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.78), sz), false, tint)
+
+			# Explicit P1/P2 text badge (plus ACT on active standee — NEVER color-only!)
+			var lbl: String = (badge_txt + " ACT") if is_active else badge_txt
+			var bw: float = 48.0 if is_active else 26.0
+			var tag_rect := Rect2(pos + Vector2(-bw * 0.5, 6), Vector2(bw, 15))
+			draw_rect(tag_rect, owner_col, true)
+			draw_rect(tag_rect, Color(1.0, 0.92, 0.35, 1.0) if is_active else Color(0.05, 0.07, 0.10, 0.9), false, 1.4)
+			draw_string(ThemeDB.fallback_font, tag_rect.position + Vector2(4, 12), lbl, HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(0.04, 0.06, 0.09, 1.0))
+		else:
+			# 1P Solo mode: exact Step 5 rendering preserved
+			if is_active:
+				draw_circle(pos + Vector2(0, 2), standee_h * 0.38, Color(0.98, 0.84, 0.20, 0.32))
+				draw_arc(pos + Vector2(0, 2), standee_h * 0.38, 0.0, TAU, 24, Color(1.0, 0.88, 0.25, 0.98), 2.5, true)
+			draw_texture_rect(tex, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.78), sz), false)
+			if is_active:
+				var tag_rect := Rect2(pos + Vector2(-18, 6), Vector2(36, 14))
+				draw_rect(tag_rect, Color(0.98, 0.84, 0.20, 0.95), true)
+				draw_string(ThemeDB.fallback_font, pos + Vector2(-14, 17), "ACT", HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(0.05, 0.07, 0.1, 1))
 
 	if _survivor_textures.size() > 1:
 		var cnt_rect := Rect2(start_pos + Vector2(standee_h * 0.62, -standee_h * 0.65), Vector2(30, 16))

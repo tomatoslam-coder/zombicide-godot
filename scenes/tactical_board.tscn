@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=8 format=3]
 
 [ext_resource type="Script" path="res://scripts/ui/tactical_board.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/ui/board_canvas.gd" id="2"]
@@ -50,6 +50,38 @@ content_margin_left = 12.0
 content_margin_top = 10.0
 content_margin_right = 12.0
 content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_assign"]
+bg_color = Color(0.07, 0.10, 0.16, 0.99)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.22, 0.74, 0.97, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+content_margin_left = 18.0
+content_margin_top = 16.0
+content_margin_right = 18.0
+content_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_handoff"]
+bg_color = Color(0.05, 0.08, 0.13, 0.99)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.96, 0.45, 0.71, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+content_margin_left = 28.0
+content_margin_top = 24.0
+content_margin_right = 28.0
+content_margin_bottom = 24.0
 
 [node name="TacticalBoard" type="Control"]
 layout_mode = 3
@@ -103,6 +135,20 @@ layout_mode = 2
 theme_override_colors/font_color = Color(0.98, 0.85, 0.25, 1)
 theme_override_font_sizes/font_size = 12
 text = "ACT: Ann (AP 3/3) | BLUE XP:0"
+
+[node name="BtnAssign2P" type="Button" parent="SafeMargin/RootVBox/TopBar"]
+visible = false
+custom_minimum_size = Vector2(72, 30)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "2P Split"
+
+[node name="BtnEndTurn" type="Button" parent="SafeMargin/RootVBox/TopBar"]
+visible = false
+custom_minimum_size = Vector2(76, 30)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "End Turn"
 
 [node name="BtnUndo" type="Button" parent="SafeMargin/RootVBox/TopBar"]
 custom_minimum_size = Vector2(56, 30)
@@ -288,3 +334,115 @@ layout_mode = 2
 size_flags_vertical = 3
 expand_mode = 1
 stretch_mode = 5
+
+[node name="Assign2POverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.06, 0.90)
+
+[node name="CenterBox" type="CenterContainer" parent="Assign2POverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="AssignPanel" type="PanelContainer" parent="Assign2POverlay/CenterBox"]
+custom_minimum_size = Vector2(560, 380)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_assign")
+
+[node name="VBox" type="VBoxContainer" parent="Assign2POverlay/CenterBox/AssignPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LblAssignTitle" type="Label" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.98, 1.0, 1)
+theme_override_font_sizes/font_size = 20
+text = "2P PASS-AND-PLAY — ASSIGN SURVIVORS"
+
+[node name="LblAssignSub" type="Label" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68, 0.80, 0.92, 1)
+theme_override_font_sizes/font_size = 13
+text = "Arbitrary split (min 1 per player) | Hands: Public (Co-op) | Kid Mode: OFF"
+
+[node name="RowsVBox" type="VBoxContainer" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="LblAssignStatus" type="Label" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.35, 0.92, 0.62, 1)
+theme_override_font_sizes/font_size = 14
+text = "[P1] Player 1: 2 | [P2] Player 2: 2 — Ready"
+
+[node name="BtnStart2P" type="Button" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Start 2P Match (Save Assignment)"
+
+[node name="HandoffGateOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.04, 0.08, 0.96)
+
+[node name="CenterBox" type="CenterContainer" parent="HandoffGateOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GatePanel" type="PanelContainer" parent="HandoffGateOverlay/CenterBox"]
+custom_minimum_size = Vector2(600, 320)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_handoff")
+
+[node name="VBox" type="VBoxContainer" parent="HandoffGateOverlay/CenterBox/GatePanel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="LblGateBadge" type="Label" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.45, 0.71, 1)
+theme_override_font_sizes/font_size = 18
+text = "HANDOFF GATE — BOARD & ACTIONS LOCKED"
+horizontal_alignment = 1
+
+[node name="LblGateTitle" type="Label" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "PASS DEVICE TO: [P2] Player 2"
+horizontal_alignment = 1
+
+[node name="LblGateSub" type="Label" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.84, 0.94, 1)
+theme_override_font_sizes/font_size = 14
+text = "Map & buttons are locked to prevent accidental taps while passing the iPad.\nUndo boundary: current player's current turn only (no cross-handoff undo)."
+horizontal_alignment = 1
+
+[node name="BtnGateStart" type="Button" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "TAP TO START [P2] PLAYER 2 TURN"
+
