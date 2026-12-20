@@ -452,7 +452,7 @@ func evaluate_step(from_id: String, to_id: String, actor_type: String = "SURVIVO
 
 	# Layer 1: connection
 	var conn: String = e["connection"]
-	if conn == "THICK_WALL" or z_to["isThickWall"]:
+	if conn == "THICK_WALL" or bool(z_to.get("isThickWall", false)):
 		return {"passable": false, "apCost": -1, "reason": "THICK_WALL"}
 	if conn == "WALL":
 		return {"passable": false, "apCost": -1, "reason": "WALL"}
@@ -478,14 +478,16 @@ func evaluate_step(from_id: String, to_id: String, actor_type: String = "SURVIVO
 	var triggers_hedge_check := false
 
 	# Waterhole Bank / Ledge rules (per segment)
-	if z_from["isWater"] and z_to["isWater"]:
+	var from_water := bool(z_from.get("isWater", false))
+	var to_water := bool(z_to.get("isWater", false))
+	if from_water and to_water:
 		# Water -> Water: survivor +1 extra AP (total 2)
 		if actor_type == "SURVIVOR":
 			ap_cost += 1
-	elif (not z_from["isWater"]) and z_to["isWater"]:
+	elif (not from_water) and to_water:
 		# Entering water: Bank or Ledge both +0 extra AP
 		pass
-	elif z_from["isWater"] and (not z_to["isWater"]):
+	elif from_water and (not to_water):
 		# Exiting water: Bank +0; Ledge +1 for survivor, IMPASSABLE for zombies
 		if border == "LEDGE":
 			if actor_type != "SURVIVOR":
@@ -505,7 +507,7 @@ func evaluate_step(from_id: String, to_id: String, actor_type: String = "SURVIVO
 	return {
 		"passable": true,
 		"apCost": ap_cost,
-		"canStopAtDest": bool(z_to["canStop"]),
+		"canStopAtDest": bool(z_to.get("canStop", true)),
 		"triggersHedgeCheck": triggers_hedge_check,
 		"edgeIdx": edge_idx,
 		"connection": conn,

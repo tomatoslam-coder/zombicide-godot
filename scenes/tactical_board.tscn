@@ -116,16 +116,19 @@ theme_override_font_sizes/font_size = 14
 text = "Menu"
 
 [node name="LblMission" type="Label" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
+custom_minimum_size = Vector2(120, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
 text = "S1 Tutorial"
+clip_text = true
 
 [node name="LblPhase" type="Label" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.98, 0.86, 0.28, 1)
-theme_override_font_sizes/font_size = 15
+theme_override_font_sizes/font_size = 14
 text = "T1 PLAYER | Amy AP 3/3 | Spawn: 42"
+clip_text = true
 
 [node name="BtnZoomOut" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
 custom_minimum_size = Vector2(36, 32)
@@ -203,6 +206,7 @@ size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.88, 0.96, 0.92, 1)
 theme_override_font_sizes/font_size = 14
 text = "開局準備就緒"
+clip_text = true
 
 [node name="BtnCancelAction" type="Button" parent="SafeMargin/HudVBox/FeedbackPanel/FeedbackBar"]
 visible = false

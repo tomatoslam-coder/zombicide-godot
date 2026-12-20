@@ -116,8 +116,10 @@ func set_movement_preview(p_reachable: Dictionary, p_pending_dest: String = "") 
 	queue_redraw()
 
 
-func set_door_highlights(p_doors: Array[Dictionary]) -> void:
-	highlight_doors = p_doors
+func set_door_highlights(p_doors: Array) -> void:
+	highlight_doors.clear()
+	for d in p_doors:
+		highlight_doors.append(d)
 	queue_redraw()
 
 

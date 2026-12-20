@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== Zombicide Godot 4.7.2 Step 5 Full Match, Combat & Save Test Suite ===
+PASS: S5-1. Weapon JSON validation rejects null stats & unsupported Vault/Magic/Familiar/Companion/Guard
+PASS: S5-2. Melee/Ranged range min-max, dual wield 2x dice, reload, noise & individual diceRolls
+PASS: S5-3. Friendly fire (BP ON_MISS + armor vs S1 PRIORITY_FIRST) & official targeting priority
+PASS: S5-4. Search restrictions (searchable/no-zombies/1-per-turn) & Aaahh!! ambush instant Walker spawn
+PASS: S5-5. 8-slot BP inventory (2 HAND + 1 BODY + 5 BAG) swap/equip & same-zone Trade (1 AP)
+PASS: S5-6. XP & Danger Level (BLUE->YELLOW->ORANGE->RED) + Yellow +1 Action + Orange skill choice + unimplemented tag
+PASS: S5-7. Undo Ring (max 10 steps) restores exact state (zone/AP/deck/XP) & syncs atomic save
+ERROR: Parse JSON failed. Error at line 0: Expected key
+   at: parse_string (core/io/json.cpp:629)
+   GDScript backtrace (most recent call first):
+       [0] _try_read_and_verify (res://scripts/core/save_codec.gd:137)
+       [1] load_with_backup_fallback (res://scripts/core/save_codec.gd:101)
+       [2] _test_corrupt_save_recovery (res://tests/run_step5_tests.gd:228)
+       [3] _run_test (res://tests/run_step5_tests.gd:28)
+       [4] _init (res://tests/run_step5_tests.gd:19)
+PASS: S5-8. Corrupted save mid-write recovers cleanly from .bak with warning flag (no silent reset)
+  --- BP QUEST 1 (BIG GAME HUNTING) PLAYTHROUGH LOG ---
+  T1 START: Big Game Hunting (6 survivors at 2R_z_s5)
+  T1 MOVE: Ann 2R_z_s5 -> 2R_z_s4 (-1 AP)
+  Ann +5 XP -> 5 (BLUE)
+  T1 COMBAT: rolls=[2, 4, 6] killed=abomination (+5 XP)
+  T1 CRASH-RELOAD OK: resumed at SpawnIndex=1, card1=fan_bp_spawn_042 preserved, XP=5
+  T2 OBJECTIVES: collected 7/7 + Abomination killed
+  --- FINAL STATUS: VICTORY (T2, Danger=BLUE) ---
+PASS: S5-9. Complete BP Quest 1 (Big Game Hunting) start-to-finish playthrough + mid-match kill/reload parity
+--------------------------------------------------
+STEP 5 RESULT: 9 passed, 0 failed

@@ -228,7 +228,7 @@ func _init_or_resume_match(pack_id: String, mission_id: String) -> void:
 	var gear_parts: Array[String] = []
 	for g in GameState.current_state.get("startingEquipmentLog", []):
 		gear_parts.append("%s=%s" % [str(g["survivorName"]), _item_display_name(str(g["itemId"]))])
-	var sp_rem: int = GameState.current_state["spawnState"]["drawPile"].size()
+	var sp_rem: int = GameState.current_state["spawnState"]["deck"].size()
 	_set_feedback("開局初始裝備: %s | Spawn牌組: %d張 (未抽)" % [", ".join(gear_parts.slice(0, 4)), sp_rem])
 	_refresh_all_ui()
 
@@ -246,8 +246,8 @@ func _refresh_all_ui() -> void:
 	var is_2p := (str(st.get("mode", "SOLO")) == "PASS_AND_PLAY")
 	var phase := str(st.get("phase", "PLAYER"))
 	var surv := MatchEngine.get_active_survivor(st)
-	var sp_rem: int = st.get("spawnState", {}).get("drawPile", []).size()
-	var sp_dis: int = st.get("spawnState", {}).get("discardPile", []).size()
+	var sp_rem: int = st.get("spawnState", {}).get("deck", []).size()
+	var sp_dis: int = st.get("spawnState", {}).get("discard", []).size()
 	var turn_n: int = int(st.get("turn", 1))
 
 	btn_assign_2p.visible = is_2p
@@ -610,8 +610,8 @@ func _run_and_show_spawn_phase() -> void:
 	var sres := MatchEngine.execute_spawn_phase(st, _graph, _spawn_by_id)
 	SaveManager.save_now(st)
 	_refresh_all_ui()
-	var sp_rem: int = st["spawnState"]["drawPile"].size()
-	var sp_dis: int = st["spawnState"]["discardPile"].size()
+	var sp_rem: int = st["spawnState"]["deck"].size()
+	var sp_dis: int = st["spawnState"]["discard"].size()
 	var lines: Array[String] = ["Spawn 階段執行完成（剩餘牌組 %d 張 / 棄牌堆 %d 張）：" % [sp_rem, sp_dis]]
 	var card_tex: Texture2D = null
 	for ev in sres.get("events", []):
@@ -741,23 +741,26 @@ func _open_organize_overlay() -> void:
 		row1.add_child(btn)
 	org_list.add_child(row1)
 
-	# Same-zone trade targets
-	var mates_row := HBoxContainer.new()
-	mates_row.add_theme_constant_override("separation", 8)
+	# Same-zone trade targets (wrapped in 3-column grid so 6-survivor teams fit cleanly on 844x390!)
+	var mates_grid := GridContainer.new()
+	mates_grid.columns = 3
+	mates_grid.add_theme_constant_override("h_separation", 8)
+	mates_grid.add_theme_constant_override("v_separation", 6)
 	var survs: Array = st["survivors"]
 	for i in range(survs.size()):
 		if i == act_idx or bool(survs[i].get("eliminated", false)):
 			continue
 		if str(survs[i]["zoneId"]) == str(s["zoneId"]):
 			var tbtn := Button.new()
-			tbtn.custom_minimum_size = Vector2(180, 44)
+			tbtn.custom_minimum_size = Vector2(180, 42)
+			tbtn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 			tbtn.add_theme_font_size_override("font_size", 14)
 			var td := PassAndPlay.describe_trade_confirmation(st, act_idx, i, _item_display_name(str(s["slots"]["hand1"])))
 			tbtn.text = "俾 Hand1 予 %s (1 AP)" % str(survs[i]["name"])
 			tbtn.pressed.connect(_on_trade_hand1.bind(i, str(td.get("prompt", ""))))
-			mates_row.add_child(tbtn)
-	if mates_row.get_child_count() > 0:
-		org_list.add_child(mates_row)
+			mates_grid.add_child(tbtn)
+	if mates_grid.get_child_count() > 0:
+		org_list.add_child(mates_grid)
 	organize_overlay.visible = true
 
 

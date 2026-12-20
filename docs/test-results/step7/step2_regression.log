@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== Zombicide Godot 4.7.2 Step 2 Movement Graph Test Suite ===
+PASS: S2-1. Sealed building blocks entry (NO wall clipping) & rejects open_door without door token
+PASS: S2-2. Door token -> DOOR_CLOSED -> open_door triggers per_room spawn -> enterable
+PASS: S2-3. Green PASSAGE openly connects separate rooms & per_room spawn counts all connected rooms
+PASS: S2-4. THICK_WALL (real cls_s2 10P) blocks entry, LOS, spawn, and cannot be opened by door token
+PASS: S2-5. BARBED_WIRE (real cls_s2 1P) shootable/LOS-open, zombie pile-up, Abomination destroys
+PASS: S2-6. SECURITY zone (real cls_s2 10P) pass-through only (cannot stop/spawn/search); gate spot not a zone
+PASS: S2-7. HEDGE (real fan_gh 12V) vs BARRIER: opposite LOS/movement & unseen 1d6 Orc Walker roll
+PASS: S2-8. WATERHOLE Bank/Ledge (real fan_gh 12R): asymmetric costs, zombie trapped on Ledge, wall first
+PASS: S2-9. Wulfsburg Tower & Rampart (real fan_wb 10R/10V/11R/11V): searchable 1/1/2/1 & elevated LOS
+PASS: S2-10. Cross-tile stitching & rotation (real fan_bp_q0 9R+4V) + Dijkstra AP highlight accuracy
+--------------------------------------------------
+STEP 2 RESULT: 10 passed, 0 failed
