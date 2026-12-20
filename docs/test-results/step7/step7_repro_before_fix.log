@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== STEP 7 RED-FIRST REPRODUCTION (BEFORE FIX) ===
+[FAIL-RED] R1: board_canvas.gd defaults _show_zones = true (draws cyan/orange boxes over clean map)
+[FAIL-RED] R2: tactical_board.gd NEVER calls MatchEngine.create_new_match (fake UI state -> 4 survivors move together)
+[FAIL-RED] R3: tactical_board.gd pre-loads first equipment (Bag of Rice/Apples) & Spawn Card #01 on mission open
+[FAIL-RED] R4: MovementGraph.compute_reachable ignores zombies (missing +1 AP/zombie leaving cost & stop-on-entry)
+[PASS] R5: Friendly fire deals full weapon damage (2)
+[FAIL-RED] R6: MatchEngine.check_match_end triggers DEFEAT on 1 dead survivor (got=DEFEAT)
+[FAIL-RED] R7: MatchEngine missing action_open_door & rulebook starting equipment dealing
+=== REPRO SUMMARY: 1 PASS / 6 FAIL-RED ===

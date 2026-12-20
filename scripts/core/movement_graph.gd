@@ -332,7 +332,8 @@ func place_door_token_near(world_pt: Vector2, color: String = "neutral") -> int:
 
 ## Opens a DOOR_CLOSED edge. Rejects WALL (no door token) and THICK_WALL.
 ## Returns rooms to spawn (per_room rule: all building zones connected via PASSAGE) before entry!
-func open_door(edge_idx: int) -> Dictionary:
+## Tracks opened_buildings so opening a 2nd door into an already-opened building NEVER re-spawns.
+func open_door(edge_idx: int, opened_buildings: Dictionary = {}, from_zone_id: String = "") -> Dictionary:
 	if edge_idx < 0 or edge_idx >= edges.size():
 		return {"ok": false, "reason": "INVALID_EDGE"}
 	var e: Dictionary = edges[edge_idx]
@@ -341,22 +342,68 @@ func open_door(edge_idx: int) -> Dictionary:
 	if e["connection"] == "WALL":
 		return {"ok": false, "reason": "NO_DOOR_TOKEN_SEALED_BUILDING"}
 	if e["connection"] == "DOOR_OPEN":
-		return {"ok": true, "alreadyOpen": true, "spawnRooms": []}
+		return {"ok": true, "alreadyOpen": true, "spawnRooms": [], "mustSpawnBeforeEntry": false}
 	if e["connection"] != "DOOR_CLOSED":
 		return {"ok": false, "reason": "NOT_A_DOOR"}
 
 	e["connection"] = "DOOR_OPEN"
 	var spawn_rooms: Array[String] = []
+	var newly_opened_keys: Array[String] = []
 	var seen := {}
 	for endpoint in [e["a"], e["b"]]:
+		# If survivor is opening a door from inside an already-occupied building, do not re-spawn their own side
+		if not from_zone_id.is_empty() and str(endpoint) == from_zone_id:
+			continue
 		if zones[endpoint]["type"] == "BUILDING":
 			var cluster := get_building_rooms_via_passage(endpoint)
+			var bkey: String = "|".join(cluster)
+			if opened_buildings.has(bkey):
+				continue
+			opened_buildings[bkey] = true
+			newly_opened_keys.append(bkey)
 			for r in cluster:
 				if not seen.has(r) and zones[r]["canSpawn"]:
 					seen[r] = true
 					spawn_rooms.append(r)
 	spawn_rooms.sort()
-	return {"ok": true, "alreadyOpen": false, "spawnRooms": spawn_rooms, "mustSpawnBeforeEntry": not spawn_rooms.is_empty()}
+	return {
+		"ok": true,
+		"alreadyOpen": false,
+		"spawnRooms": spawn_rooms,
+		"newlyOpenedBuildings": newly_opened_keys,
+		"mustSpawnBeforeEntry": not spawn_rooms.is_empty(),
+	}
+
+
+func get_adjacent_closed_doors(zone_id: String) -> Array[Dictionary]:
+	var res: Array[Dictionary] = []
+	for idx in adj.get(zone_id, []):
+		var e: Dictionary = edges[idx]
+		if e["connection"] == "DOOR_CLOSED":
+			var other: String = e["b"] if e["a"] == zone_id else e["a"]
+			res.append({
+				"edgeIdx": int(idx),
+				"otherZoneId": other,
+				"doorColor": str(e.get("doorColor", "neutral")),
+				"midpointWorld": e["midpointWorld"],
+			})
+	return res
+
+
+func serialize_door_states() -> Dictionary:
+	var out: Dictionary = {}
+	for i in range(edges.size()):
+		var conn: String = str(edges[i]["connection"])
+		if conn == "DOOR_CLOSED" or conn == "DOOR_OPEN":
+			out[str(i)] = conn
+	return out
+
+
+func restore_door_states(door_states: Dictionary) -> void:
+	for k in door_states:
+		var idx: int = int(k)
+		if idx >= 0 and idx < edges.size():
+			edges[idx]["connection"] = str(door_states[k])
 
 
 func get_building_rooms_via_passage(start_zone_id: String) -> Array[String]:
@@ -522,7 +569,15 @@ func has_tower_elevated_los(from_id: String, over_building_id: String, target_id
 
 ## Dijkstra reachable zones with exact AP cost & shortest path.
 ## Respects SECURITY zone (can pass through, CANNOT stop!).
-func compute_reachable(start_id: String, ap_budget: int, actor_type: String = "SURVIVOR") -> Dictionary:
+## Official S1/BP Rulebook:
+## - Leaving a zone with Z zombies costs +Z extra AP (1 + Z per step).
+## - Entering a zone containing >= 1 zombie terminates movement (cannot continue through it).
+func compute_reachable(
+	start_id: String,
+	ap_budget: int,
+	actor_type: String = "SURVIVOR",
+	zombie_counts: Dictionary = {}
+) -> Dictionary:
 	if not zones.has(start_id):
 		return {}
 	var dist := {start_id: 0}
@@ -539,13 +594,19 @@ func compute_reachable(start_id: String, ap_budget: int, actor_type: String = "S
 		queue.remove_at(best_i)
 		var cur_cost: int = dist[cur]
 
+		# Rulebook: entering a zone with zombies ends movement (unless cur == start_id)
+		if actor_type == "SURVIVOR" and cur != start_id and int(zombie_counts.get(cur, 0)) > 0:
+			continue
+
+		var leave_extra: int = int(zombie_counts.get(cur, 0)) if actor_type == "SURVIVOR" else 0
+
 		for idx in adj.get(cur, []):
 			var e: Dictionary = edges[idx]
 			var nxt: String = e["b"] if e["a"] == cur else e["a"]
 			var step := evaluate_step(cur, nxt, actor_type)
 			if not step["passable"]:
 				continue
-			var ncost := cur_cost + int(step["apCost"])
+			var ncost := cur_cost + int(step["apCost"]) + leave_extra
 			if ncost > ap_budget:
 				continue
 			if (not dist.has(nxt)) or ncost < int(dist[nxt]):
@@ -565,7 +626,11 @@ func compute_reachable(start_id: String, ap_budget: int, actor_type: String = "S
 			path.push_front(p)
 			p = str(prev[p])
 		path.push_front(start_id)
-		result[zid] = {"apCost": int(dist[zid]), "path": path}
+		result[zid] = {
+			"apCost": int(dist[zid]),
+			"path": path,
+			"stopsOnZombie": int(zombie_counts.get(zid, 0)) > 0,
+		}
 	return result
 
 

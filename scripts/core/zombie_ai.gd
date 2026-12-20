@@ -72,28 +72,41 @@ static func add_noise_token(state: Dictionary, zone_id: String, amount: int = 1)
 
 ## Multi-zone Line of Sight on MovementGraph:
 ## - Same zone: always visible.
-## - Adjacent/corridor zones: ray along open/non-LOS-blocking edges whose centroids stay collinear
-##   (tolerance 0.25 tile units perpendicular), stopping immediately at WALL, THICK_WALL,
-##   DOOR_CLOSED, or HEDGE.
+## Rulebook Rectilinear Line of Sight (Classic S1 / Black Plague):
+## - Same zone or direct non-LOS-blocking edge -> true.
+## - Multi-zone LOS MUST travel in a straight orthogonal line (pure X or pure Y axis; NO diagonal or L-turn corner LOS).
+## - Stops immediately at WALL, THICK_WALL, DOOR_CLOSED, or HEDGE.
+## - Building interior rule: cannot see through a BUILDING zone into another zone behind it (max 1 zone into/out of a building).
 static func has_los(graph: MovementGraph, from_id: String, to_id: String) -> bool:
 	if from_id == to_id:
 		return true
 	if not graph.zones.has(from_id) or not graph.zones.has(to_id):
 		return false
 
-	# Direct edge check first
+	# Direct edge check first (covers adjacent street<->building through open door, street<->street, room<->room via passage)
 	var direct_idx := graph.find_edge(from_id, to_id)
 	if direct_idx != -1:
 		return not graph.edge_blocks_los(direct_idx)
 
-	# Straight-line multi-zone BFS along non-LOS-blocking edges (orthogonal corridor)
+	# Multi-zone LOS: rulebook requires straight rectilinear axis (horizontal OR vertical — NO diagonals!)
 	var p_start: Vector2 = graph.zones[from_id]["worldCentroid"]
 	var p_end: Vector2 = graph.zones[to_id]["worldCentroid"]
 	var delta := p_end - p_start
 	var dist_total := delta.length()
 	if dist_total < 0.001:
 		return true
-	var dir := delta / dist_total
+
+	# Reject diagonal lines: either |dx| <= 0.25 (vertical corridor) or |dy| <= 0.25 (horizontal corridor)
+	var is_horiz: bool = absf(delta.y) <= 0.25 and absf(delta.x) > 0.25
+	var is_vert: bool = absf(delta.x) <= 0.25 and absf(delta.y) > 0.25
+	if not is_horiz and not is_vert:
+		return false
+
+	# Building interior rule: two building zones that are NOT directly adjacent cannot see each other
+	if graph.zones[from_id]["type"] == "BUILDING" and graph.zones[to_id]["type"] == "BUILDING":
+		return false
+
+	var dir := Vector2(signf(delta.x), 0.0) if is_horiz else Vector2(0.0, signf(delta.y))
 
 	var visited := {from_id: true}
 	var queue: Array[String] = [from_id]
@@ -108,18 +121,17 @@ static func has_los(graph: MovementGraph, from_id: String, to_id: String) -> boo
 			if visited.has(nxt):
 				continue
 			var p_nxt: Vector2 = graph.zones[nxt]["worldCentroid"]
-			# Must advance toward target and stay within orthogonal corridor strip
 			var v := p_nxt - p_start
 			var proj := v.dot(dir)
-			var perp := absf(v.cross(dir))
+			var perp := absf(v.y) if is_horiz else absf(v.x)
 			if proj <= (p_cur - p_start).dot(dir) + 0.05:
 				continue
-			if perp > 0.35:
+			if perp > 0.25:
 				continue
 			if nxt == to_id:
 				return true
-			# Buildings limit indoor LOS to 1 zone (cannot see through multiple indoor rooms unless street)
-			if graph.zones[nxt]["type"] == "BUILDING" and graph.zones[from_id]["type"] == "BUILDING":
+			# Cannot look THROUGH a building zone to another zone behind it
+			if graph.zones[nxt]["type"] == "BUILDING":
 				continue
 			visited[nxt] = true
 			queue.append(nxt)
@@ -164,7 +176,7 @@ static func shortest_paths_from(graph: MovementGraph, start_id: String, actor_ty
 
 
 ## Selects target zone(s) for a zombie group in `from_zone`:
-## 1) Any living survivor in LOS -> pick visible survivor zone(s) with highest noise (tie -> closest).
+## 1) Any living survivor in LOS -> chase visible survivor(s) (closest first; noise is ONLY used when NO survivor is in LOS!).
 ## 2) Else -> pick zone(s) with highest total noise on board (tie -> closest).
 ## Returns tied optimal first-step zone IDs so caller can split evenly & prompt player on remainder.
 static func choose_target_steps(
@@ -193,15 +205,8 @@ static func choose_target_steps(
 	var candidate_zones: Array[String] = []
 	var reason := ""
 	if not visible_zones.is_empty():
-		# Highest noise among visible survivor zones
-		var best_n := -1
-		for vz in visible_zones:
-			var n := int(noise_map.get(vz, 0))
-			if n > best_n:
-				best_n = n
-				candidate_zones = [vz]
-			elif n == best_n:
-				candidate_zones.append(vz)
+		# Visible survivors take strict priority over noise anywhere on board; pick closest visible survivor(s)
+		candidate_zones = visible_zones
 		reason = "LOS_SURVIVOR"
 	else:
 		# No survivor in LOS -> highest noise zone(s) anywhere on board
@@ -347,3 +352,128 @@ static func apply_zombie_attack(survivor: Dictionary, zombie_type: String, armor
 		"eliminated": elim,
 		"triggersMissionDefeat": elim,
 	}
+
+
+## Rolls actual d6 armor save using deterministic RNG (no bool shortcut!) and applies wounds.
+static func roll_armor_save_and_apply(survivor: Dictionary, zombie_type: String, rng: RandomNumberGenerator, ruleset: String = "BLACK_PLAGUE") -> Dictionary:
+	var prof := get_behavior_profile(zombie_type)
+	if not prof["implemented"]:
+		return {"applied": false, "reason": prof["status"]}
+	var ignores_armor := bool(prof.get("ignoreArmor", false))
+	var armor_val = survivor.get("armor", null)
+	var armor_roll := 0
+	var saved := false
+	if ruleset != "CLASSIC_S1" and (not ignores_armor) and armor_val != null and int(armor_val) > 0:
+		armor_roll = rng.randi_range(1, 6)
+		saved = armor_roll >= int(armor_val)
+	var res := apply_zombie_attack(survivor, zombie_type, saved)
+	res["armorRoll"] = armor_roll
+	res["armorTarget"] = int(armor_val) if armor_val != null else 0
+	return res
+
+
+## Full Zombie Phase activation loop (Step 7):
+## Activates every alive zombie (Runner gets 2 actions, others 1, Necromancer flees to nearest spawn zone).
+## Attacks survivors in same zone (player-selected wound target or first alive in zone; real armor roll),
+## or moves 1 step toward closest visible survivor / highest noise zone.
+static func run_zombie_phase(
+	graph: MovementGraph,
+	state: Dictionary,
+	rng: RandomNumberGenerator,
+	filter_type: String = "",
+	wound_target_order: Array = []
+) -> Dictionary:
+	var events: Array[Dictionary] = []
+	var survivors: Array = state.get("survivors", [])
+	var noise_tokens: Dictionary = state.get("noiseTokens", {})
+	var spawn_zones: Array = state.get("spawnZones", [])
+	var ruleset: String = "CLASSIC_S1" if str(state.get("packId", "")).begins_with("cls_") else "BLACK_PLAGUE"
+	var zombies: Array = state.get("zombies", [])
+
+	for z in zombies:
+		if bool(z.get("dead", false)):
+			continue
+		var ztype := str(z.get("type", "walker")).to_lower()
+		if not filter_type.is_empty() and ztype != filter_type.to_lower():
+			continue
+		var prof := get_behavior_profile(ztype)
+		if not prof["implemented"]:
+			events.append({"zombieId": str(z.get("id", "")), "type": ztype, "action": "SKIPPED", "reason": prof["status"]})
+			continue
+
+		var actions: int = int(prof.get("actions", 1))
+		for act_i in range(actions):
+			if bool(z.get("dead", false)):
+				break
+			var z_zone: String = str(z.get("zoneId", ""))
+
+			# Necromancer flees toward nearest spawn zone (excluding its spawn origin if possible)
+			if ztype == "necromancer":
+				var flee := choose_necromancer_step(graph, z_zone, str(z.get("originSpawnZone", "")), spawn_zones)
+				if str(flee.get("action", "")) == "ESCAPE":
+					z["dead"] = true
+					z["escaped"] = true
+					state["necromancersEscaped"] = int(state.get("necromancersEscaped", 0)) + 1
+					events.append({"zombieId": str(z.get("id", "")), "type": ztype, "action": "ESCAPED", "from": z_zone})
+					break
+				elif str(flee.get("action", "")) == "MOVE" and not flee.get("firstSteps", []).is_empty():
+					var dst: String = str(flee["firstSteps"][0])
+					z["zoneId"] = dst
+					events.append({"zombieId": str(z.get("id", "")), "type": ztype, "action": "FLEE_MOVE", "from": z_zone, "to": dst})
+					continue
+
+			# Check if any alive survivor is in the same zone -> ATTACK!
+			var local_survs: Array = []
+			for s in survivors:
+				if not bool(s.get("eliminated", false)) and str(s.get("zoneId", "")) == z_zone:
+					local_survs.append(s)
+			if not local_survs.is_empty():
+				if not wound_target_order.is_empty():
+					local_survs.sort_custom(func(a, b):
+						var ia := wound_target_order.find(str(a.get("id", "")))
+						var ib := wound_target_order.find(str(b.get("id", "")))
+						if ia == -1: ia = 999
+						if ib == -1: ib = 999
+						return ia < ib
+					)
+				var victim: Dictionary = local_survs[0]
+				var atk := roll_armor_save_and_apply(victim, ztype, rng, ruleset)
+				events.append({
+					"zombieId": str(z.get("id", "")),
+					"type": ztype,
+					"action": "ATTACK",
+					"zone": z_zone,
+					"victimId": str(victim.get("id", "")),
+					"victimName": str(victim.get("name", "")),
+					"armorRoll": int(atk.get("armorRoll", 0)),
+					"blockedByArmor": bool(atk.get("blockedByArmor", false)),
+					"wounds": int(atk.get("wounds", 0)),
+					"eliminated": bool(atk.get("eliminated", false)),
+				})
+				continue
+
+			# Otherwise MOVE 1 step toward visible survivor / loudest noise zone
+			var actor_kind: String = "ABOMINATION" if ztype == "abomination" else "ZOMBIE"
+			var choice := choose_target_steps(graph, z_zone, survivors, noise_tokens, actor_kind)
+			if str(choice.get("action", "")) == "MOVE" and not choice.get("firstSteps", []).is_empty():
+				var step_dst: String = str(choice["firstSteps"][0])
+				z["zoneId"] = step_dst
+				events.append({
+					"zombieId": str(z.get("id", "")),
+					"type": ztype,
+					"action": "MOVE",
+					"from": z_zone,
+					"to": step_dst,
+					"reason": str(choice.get("reason", "")),
+				})
+			else:
+				events.append({
+					"zombieId": str(z.get("id", "")),
+					"type": ztype,
+					"action": "WAIT",
+					"zone": z_zone,
+					"reason": str(choice.get("reason", "NO_PATH")),
+				})
+
+	return {"ok": true, "events": events, "count": events.size()}
+

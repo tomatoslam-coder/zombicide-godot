@@ -59,7 +59,7 @@ func _build_bp_q1_state() -> Dictionary:
 	for sc in comp["spawnCards"]:
 		cards_by_id[str(sc["id"])] = sc
 
-	var state: Dictionary = MatchEngine.create_new_match("fan_bp", ["fan_bp"], q1, graph, comp["characters"], comp["equipmentDeck"], comp["spawnCards"], 60606)
+	var state: Dictionary = MatchEngine.create_new_match("fan_bp", ["fan_bp"], q1, graph, comp["characters"], comp["equipmentDeck"], comp["spawnCards"], 60606, 4)
 	return {"state": state, "graph": graph, "mission": q1, "spawnCards": comp["spawnCards"], "cardsById": cards_by_id}
 
 

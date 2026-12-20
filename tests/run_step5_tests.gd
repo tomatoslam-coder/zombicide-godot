@@ -168,10 +168,10 @@ func _test_inventory_and_trade() -> String:
 	var t_bad := MatchEngine.action_trade(st, 0, 1, "bag_0")
 	if t_bad["ok"]:
 		return "Trade across different zones must fail"
-	# Same-zone trade succeeds for 1 AP
+	# Same-zone trade succeeds for 1 AP (Step 7 rulebook fix: swap cost 1 AP + trade cost 1 AP -> AP left = 1; s2 hand1 holds starting gear so traded item goes to hand2)
 	s2["zoneId"] = "z1"
 	var t_ok := MatchEngine.action_trade(st, 0, 1, "bag_0")
-	if not t_ok["ok"] or s2["slots"]["hand1"] != "short_sword" or int(s1["ap"]) != 2:
+	if not t_ok["ok"] or (s2["slots"]["hand1"] != "short_sword" and s2["slots"]["hand2"] != "short_sword") or int(s1["ap"]) != 1:
 		return "Same-zone trade failed: " + str(t_ok)
 	return ""
 
