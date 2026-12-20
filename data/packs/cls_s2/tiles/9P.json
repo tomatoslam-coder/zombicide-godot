@@ -1,0 +1,798 @@
+{
+  "packId": "cls_s2",
+  "schemaVersion": "1.2.0",
+  "tile": {
+    "annotatedImage": "_annotated/9P.jpg",
+    "buildingRooms": [
+      "9P_z_b1",
+      "9P_z_b2",
+      "9P_z_b3"
+    ],
+    "dimensions": {
+      "height": 500,
+      "width": 500
+    },
+    "doorOpeningSpawn": {
+      "description": "Green passages separate building zones into distinct rooms. When a door token opens a building, spawn is drawn separately for EACH room (building zone) inside, so room separation determines how many spawn draws occur.",
+      "rule": "per_room"
+    },
+    "features": [
+      {
+        "bboxNorm": [
+          0.01,
+          0.01,
+          0.3,
+          0.3
+        ],
+        "centroidNorm": [
+          0.155,
+          0.155
+        ],
+        "enterable": false,
+        "id": "9P_feature_rotating_security_gate_token_spot",
+        "isZone": false,
+        "label": "Rotating Security Gate Token Spot",
+        "note": "Large grey area confirmed by Frankie 2026-12-19 as rotating security gate token placement spot. Feature only, not a zone; do not treat as enterable/searchable/spawn room.",
+        "polygonNorm": [
+          [
+            0.01,
+            0.01
+          ],
+          [
+            0.3,
+            0.01
+          ],
+          [
+            0.3,
+            0.3
+          ],
+          [
+            0.01,
+            0.3
+          ]
+        ],
+        "type": "ROTATING_SECURITY_GATE_TOKEN_SPOT"
+      }
+    ],
+    "links": [
+      {
+        "confidence": 0.7,
+        "from": "9P_z_b1",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 1532,
+        "to": "9P_z_s2",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s1",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 3030,
+        "to": "9P_z_s2",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s1",
+        "sharedBorderPx": 3480,
+        "to": "9P_z_s3",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.7,
+        "from": "9P_z_b2",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 3260,
+        "to": "9P_z_s2",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.7,
+        "from": "9P_z_s2",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 4806,
+        "to": "9P_z_b3",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s2",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 3845,
+        "to": "9P_z_s3",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s2",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 2698,
+        "to": "9P_z_s4",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s2",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 3636,
+        "to": "9P_z_s5",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s3",
+        "sharedBorderPx": 3432,
+        "to": "9P_z_s6",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s4",
+        "sharedBorderPx": 3298,
+        "to": "9P_z_s5",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "9P_z_s5",
+        "sharedBorderPx": 3289,
+        "to": "9P_z_s6",
+        "type": "OPEN"
+      },
+      {
+        "atNorm": [
+          0.302,
+          0.098
+        ],
+        "confidence": 0.95,
+        "endpointTypes": [
+          "FEATURE",
+          "ZONE"
+        ],
+        "from": "9P_feature_rotating_security_gate_token_spot",
+        "note": "Green passage endpoint corrected 2026-12-19: white square is SECURITY zone; large grey area is rotating security gate token spot feature, not a zone.",
+        "to": "9P_z_b1",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.302,
+          0.25
+        ],
+        "confidence": 0.95,
+        "endpointTypes": [
+          "FEATURE",
+          "ZONE"
+        ],
+        "from": "9P_feature_rotating_security_gate_token_spot",
+        "note": "Green passage endpoint corrected 2026-12-19: white square is SECURITY zone; large grey area is rotating security gate token spot feature, not a zone.",
+        "to": "9P_z_security",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.396,
+          0.252
+        ],
+        "confidence": 0.95,
+        "endpointTypes": [
+          "ZONE",
+          "ZONE"
+        ],
+        "from": "9P_z_security",
+        "note": "Green passage endpoint corrected 2026-12-19: white square is SECURITY zone; large grey area is rotating security gate token spot feature, not a zone.",
+        "to": "9P_z_b3",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.163,
+          0.304
+        ],
+        "confidence": 0.95,
+        "endpointTypes": [
+          "FEATURE",
+          "ZONE"
+        ],
+        "from": "9P_feature_rotating_security_gate_token_spot",
+        "note": "Green passage endpoint corrected 2026-12-19: white square is SECURITY zone; large grey area is rotating security gate token spot feature, not a zone.",
+        "to": "9P_z_b2",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      }
+    ],
+    "notes": [
+      "Boundaries follow Frankie drawn frames (inside walls); crosswalks split street zones; no room split without passage frame. Green=passage between separate rooms. Orange frame boundary=WALL, openableByDoorToken: mission door token rewrites/opens it. No pre-marked doors. Green passage separation defines rooms: opening a door spawns per room, each building zone draws spawn separately.",
+      "Red frame = very thick wall (Frankie confirmed 2026-12-19): the red-framed area is wall mass, NOT a security corridor/zone. Encoded as type WALL/subtype THICK_WALL, not enterable, no spawn. Links across it are WALL wallThickness=thick, openableByDoorToken=false — door tokens cannot open thick walls. Orange frame boundaries remain openableByDoorToken=true.",
+      "9P/10P resolved by Frankie 2026-12-19: large grey area = rotating security gate token placement spot (tile feature, not a zone, ignore as zone); small white square = SECURITY zone (move through only, cannot stop, no spawn). Green passages connect to the SECURITY zone and/or gate token spot feature as listed."
+    ],
+    "passages": [
+      {
+        "atNorm": [
+          0.302,
+          0.098
+        ],
+        "connects": [
+          "9P_feature_rotating_security_gate_token_spot",
+          "9P_z_b1"
+        ],
+        "edge": null,
+        "endpointTypes": [
+          "FEATURE",
+          "ZONE"
+        ],
+        "size": 110,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.302,
+          0.25
+        ],
+        "connects": [
+          "9P_feature_rotating_security_gate_token_spot",
+          "9P_z_security"
+        ],
+        "edge": null,
+        "endpointTypes": [
+          "FEATURE",
+          "ZONE"
+        ],
+        "size": 110,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.396,
+          0.252
+        ],
+        "connects": [
+          "9P_z_security",
+          "9P_z_b3"
+        ],
+        "edge": null,
+        "endpointTypes": [
+          "ZONE",
+          "ZONE"
+        ],
+        "size": 111,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.163,
+          0.304
+        ],
+        "connects": [
+          "9P_feature_rotating_security_gate_token_spot",
+          "9P_z_b2"
+        ],
+        "edge": null,
+        "endpointTypes": [
+          "FEATURE",
+          "ZONE"
+        ],
+        "size": 111,
+        "type": "PASSAGE"
+      }
+    ],
+    "series": "Classic - Season 2 Prison Outbreak",
+    "sourceImage": "9P.jpg",
+    "tileId": "9P",
+    "zones": [
+      {
+        "bboxNorm": [
+          0.318,
+          0.022,
+          0.594,
+          0.176
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 800,
+          "red": 11
+        },
+        "centroidNorm": [
+          0.457,
+          0.099
+        ],
+        "code": "B1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_b1",
+        "label": "Building B1",
+        "polygonNorm": [
+          [
+            0.32,
+            0.022
+          ],
+          [
+            0.594,
+            0.022
+          ],
+          [
+            0.594,
+            0.176
+          ],
+          [
+            0.32,
+            0.176
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.704,
+          0.006,
+          0.992,
+          0.294
+        ],
+        "borderColorVote": {
+          "cyan": 878,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.848,
+          0.15
+        ],
+        "code": "S1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_s1",
+        "label": "Street S1",
+        "polygonNorm": [
+          [
+            0.704,
+            0.006
+          ],
+          [
+            0.992,
+            0.006
+          ],
+          [
+            0.992,
+            0.294
+          ],
+          [
+            0.704,
+            0.294
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.026,
+          0.316,
+          0.38,
+          0.594
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 853,
+          "red": 51
+        },
+        "centroidNorm": [
+          0.203,
+          0.457
+        ],
+        "code": "B2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_b2",
+        "label": "Building B2",
+        "polygonNorm": [
+          [
+            0.138,
+            0.316
+          ],
+          [
+            0.38,
+            0.32
+          ],
+          [
+            0.38,
+            0.594
+          ],
+          [
+            0.026,
+            0.594
+          ],
+          [
+            0.026,
+            0.32
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.01,
+          0.012,
+          0.682,
+          0.682
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 163,
+          "red": 2586
+        },
+        "centroidNorm": [
+          0.491,
+          0.492
+        ],
+        "code": "S2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_s2",
+        "label": "Thick Wall S2",
+        "polygonNorm": [
+          [
+            0.622,
+            0.012
+          ],
+          [
+            0.682,
+            0.012
+          ],
+          [
+            0.682,
+            0.682
+          ],
+          [
+            0.01,
+            0.682
+          ],
+          [
+            0.01,
+            0.62
+          ],
+          [
+            0.622,
+            0.618
+          ]
+        ],
+        "subtype": "THICK_WALL",
+        "tags": [
+          "WALL",
+          "THICK_WALL",
+          "LOS_BLOCKER",
+          "NOT_ENTERABLE"
+        ],
+        "type": "WALL"
+      },
+      {
+        "bboxNorm": [
+          0.412,
+          0.212,
+          0.596,
+          0.598
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 843,
+          "red": 3
+        },
+        "centroidNorm": [
+          0.505,
+          0.406
+        ],
+        "code": "B3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_b3",
+        "label": "Building B3",
+        "polygonNorm": [
+          [
+            0.504,
+            0.212
+          ],
+          [
+            0.596,
+            0.214
+          ],
+          [
+            0.596,
+            0.598
+          ],
+          [
+            0.414,
+            0.598
+          ],
+          [
+            0.414,
+            0.214
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.704,
+          0.308,
+          0.992,
+          0.692
+        ],
+        "borderColorVote": {
+          "cyan": 1167,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.848,
+          0.5
+        ],
+        "code": "S3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_s3",
+        "label": "Street S3",
+        "polygonNorm": [
+          [
+            0.704,
+            0.308
+          ],
+          [
+            0.992,
+            0.308
+          ],
+          [
+            0.992,
+            0.692
+          ],
+          [
+            0.704,
+            0.692
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.008,
+          0.706,
+          0.292,
+          0.992
+        ],
+        "borderColorVote": {
+          "cyan": 898,
+          "darkblue": 57,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.151,
+          0.849
+        ],
+        "code": "S4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_s4",
+        "label": "Street S4",
+        "polygonNorm": [
+          [
+            0.01,
+            0.706
+          ],
+          [
+            0.292,
+            0.706
+          ],
+          [
+            0.292,
+            0.992
+          ],
+          [
+            0.008,
+            0.992
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.308,
+          0.706,
+          0.692,
+          0.992
+        ],
+        "borderColorVote": {
+          "cyan": 1043,
+          "darkblue": 53,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.5,
+          0.849
+        ],
+        "code": "S5",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_s5",
+        "label": "Street S5",
+        "polygonNorm": [
+          [
+            0.31,
+            0.706
+          ],
+          [
+            0.692,
+            0.708
+          ],
+          [
+            0.692,
+            0.992
+          ],
+          [
+            0.308,
+            0.992
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.708,
+          0.706,
+          0.992,
+          0.992
+        ],
+        "borderColorVote": {
+          "cyan": 845,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.85,
+          0.849
+        ],
+        "code": "S6",
+        "confidence": 0.9,
+        "features": [],
+        "id": "9P_z_s6",
+        "label": "Street S6",
+        "polygonNorm": [
+          [
+            0.708,
+            0.706
+          ],
+          [
+            0.992,
+            0.706
+          ],
+          [
+            0.992,
+            0.992
+          ],
+          [
+            0.71,
+            0.992
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.312,
+          0.212,
+          0.388,
+          0.292
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0,
+          "white": 1
+        },
+        "centroidNorm": [
+          0.35,
+          0.252
+        ],
+        "code": "SEC",
+        "confidence": 0.95,
+        "features": [],
+        "id": "9P_z_security",
+        "label": "Security Zone SEC",
+        "note": "Small white square confirmed by Frankie 2026-12-19 as SECURITY zone: move through only, cannot stop, no spawn.",
+        "polygonNorm": [
+          [
+            0.312,
+            0.212
+          ],
+          [
+            0.388,
+            0.212
+          ],
+          [
+            0.388,
+            0.292
+          ],
+          [
+            0.312,
+            0.292
+          ]
+        ],
+        "subtype": "SECURITY",
+        "tags": [
+          "SECURITY",
+          "MOVE_THROUGH_ONLY",
+          "CANNOT_STOP",
+          "NO_SPAWN",
+          "NOT_SEARCHABLE"
+        ],
+        "type": "SECURITY"
+      }
+    ]
+  },
+  "tileId": "9P",
+  "uncertain": []
+}

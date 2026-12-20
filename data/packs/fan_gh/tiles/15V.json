@@ -1,0 +1,862 @@
+{
+  "packId": "fan_gh",
+  "schemaVersion": "1.2.0",
+  "tile": {
+    "annotatedImage": "_annotated/15V_GH.jpg",
+    "buildingRooms": [
+      "15V_z_b1"
+    ],
+    "dimensions": {
+      "height": 1000,
+      "width": 1000
+    },
+    "doorOpeningSpawn": {
+      "description": "Green passages separate building zones into distinct rooms. When a door token opens a building, spawn is drawn separately for EACH room (building zone) inside.",
+      "rule": "per_room"
+    },
+    "features": [],
+    "hedgeLinks": [
+      {
+        "atNorm": [
+          0.32,
+          0.153
+        ],
+        "from": "15V_z_s1",
+        "hedgeOverlapPx": 2160,
+        "linkType": "HEDGE",
+        "to": "15V_z_s2"
+      },
+      {
+        "atNorm": [
+          0.18,
+          0.338
+        ],
+        "from": "15V_z_s1",
+        "hedgeOverlapPx": 1333,
+        "linkType": "HEDGE",
+        "to": "15V_z_s4"
+      },
+      {
+        "atNorm": [
+          0.678,
+          0.153
+        ],
+        "from": "15V_z_s2",
+        "hedgeOverlapPx": 2129,
+        "linkType": "HEDGE",
+        "to": "15V_z_s3"
+      },
+      {
+        "atNorm": [
+          0.501,
+          0.325
+        ],
+        "from": "15V_z_s2",
+        "hedgeOverlapPx": 1722,
+        "linkType": "HEDGE",
+        "to": "15V_z_s5"
+      },
+      {
+        "atNorm": [
+          0.835,
+          0.327
+        ],
+        "from": "15V_z_s3",
+        "hedgeOverlapPx": 1470,
+        "linkType": "HEDGE",
+        "to": "15V_z_s6"
+      },
+      {
+        "atNorm": [
+          0.501,
+          0.676
+        ],
+        "from": "15V_z_s5",
+        "hedgeOverlapPx": 2004,
+        "linkType": "HEDGE",
+        "to": "15V_z_s7"
+      },
+      {
+        "atNorm": [
+          0.842,
+          0.68
+        ],
+        "from": "15V_z_s6",
+        "hedgeOverlapPx": 1498,
+        "linkType": "HEDGE",
+        "to": "15V_z_s8"
+      },
+      {
+        "atNorm": [
+          0.685,
+          0.853
+        ],
+        "from": "15V_z_s7",
+        "hedgeOverlapPx": 1816,
+        "linkType": "HEDGE",
+        "to": "15V_z_s8"
+      },
+      {
+        "atNorm": [
+          0.026,
+          0.502
+        ],
+        "from": "15V_z_s4",
+        "linkType": "HEDGE",
+        "to": "EXTERIOR"
+      }
+    ],
+    "hedgeRule": {
+      "blocksLineOfSight": true,
+      "passable": true,
+      "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+    },
+    "links": [
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s1",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.32,
+          0.153
+        ],
+        "hedgeOverlapPx": 2160,
+        "sharedBorderPx": 11,
+        "to": "15V_z_s2",
+        "type": "HEDGE"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s1",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.18,
+          0.338
+        ],
+        "hedgeOverlapPx": 1333,
+        "sharedBorderPx": 0,
+        "to": "15V_z_s4",
+        "type": "HEDGE"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s2",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.678,
+          0.153
+        ],
+        "hedgeOverlapPx": 2129,
+        "sharedBorderPx": 0,
+        "to": "15V_z_s3",
+        "type": "HEDGE"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s2",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.501,
+          0.325
+        ],
+        "hedgeOverlapPx": 1722,
+        "sharedBorderPx": 0,
+        "to": "15V_z_s5",
+        "type": "HEDGE"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s3",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.835,
+          0.327
+        ],
+        "hedgeOverlapPx": 1470,
+        "sharedBorderPx": 0,
+        "to": "15V_z_s6",
+        "type": "HEDGE"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s4",
+        "sharedBorderPx": 7506,
+        "to": "15V_z_s5",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "15V_z_s4",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 3118,
+        "to": "15V_z_b1",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s5",
+        "sharedBorderPx": 5984,
+        "to": "15V_z_s6",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s5",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.501,
+          0.676
+        ],
+        "hedgeOverlapPx": 2004,
+        "sharedBorderPx": 0,
+        "to": "15V_z_s7",
+        "type": "HEDGE"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s6",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.842,
+          0.68
+        ],
+        "hedgeOverlapPx": 1498,
+        "sharedBorderPx": 0,
+        "to": "15V_z_s8",
+        "type": "HEDGE"
+      },
+      {
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "15V_z_b1",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 5079,
+        "to": "15V_z_s7",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "15V_z_s7",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "hedgeAtNorm": [
+          0.685,
+          0.853
+        ],
+        "hedgeOverlapPx": 1816,
+        "sharedBorderPx": 0,
+        "to": "15V_z_s8",
+        "type": "HEDGE"
+      },
+      {
+        "atNorm": [
+          0.009,
+          0.849
+        ],
+        "confidence": 0.8,
+        "connection": "passage",
+        "edge": "WEST_EDGE",
+        "from": "15V_z_b1",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.142,
+          0.991
+        ],
+        "confidence": 0.8,
+        "connection": "passage",
+        "edge": "SOUTH_EDGE",
+        "from": "15V_z_b1",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.026,
+          0.502
+        ],
+        "confidence": 0.8,
+        "connection": "open",
+        "from": "15V_z_s4",
+        "hedge": {
+          "blocksLineOfSight": true,
+          "passable": true,
+          "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+        },
+        "note": "Hedge strip at tile edge; crossing to adjacent tile zone is unseen unless LOS.",
+        "to": "EXTERIOR",
+        "type": "HEDGE"
+      }
+    ],
+    "notes": [
+      "Yellow frame = hedge strip: an edge between zones, NOT a zone. Hedge blocks line of sight both ways, is passable; survivor crossing into an unseen zone rolls a die, on 1 spawn Orc Walker there. Encoded as type HEDGE / connection open with hedge rule on the link; hedgeLinks lists every zone pair with yellow px along the shared border.",
+      "Waterhole: black inner frame = ledge, white inner frame = bank, PER BORDER SEGMENT — same waterhole can have bank and ledge edges. Each waterhole link carries border: bank|ledge|uncertain plus connection: wall|door|passage|open and borderEvidence (annotated black/white px + framed artwork grey-white bank / all-green ledge px cross-check). Mixed segments are split into two links, one per border type. Enter water +0 AP either edge; leave via bank +0, via ledge survivor +1 AP and zombies cannot; water-to-water survivor +1 AP.",
+      "Green = room passage (separate rooms, open connection, not a door). Orange frame boundary = WALL, openableByDoorToken=true: mission door token forcibly opens it. No pre-marked doors. Opening a door spawns per room."
+    ],
+    "passages": [
+      {
+        "atNorm": [
+          0.009,
+          0.849
+        ],
+        "connects": [
+          "15V_z_b1"
+        ],
+        "edge": "WEST_EDGE",
+        "size": 297,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.142,
+          0.991
+        ],
+        "connects": [
+          "15V_z_b1"
+        ],
+        "edge": "SOUTH_EDGE",
+        "size": 295,
+        "type": "PASSAGE"
+      }
+    ],
+    "series": "Fantasy - Green Horde",
+    "sourceImage": "15V_GH.jpg",
+    "tileId": "15V",
+    "waterRule": {
+      "enterExtraAP": 0,
+      "leaveViaBank": {
+        "survivorExtraAP": 0,
+        "zombieCanLeave": true
+      },
+      "leaveViaLedge": {
+        "survivorExtraAP": 1,
+        "zombieCanLeave": false
+      },
+      "waterToWaterSurvivorExtraAP": 1
+    },
+    "waterholes": [],
+    "zones": [
+      {
+        "bboxNorm": [
+          0.013,
+          0.017,
+          0.29,
+          0.3
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2866,
+          "darkblue": 203,
+          "orange": 50,
+          "red": 0,
+          "white": 0,
+          "yellow": 7
+        },
+        "centroidNorm": [
+          0.151,
+          0.158
+        ],
+        "code": "S1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s1",
+        "label": "Street S1",
+        "polygonNorm": [
+          [
+            0.013,
+            0.017
+          ],
+          [
+            0.289,
+            0.018
+          ],
+          [
+            0.289,
+            0.299
+          ],
+          [
+            0.013,
+            0.299
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.349,
+          0.02,
+          0.64,
+          0.286
+        ],
+        "borderColorVote": {
+          "black": 3,
+          "cyan": 3030,
+          "darkblue": 395,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.494,
+          0.154
+        ],
+        "code": "S2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s2",
+        "label": "Street S2",
+        "polygonNorm": [
+          [
+            0.36,
+            0.02
+          ],
+          [
+            0.639,
+            0.021
+          ],
+          [
+            0.639,
+            0.286
+          ],
+          [
+            0.35,
+            0.286
+          ],
+          [
+            0.35,
+            0.021
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.717,
+          0.019,
+          0.972,
+          0.289
+        ],
+        "borderColorVote": {
+          "black": 3,
+          "cyan": 2656,
+          "darkblue": 176,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.845,
+          0.154
+        ],
+        "code": "S3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s3",
+        "label": "Street S3",
+        "polygonNorm": [
+          [
+            0.718,
+            0.019
+          ],
+          [
+            0.971,
+            0.019
+          ],
+          [
+            0.971,
+            0.289
+          ],
+          [
+            0.718,
+            0.289
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.071,
+          0.376,
+          0.33,
+          0.63
+        ],
+        "borderColorVote": {
+          "black": 3,
+          "cyan": 2520,
+          "darkblue": 336,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.2,
+          0.503
+        ],
+        "code": "S4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s4",
+        "label": "Street S4",
+        "polygonNorm": [
+          [
+            0.071,
+            0.376
+          ],
+          [
+            0.33,
+            0.376
+          ],
+          [
+            0.33,
+            0.63
+          ],
+          [
+            0.071,
+            0.63
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.363,
+          0.363,
+          0.639,
+          0.636
+        ],
+        "borderColorVote": {
+          "black": 95,
+          "cyan": 2776,
+          "darkblue": 183,
+          "orange": 5,
+          "red": 0,
+          "white": 0,
+          "yellow": 1
+        },
+        "centroidNorm": [
+          0.501,
+          0.5
+        ],
+        "code": "S5",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s5",
+        "label": "Street S5",
+        "polygonNorm": [
+          [
+            0.468,
+            0.363
+          ],
+          [
+            0.638,
+            0.364
+          ],
+          [
+            0.638,
+            0.635
+          ],
+          [
+            0.363,
+            0.635
+          ],
+          [
+            0.363,
+            0.364
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.677,
+          0.365,
+          0.953,
+          0.637
+        ],
+        "borderColorVote": {
+          "black": 12,
+          "cyan": 3131,
+          "darkblue": 506,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.815,
+          0.501
+        ],
+        "code": "S6",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s6",
+        "label": "Street S6",
+        "polygonNorm": [
+          [
+            0.677,
+            0.365
+          ],
+          [
+            0.953,
+            0.365
+          ],
+          [
+            0.953,
+            0.636
+          ],
+          [
+            0.677,
+            0.637
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.029,
+          0.678,
+          0.312,
+          0.98
+        ],
+        "borderColorVote": {
+          "black": 494,
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3647,
+          "red": 4,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.17,
+          0.829
+        ],
+        "code": "B1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_b1",
+        "label": "Building B1",
+        "polygonNorm": [
+          [
+            0.029,
+            0.678
+          ],
+          [
+            0.312,
+            0.679
+          ],
+          [
+            0.311,
+            0.979
+          ],
+          [
+            0.029,
+            0.979
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.353,
+          0.717,
+          0.641,
+          0.984
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2689,
+          "darkblue": 175,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.497,
+          0.851
+        ],
+        "code": "S7",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s7",
+        "label": "Street S7",
+        "polygonNorm": [
+          [
+            0.446,
+            0.717
+          ],
+          [
+            0.64,
+            0.718
+          ],
+          [
+            0.64,
+            0.983
+          ],
+          [
+            0.353,
+            0.983
+          ],
+          [
+            0.353,
+            0.718
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.73,
+          0.724,
+          0.982,
+          0.982
+        ],
+        "borderColorVote": {
+          "black": 5,
+          "cyan": 2573,
+          "darkblue": 375,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.856,
+          0.853
+        ],
+        "code": "S8",
+        "confidence": 0.9,
+        "features": [],
+        "id": "15V_z_s8",
+        "label": "Street S8",
+        "polygonNorm": [
+          [
+            0.73,
+            0.724
+          ],
+          [
+            0.981,
+            0.724
+          ],
+          [
+            0.982,
+            0.982
+          ],
+          [
+            0.731,
+            0.982
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      }
+    ]
+  },
+  "tileId": "15V",
+  "uncertain": [
+    "small green clusters filtered as foliage false positives (real passage marks ~200px+), verify none is a small passage mark: [0.336,0.551] size 64"
+  ]
+}

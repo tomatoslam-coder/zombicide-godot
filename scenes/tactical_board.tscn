@@ -63,14 +63,15 @@ grow_vertical = 2
 
 [node name="RootVBox" type="VBoxContainer" parent="SafeMargin"]
 layout_mode = 2
-theme_override_constants/separation = 6
+theme_override_constants/separation = 4
 
 [node name="TopBar" type="HBoxContainer" parent="SafeMargin/RootVBox"]
 custom_minimum_size = Vector2(0, 32)
 layout_mode = 2
-theme_override_constants/separation = 10
+theme_override_constants/separation = 8
 
 [node name="BtnMenu" type="Button" parent="SafeMargin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(58, 30)
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Menu"
@@ -78,16 +79,17 @@ text = "Menu"
 [node name="LblMission" type="Label" parent="SafeMargin/RootVBox/TopBar"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 15
+theme_override_font_sizes/font_size = 14
 text = "FAN_BP | Tutorial: Danse Macabre"
 
 [node name="LblPreflight" type="Label" parent="SafeMargin/RootVBox/TopBar"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.98, 0.82, 0.35, 1)
 theme_override_font_sizes/font_size = 12
-text = "Uncertain: 0 | NullZone: 0"
+text = "AP:3 | Unc:7 | Null:2"
 
 [node name="BtnToggleCards" type="Button" parent="SafeMargin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(62, 30)
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Cards"
@@ -105,7 +107,7 @@ clip_contents = true
 script = ExtResource("2")
 
 [node name="CardDrawer" type="PanelContainer" parent="SafeMargin/RootVBox/BodyHBox"]
-custom_minimum_size = Vector2(280, 0)
+custom_minimum_size = Vector2(260, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
 
@@ -179,8 +181,32 @@ theme_override_font_sizes/font_size = 11
 text = "MISSING ART [PLACEHOLDER]"
 autowrap_mode = 3
 
+[node name="MoveConfirmBar" type="HBoxContainer" parent="SafeMargin/RootVBox"]
+custom_minimum_size = Vector2(0, 38)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LblMoveInfo" type="Label" parent="SafeMargin/RootVBox/MoveConfirmBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.86, 0.96, 0.88, 1)
+theme_override_font_sizes/font_size = 13
+text = "Tap highlighted zone to preview path..."
+
+[node name="BtnCancelMove" type="Button" parent="SafeMargin/RootVBox/MoveConfirmBar"]
+custom_minimum_size = Vector2(84, 36)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Cancel"
+
+[node name="BtnConfirmMove" type="Button" parent="SafeMargin/RootVBox/MoveConfirmBar"]
+custom_minimum_size = Vector2(124, 36)
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "Confirm Move"
+
 [node name="FooterBar" type="HBoxContainer" parent="SafeMargin/RootVBox"]
-custom_minimum_size = Vector2(0, 22)
+custom_minimum_size = Vector2(0, 20)
 layout_mode = 2
 
 [node name="LblFooter" type="Label" parent="SafeMargin/RootVBox/FooterBar"]
@@ -188,4 +214,4 @@ layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.6, 0.72, 0.85, 1)
 theme_override_font_sizes/font_size = 11
-text = "Data: ... | Offline PCK"
+text = "Data: ... | Viewport == Window"

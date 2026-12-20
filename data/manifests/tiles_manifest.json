@@ -11,7 +11,7 @@
       "tileCode": "10R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_an/tiles/10R.json"
     },
     "cls_an_10V": {
       "hasHoles": false,
@@ -22,7 +22,7 @@
       "tileCode": "10V",
       "uncertain": [],
       "zoneCount": 6,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_an/tiles/10V.json"
     },
     "cls_an_11R": {
       "hasHoles": false,
@@ -33,7 +33,7 @@
       "tileCode": "11R",
       "uncertain": [],
       "zoneCount": 8,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_an/tiles/11R.json"
     },
     "cls_an_11V": {
       "hasHoles": false,
@@ -44,7 +44,7 @@
       "tileCode": "11V",
       "uncertain": [],
       "zoneCount": 8,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_an/tiles/11V.json"
     },
     "cls_an_12R": {
       "hasHoles": false,
@@ -55,7 +55,7 @@
       "tileCode": "12R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_an/tiles/12R.json"
     },
     "cls_an_12V": {
       "hasHoles": false,
@@ -66,7 +66,7 @@
       "tileCode": "12V",
       "uncertain": [],
       "zoneCount": 5,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_an/tiles/12V.json"
     },
     "cls_s1_1B": {
       "hasHoles": false,
@@ -277,7 +277,7 @@
       "tileCode": "10P",
       "uncertain": [],
       "zoneCount": 10,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/10P.json"
     },
     "cls_s2_11P": {
       "hasHoles": false,
@@ -288,7 +288,7 @@
       "tileCode": "11P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/11P.json"
     },
     "cls_s2_12P": {
       "hasHoles": false,
@@ -299,7 +299,7 @@
       "tileCode": "12P",
       "uncertain": [],
       "zoneCount": 13,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/12P.json"
     },
     "cls_s2_13P": {
       "hasHoles": false,
@@ -310,7 +310,7 @@
       "tileCode": "13P",
       "uncertain": [],
       "zoneCount": 13,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/13P.json"
     },
     "cls_s2_14P": {
       "hasHoles": false,
@@ -321,7 +321,7 @@
       "tileCode": "14P",
       "uncertain": [],
       "zoneCount": 8,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/14P.json"
     },
     "cls_s2_15P": {
       "hasHoles": false,
@@ -332,7 +332,7 @@
       "tileCode": "15P",
       "uncertain": [],
       "zoneCount": 8,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/15P.json"
     },
     "cls_s2_16P": {
       "hasHoles": false,
@@ -343,7 +343,7 @@
       "tileCode": "16P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/16P.json"
     },
     "cls_s2_17P": {
       "hasHoles": false,
@@ -354,7 +354,7 @@
       "tileCode": "17P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/17P.json"
     },
     "cls_s2_18P": {
       "hasHoles": false,
@@ -365,7 +365,7 @@
       "tileCode": "18P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/18P.json"
     },
     "cls_s2_1P": {
       "hasHoles": false,
@@ -376,7 +376,7 @@
       "tileCode": "1P",
       "uncertain": [],
       "zoneCount": 10,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/1P.json"
     },
     "cls_s2_2P": {
       "hasHoles": false,
@@ -387,7 +387,7 @@
       "tileCode": "2P",
       "uncertain": [],
       "zoneCount": 10,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/2P.json"
     },
     "cls_s2_3P": {
       "hasHoles": false,
@@ -398,7 +398,7 @@
       "tileCode": "3P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/3P.json"
     },
     "cls_s2_4P": {
       "hasHoles": false,
@@ -409,7 +409,7 @@
       "tileCode": "4P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/4P.json"
     },
     "cls_s2_5P": {
       "hasHoles": false,
@@ -420,7 +420,7 @@
       "tileCode": "5P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/5P.json"
     },
     "cls_s2_6P": {
       "hasHoles": false,
@@ -431,7 +431,7 @@
       "tileCode": "6P",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/6P.json"
     },
     "cls_s2_7P": {
       "hasHoles": false,
@@ -442,7 +442,7 @@
       "tileCode": "7P",
       "uncertain": [],
       "zoneCount": 10,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/7P.json"
     },
     "cls_s2_8P": {
       "hasHoles": false,
@@ -453,7 +453,7 @@
       "tileCode": "8P",
       "uncertain": [],
       "zoneCount": 11,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/8P.json"
     },
     "cls_s2_9P": {
       "hasHoles": false,
@@ -464,7 +464,7 @@
       "tileCode": "9P",
       "uncertain": [],
       "zoneCount": 10,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/cls_s2/tiles/9P.json"
     },
     "cls_s3_10R": {
       "hasHoles": false,
@@ -692,7 +692,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 21R_z_b1<->21R_z_w1, 21R_z_w1<->21R_z_b2, 21R_z_b3<->21R_z_w2, 21R_z_b4<->21R_z_w4"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/21R.json"
     },
     "fan_ff_21V": {
       "hasHoles": false,
@@ -703,7 +703,7 @@
       "tileCode": "21V",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/21V.json"
     },
     "fan_ff_22R": {
       "hasHoles": false,
@@ -717,7 +717,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 22R_z_b1<->22R_z_w2, 22R_z_b2<->22R_z_w1, 22R_z_b2<->22R_z_w3, 22R_z_w3<->22R_z_b3, 22R_z_w4<->22R_z_b4, 22R_z_w5<->22R_z_b3"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/22R.json"
     },
     "fan_ff_22V": {
       "hasHoles": false,
@@ -728,7 +728,7 @@
       "tileCode": "22V",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/22V.json"
     },
     "fan_ff_23R": {
       "hasHoles": false,
@@ -743,7 +743,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 23R_z_w1<->23R_z_b1, 23R_z_b1<->23R_z_w3, 23R_z_b2<->23R_z_w4, 23R_z_w2<->23R_z_b3, 23R_z_w3<->23R_z_b4, 23R_z_b4<->23R_z_w5"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/23R.json"
     },
     "fan_ff_23V": {
       "hasHoles": false,
@@ -757,7 +757,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 23V_z_w1<->23V_z_b1"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/23V.json"
     },
     "fan_ff_24R": {
       "hasHoles": false,
@@ -768,7 +768,7 @@
       "tileCode": "24R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/24R.json"
     },
     "fan_ff_24V": {
       "hasHoles": false,
@@ -779,7 +779,7 @@
       "tileCode": "24V",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/24V.json"
     },
     "fan_ff_25R": {
       "hasHoles": false,
@@ -790,7 +790,7 @@
       "tileCode": "25R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/25R.json"
     },
     "fan_ff_25V": {
       "hasHoles": false,
@@ -805,7 +805,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 25V_z_w1<->25V_z_b1, 25V_z_b1<->25V_z_w2, 25V_z_w3<->25V_z_b2, 25V_z_b2<->25V_z_w4"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_ff/tiles/25V.json"
     },
     "fan_gh_12R": {
       "hasHoles": false,
@@ -819,7 +819,7 @@
         "12R_z_w1: polygon has 1 hole(s); engine needs holes/multi-polygon support"
       ],
       "zoneCount": 7,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/12R.json"
     },
     "fan_gh_12V": {
       "hasHoles": false,
@@ -830,7 +830,7 @@
       "tileCode": "12V",
       "uncertain": [],
       "zoneCount": 7,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/12V.json"
     },
     "fan_gh_13R": {
       "hasHoles": false,
@@ -843,7 +843,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 13R_z_b1<->13R_z_w1, 13R_z_w2<->13R_z_b3"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/13R.json"
     },
     "fan_gh_13V": {
       "hasHoles": false,
@@ -854,7 +854,7 @@
       "tileCode": "13V",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/13V.json"
     },
     "fan_gh_14R": {
       "hasHoles": false,
@@ -865,7 +865,7 @@
       "tileCode": "14R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/14R.json"
     },
     "fan_gh_14V": {
       "hasHoles": false,
@@ -878,7 +878,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 14V_z_w2<->14V_z_b1"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/14V.json"
     },
     "fan_gh_15R": {
       "hasHoles": false,
@@ -893,7 +893,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 15R_z_b1<->15R_z_w1, 15R_z_w2<->15R_z_b2"
       ],
       "zoneCount": 7,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/15R.json"
     },
     "fan_gh_15V": {
       "hasHoles": false,
@@ -906,7 +906,7 @@
         "small green clusters filtered as foliage false positives (real passage marks ~200px+), verify none is a small passage mark: [0.336,0.551] size 64"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/15V.json"
     },
     "fan_gh_16R": {
       "hasHoles": false,
@@ -917,7 +917,7 @@
       "tileCode": "16R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/16R.json"
     },
     "fan_gh_16V": {
       "hasHoles": false,
@@ -932,7 +932,7 @@
         "small green clusters filtered as foliage false positives (real passage marks ~200px+), verify none is a small passage mark: [0.389,0.953] size 42, [0.464,0.953] size 94, [0.571,0.953] size 119"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/16V.json"
     },
     "fan_gh_17R": {
       "hasHoles": false,
@@ -946,7 +946,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 17R_z_b1<->17R_z_w1, 17R_z_b1<->17R_z_w2, 17R_z_w1<->17R_z_b2, 17R_z_w2<->17R_z_b3"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/17R.json"
     },
     "fan_gh_17V": {
       "hasHoles": false,
@@ -957,7 +957,7 @@
       "tileCode": "17V",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/17V.json"
     },
     "fan_gh_18R": {
       "hasHoles": false,
@@ -970,7 +970,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 18R_z_b1<->18R_z_w1, 18R_z_b1<->18R_z_w2, 18R_z_w1<->18R_z_b2, 18R_z_w2<->18R_z_b3"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/18R.json"
     },
     "fan_gh_18V": {
       "hasHoles": false,
@@ -981,7 +981,7 @@
       "tileCode": "18V",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/18V.json"
     },
     "fan_gh_19R": {
       "hasHoles": false,
@@ -992,7 +992,7 @@
       "tileCode": "19R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/19R.json"
     },
     "fan_gh_19V": {
       "hasHoles": false,
@@ -1005,7 +1005,7 @@
         "small green clusters filtered as foliage false positives (real passage marks ~200px+), verify none is a small passage mark: [0.226,0.012] size 33"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/19V.json"
     },
     "fan_gh_20R": {
       "hasHoles": false,
@@ -1016,7 +1016,7 @@
       "tileCode": "20R",
       "uncertain": [],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/20R.json"
     },
     "fan_gh_20V": {
       "hasHoles": false,
@@ -1031,7 +1031,7 @@
         "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 20V_z_b1<->20V_z_w2"
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_gh/tiles/20V.json"
     },
     "fan_wb_10R": {
       "hasHoles": false,
@@ -1044,7 +1044,7 @@
         "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_wb/tiles/10R.json"
     },
     "fan_wb_10V": {
       "hasHoles": false,
@@ -1058,7 +1058,7 @@
         "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_wb/tiles/10V.json"
     },
     "fan_wb_11R": {
       "hasHoles": false,
@@ -1071,7 +1071,7 @@
         "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_wb/tiles/11R.json"
     },
     "fan_wb_11V": {
       "hasHoles": false,
@@ -1084,7 +1084,7 @@
         "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
       ],
       "zoneCount": 9,
-      "zoneJson": null
+      "zoneJson": "res://data/packs/fan_wb/tiles/11V.json"
     }
   },
   "unsupportedPacks": [

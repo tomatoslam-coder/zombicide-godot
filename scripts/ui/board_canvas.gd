@@ -1,12 +1,19 @@
 extends Control
-## Real offline tactical board renderer (Step 1: real map tiles, polygon zones with holes,
-## real repaired tokens with uncertain/null badges, and real survivor & zombie standees).
-## Zero network calls, zero emoji, zero screen shake/flashing; smooth pan/zoom touch-friendly.
+## Tactical Board Renderer (Step 2: Real stitched map tiles, canonical polygon zones + holes,
+## MovementGraph reachable zone highlights with AP cost badges, touch-safe path preview,
+## real repaired tokens with uncertain/null markers, and real standees).
+
+signal zone_tapped(zone_id: String)
 
 const TILE_PX := 360.0
 
 var pack_id: String = "fan_bp"
 var mission: Dictionary = {}
+var graph: MovementGraph = null
+var active_survivor_zone: String = ""
+var reachable_zones: Dictionary = {} # zone_id -> {"apCost": int, "path": Array[String]}
+var pending_dest_zone: String = ""
+
 var _tile_textures: Dictionary = {}
 var _tile_zones: Dictionary = {}
 var _token_textures: Dictionary = {}
@@ -19,6 +26,7 @@ var _show_zones: bool = true
 var _pan_offset: Vector2 = Vector2.ZERO
 var _zoom: float = 1.0
 var _dragging: bool = false
+var _press_pos: Vector2 = Vector2.ZERO
 
 
 func load_mission(p_pack_id: String, p_mission: Dictionary) -> void:
@@ -29,6 +37,8 @@ func load_mission(p_pack_id: String, p_mission: Dictionary) -> void:
 	_token_textures.clear()
 	_survivor_textures.clear()
 	_zombie_textures.clear()
+	reachable_zones.clear()
+	pending_dest_zone = ""
 	_pan_offset = Vector2.ZERO
 	_zoom = 1.0
 
@@ -49,7 +59,25 @@ func load_mission(p_pack_id: String, p_mission: Dictionary) -> void:
 	_board_cols = max_col + 1
 	_board_rows = max_row + 1
 
-	# Load real repaired tokens for this pack by manifest ID
+	# Build canonical MovementGraph (two-layer connection + border, cross-tile stitched, door tokens applied)
+	graph = MovementGraph.build_from_mission(mission, _tile_zones)
+
+	# Determine initial starting zone from mission setupTokens
+	active_survivor_zone = ""
+	for tok in mission.get("setupTokens", []):
+		var ttype := str(tok.get("type", "")).to_lower()
+		var tnote := str(tok.get("note", "")).to_lower()
+		if (ttype == "start" or "start" in tnote) and tok.get("zoneId", null) != null:
+			var zid := str(tok.get("zoneId"))
+			if graph.zones.has(zid):
+				active_survivor_zone = zid
+				break
+	if active_survivor_zone.is_empty():
+		for zid in graph.zones:
+			if graph.zones[zid]["type"] == "STREET":
+				active_survivor_zone = zid
+				break
+
 	var pack_tokens := DataRegistry.get_pack_tokens(pack_id)
 	for tid in pack_tokens:
 		var tinfo: Dictionary = pack_tokens[tid]
@@ -57,20 +85,22 @@ func load_mission(p_pack_id: String, p_mission: Dictionary) -> void:
 		if tex:
 			_token_textures[tid] = {"tex": tex, "meta": tinfo}
 
-	# Load real survivor standees for this pack (first 4 core survivors)
-	var chars := DataRegistry.get_pack_characters(pack_id)
-	for c in chars:
+	for c in DataRegistry.get_pack_characters(pack_id):
 		var tex := DataRegistry.load_texture_by_res_path(c.get("standee"))
 		if tex and _survivor_textures.size() < 4:
 			_survivor_textures.append({"id": c.get("id"), "name": c.get("name"), "tex": tex})
 
-	# Load real zombie standees for this pack
-	var zombies := DataRegistry.get_pack_zombies(pack_id)
-	for z in zombies:
+	for z in DataRegistry.get_pack_zombies(pack_id):
 		var tex := DataRegistry.load_texture_by_res_path(z.get("standee"))
 		if tex:
 			_zombie_textures.append({"id": z.get("id"), "name": z.get("name"), "category": z.get("category"), "tex": tex})
 
+	queue_redraw()
+
+
+func set_movement_preview(p_reachable: Dictionary, p_pending_dest: String = "") -> void:
+	reachable_zones = p_reachable
+	pending_dest_zone = p_pending_dest
 	queue_redraw()
 
 
@@ -80,7 +110,13 @@ func _gui_input(event: InputEvent) -> void:
 		queue_redraw()
 	elif event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT:
-			_dragging = event.pressed
+			if event.pressed:
+				_dragging = true
+				_press_pos = event.position
+			else:
+				_dragging = false
+				if event.position.distance_to(_press_pos) < 12.0:
+					_handle_tap(event.position)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_UP and event.pressed:
 			_zoom = clampf(_zoom * 1.1, 0.5, 2.2)
 			queue_redraw()
@@ -92,20 +128,42 @@ func _gui_input(event: InputEvent) -> void:
 		queue_redraw()
 
 
+func _handle_tap(screen_pos: Vector2) -> void:
+	if graph == null:
+		return
+	var tf := _compute_board_transform()
+	var sc: float = tf["scale"]
+	var orig: Vector2 = tf["origin"]
+	var world_norm := (screen_pos - orig) / (TILE_PX * sc)
+	var col := int(floor(world_norm.x))
+	var row := int(floor(world_norm.y))
+	var local_pt := Vector2(world_norm.x - float(col), world_norm.y - float(row))
+	for inst in graph.tile_instances:
+		if int(inst["col"]) == col and int(inst["row"]) == row:
+			var hit_zone := graph.find_zone_at_norm_point(str(inst["tileCode"]), local_pt)
+			if not hit_zone.is_empty():
+				zone_tapped.emit(hit_zone)
+				return
+
+
 func _compute_board_transform() -> Dictionary:
 	var board_w := float(_board_cols) * TILE_PX
 	var board_h := float(_board_rows) * TILE_PX
 	var avail := size
 	if board_w <= 0.0 or board_h <= 0.0 or avail.x <= 0.0 or avail.y <= 0.0:
 		return {"scale": 1.0, "origin": Vector2.ZERO}
-	var fit_scale := minf((avail.x - 24.0) / board_w, (avail.y - 24.0) / board_h) * _zoom
+	var fit_scale := minf((avail.x - 16.0) / board_w, (avail.y - 16.0) / board_h) * _zoom
 	var origin := (avail - Vector2(board_w, board_h) * fit_scale) * 0.5 + _pan_offset
 	return {"scale": fit_scale, "origin": origin}
 
 
+func _world_to_screen(world_norm: Vector2, tf: Dictionary) -> Vector2:
+	return tf["origin"] + world_norm * TILE_PX * float(tf["scale"])
+
+
 func _draw() -> void:
 	draw_rect(Rect2(Vector2.ZERO, size), Color(0.05, 0.07, 0.10, 1.0))
-	if mission.is_empty():
+	if mission.is_empty() or graph == null:
 		return
 
 	var tf := _compute_board_transform()
@@ -113,7 +171,7 @@ func _draw() -> void:
 	var orig: Vector2 = tf["origin"]
 	var tile_map_layout: Dictionary = {}
 
-	# 1. Draw real map tile art (rotated by tileLayout.rotationDeg)
+	# 1. Draw real map tiles
 	for entry in mission.get("tileLayout", []):
 		var tcode := str(entry.get("tile", ""))
 		var col := int(entry.get("col", 0))
@@ -130,40 +188,73 @@ func _draw() -> void:
 			draw_texture_rect(_tile_textures[tcode], Rect2(-tile_draw_size * 0.5, tile_draw_size), false)
 			draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 		else:
-			# Explicit missing-art placeholder (never substitute another tile)
 			draw_rect(Rect2(tile_top_left, tile_draw_size), Color(0.28, 0.10, 0.14, 1.0), true)
 			draw_string(ThemeDB.fallback_font, tile_top_left + Vector2(12, 28), "MISSING TILE: " + tcode, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(1, 0.85, 0.4))
 
-		# Subtle tile border
-		draw_rect(Rect2(tile_top_left, tile_draw_size), Color(0.85, 0.9, 1.0, 0.35), false, 1.5)
+		draw_rect(Rect2(tile_top_left, tile_draw_size), Color(0.85, 0.9, 1.0, 0.3), false, 1.5)
 
-		# 2. Draw canonical zone polygons (including holes)
-		if _show_zones and _tile_zones.has(tcode):
-			var zdoc: Dictionary = _tile_zones[tcode]
-			var t_obj: Dictionary = zdoc.get("tile", {})
-			for z in t_obj.get("zones", []):
-				var ring := PolygonMath.rotate_norm_ring(z.get("polygonNorm", []), rot_deg)
-				if ring.size() >= 3:
-					var pts := PackedVector2Array()
-					for p in ring:
-						pts.append(tile_top_left + p * tile_draw_size)
-					pts.append(pts[0])
-					var col_line := Color(0.25, 0.85, 1.0, 0.55) if str(z.get("type", "")) == "STREET" else Color(1.0, 0.62, 0.25, 0.55)
-					draw_polyline(pts, col_line, 1.5, true)
-				# Draw polygon holes distinctly so cutouts are never filled in
-				for hole in z.get("holes", []):
-					var hring := PolygonMath.rotate_norm_ring(hole, rot_deg)
-					if hring.size() >= 3:
-						var hpts := PackedVector2Array()
-						for hp in hring:
-							hpts.append(tile_top_left + hp * tile_draw_size)
-						hpts.append(hpts[0])
-						draw_polyline(hpts, Color(1.0, 0.25, 0.65, 0.75), 1.5, true)
+	# 2. Draw canonical zone polygons + reachable movement highlights + AP cost badges
+	for zid in graph.zones:
+		var z: Dictionary = graph.zones[zid]
+		var poly_rot: PackedVector2Array = z["polygonRot"]
+		if poly_rot.size() < 3:
+			continue
+		var tile_tl := orig + Vector2(float(z["col"]) * TILE_PX, float(z["row"]) * TILE_PX) * sc
+		var tile_sz := Vector2(TILE_PX * sc, TILE_PX * sc)
+		var screen_pts := PackedVector2Array()
+		for p in poly_rot:
+			screen_pts.append(tile_tl + p * tile_sz)
 
-	# 3. Draw real repaired setup tokens (with clear uncertain / zoneId:null badges)
-	var start_world_pos: Vector2 = orig + Vector2(TILE_PX * 0.5, TILE_PX * 0.5) * sc
+		# Highlight reachable zones (green tint) and pending destination (bright amber-green)
+		if reachable_zones.has(zid):
+			var is_pending: bool = (str(zid) == pending_dest_zone)
+			var fill_col := Color(0.20, 0.88, 0.45, 0.38) if is_pending else Color(0.18, 0.78, 0.55, 0.24)
+			var border_col := Color(0.98, 0.92, 0.25, 0.95) if is_pending else Color(0.25, 0.95, 0.60, 0.9)
+			draw_colored_polygon(screen_pts, fill_col)
+			var closed := screen_pts.duplicate()
+			closed.append(screen_pts[0])
+			draw_polyline(closed, border_col, 2.5 if is_pending else 2.0, true)
+		elif _show_zones:
+			var closed := screen_pts.duplicate()
+			closed.append(screen_pts[0])
+			var col_line := Color(0.25, 0.85, 1.0, 0.42) if z["type"] == "STREET" else Color(1.0, 0.62, 0.25, 0.42)
+			draw_polyline(closed, col_line, 1.2, true)
+
+		# Draw polygon holes explicitly (cutouts never filled)
+		for hole in z["holesRot"]:
+			if hole.size() >= 3:
+				var hpts := PackedVector2Array()
+				for hp in hole:
+					hpts.append(tile_tl + hp * tile_sz)
+				hpts.append(hpts[0])
+				draw_polyline(hpts, Color(1.0, 0.25, 0.65, 0.85), 1.8, true)
+
+	# 3. Draw selected movement path preview line
+	if not pending_dest_zone.is_empty() and reachable_zones.has(pending_dest_zone):
+		var path_ids: Array = reachable_zones[pending_dest_zone]["path"]
+		if path_ids.size() >= 2:
+			var path_pts := PackedVector2Array()
+			for pid in path_ids:
+				if graph.zones.has(pid):
+					path_pts.append(_world_to_screen(graph.zones[pid]["worldCentroid"], tf))
+			draw_polyline(path_pts, Color(1.0, 0.92, 0.22, 0.95), 4.0, true)
+			for pt in path_pts:
+				draw_circle(pt, 5.5, Color(1.0, 0.92, 0.22, 1.0))
+
+	# 4. Draw AP cost badges on all reachable zones
+	for zid in reachable_zones:
+		var z: Dictionary = graph.zones[zid]
+		var c_screen := _world_to_screen(z["worldCentroid"], tf)
+		var ap_cost: int = reachable_zones[zid]["apCost"]
+		var badge_rect := Rect2(c_screen - Vector2(22, 11), Vector2(44, 22))
+		var bg := Color(0.95, 0.78, 0.15, 0.95) if zid == pending_dest_zone else Color(0.08, 0.45, 0.28, 0.92)
+		var fg := Color(0.05, 0.07, 0.10, 1.0) if zid == pending_dest_zone else Color(0.95, 1.0, 0.95, 1.0)
+		draw_rect(badge_rect, bg, true)
+		draw_rect(badge_rect, Color(1, 1, 1, 0.75), false, 1.2)
+		draw_string(ThemeDB.fallback_font, c_screen + Vector2(-14, 5), "%d AP" % ap_cost, HORIZONTAL_ALIGNMENT_LEFT, -1, 12, fg)
+
+	# 5. Draw real repaired setup tokens (with clear uncertain / null badges)
 	var zombie_anchor_positions: Array[Vector2] = []
-
 	for tok in mission.get("setupTokens", []):
 		var tcode := str(tok.get("tile", ""))
 		if not tile_map_layout.has(tcode):
@@ -179,55 +270,47 @@ func _draw() -> void:
 		var tok_type := str(tok.get("type", "other")).to_lower()
 		var tok_color := str(tok.get("color", "")).to_lower()
 		var tok_note := str(tok.get("note", "")).to_lower()
-
-		if tok_type == "start" or "start" in tok_note:
-			start_world_pos = world_pt
-		if tok_type == "spawn" or "fatty" in tok_note or "walker" in tok_note or "runner" in tok_note:
+		if tok_type == "spawn" or "fatty" in tok_note or "walker" in tok_note:
 			zombie_anchor_positions.append(world_pt)
 
 		var tex := _resolve_token_texture(tok_type, tok_color)
-		var icon_sz := clampf(30.0 * sc, 20.0, 42.0)
+		var icon_sz := clampf(28.0 * sc, 18.0, 38.0)
 		var rect := Rect2(world_pt - Vector2(icon_sz, icon_sz) * 0.5, Vector2(icon_sz, icon_sz))
 		if tex != null:
 			draw_texture_rect(tex, rect, false)
 		else:
 			draw_rect(rect, Color(0.85, 0.35, 0.2, 0.9), true)
-			draw_rect(rect, Color.WHITE, false, 1.5)
+			draw_rect(rect, Color.WHITE, false, 1.2)
 			draw_string(ThemeDB.fallback_font, world_pt + Vector2(-8, 4), tok_type.left(3).to_upper(), HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color.WHITE)
 
-		# Explicitly flag uncertain or zoneId == null tokens (never hide or silently drop)
 		var is_uncertain := bool(tok.get("uncertain", false))
 		var is_null_zone: bool = tok.get("zoneId", null) == null
 		if is_uncertain or is_null_zone:
 			var badge_col := Color(1.0, 0.78, 0.15, 0.95) if not is_null_zone else Color(1.0, 0.35, 0.35, 0.95)
-			draw_arc(world_pt, icon_sz * 0.62, 0.0, TAU, 20, badge_col, 2.0, true)
-			var tag := "NULL" if is_null_zone else "?"
-			draw_string(ThemeDB.fallback_font, world_pt + Vector2(icon_sz * 0.35, -icon_sz * 0.35), tag, HORIZONTAL_ALIGNMENT_LEFT, -1, 10, badge_col)
+			draw_arc(world_pt, icon_sz * 0.62, 0.0, TAU, 18, badge_col, 2.0, true)
+			draw_string(ThemeDB.fallback_font, world_pt + Vector2(icon_sz * 0.32, -icon_sz * 0.32), "NULL" if is_null_zone else "?", HORIZONTAL_ALIGNMENT_LEFT, -1, 10, badge_col)
 
-	# 4. Draw real BP survivor standees around starting zone
-	var standee_h := clampf(62.0 * sc, 42.0, 78.0)
+	# 6. Draw real survivor standees in active_survivor_zone
+	var standee_h := clampf(56.0 * sc, 36.0, 72.0)
+	var start_pos := _world_to_screen(graph.zones[active_survivor_zone]["worldCentroid"], tf) if graph.zones.has(active_survivor_zone) else orig + Vector2(TILE_PX * 0.5, TILE_PX * 0.5) * sc
 	for i in range(_survivor_textures.size()):
-		var s_info: Dictionary = _survivor_textures[i]
-		var tex: Texture2D = s_info["tex"]
+		var tex: Texture2D = _survivor_textures[i]["tex"]
 		var aspect := float(tex.get_width()) / maxf(1.0, float(tex.get_height()))
 		var sz := Vector2(standee_h * aspect, standee_h)
-		var offset := Vector2((float(i) - 1.5) * (standee_h * 0.55), 0.0)
-		var pos := start_world_pos + offset
+		var pos := start_pos + Vector2((float(i) - 1.5) * (standee_h * 0.45), 14.0)
 		draw_texture_rect(tex, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.85), sz), false)
 
-	# 5. Draw real BP zombie standees at mission spawn/zombie anchors
+	# 7. Draw real zombie standees
 	for j in range(mini(_zombie_textures.size(), zombie_anchor_positions.size())):
-		var z_info: Dictionary = _zombie_textures[j]
-		var tex: Texture2D = z_info["tex"]
+		var tex: Texture2D = _zombie_textures[j]["tex"]
 		var aspect := float(tex.get_width()) / maxf(1.0, float(tex.get_height()))
-		var z_h := standee_h * 0.92
+		var z_h := standee_h * 0.88
 		var sz := Vector2(z_h * aspect, z_h)
-		var pos := zombie_anchor_positions[j] + Vector2(18.0, 8.0)
+		var pos := zombie_anchor_positions[j] + Vector2(14.0, 6.0)
 		draw_texture_rect(tex, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.85), sz), false)
 
 
 func _resolve_token_texture(tok_type: String, tok_color: String) -> Texture2D:
-	# Lookup strictly inside manifest-loaded _token_textures by category & color
 	for tid in _token_textures:
 		var entry: Dictionary = _token_textures[tid]
 		var meta: Dictionary = entry["meta"]
@@ -246,10 +329,8 @@ func _resolve_token_texture(tok_type: String, tok_color: String) -> Texture2D:
 			return entry["tex"]
 		elif tok_type == "vault" and ("vault" in nm or cat == "vault"):
 			return entry["tex"]
-	# Fallback within same category if exact color variant not present
 	for tid in _token_textures:
 		var entry: Dictionary = _token_textures[tid]
-		var cat := str(entry["meta"].get("category", "")).to_lower()
-		if cat == tok_type:
+		if str(entry["meta"].get("category", "")).to_lower() == tok_type:
 			return entry["tex"]
 	return null

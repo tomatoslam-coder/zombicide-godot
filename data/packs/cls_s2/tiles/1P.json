@@ -1,0 +1,647 @@
+{
+  "packId": "cls_s2",
+  "schemaVersion": "1.2.0",
+  "tile": {
+    "annotatedImage": "_annotated/1P.jpg",
+    "buildingRooms": [],
+    "dimensions": {
+      "height": 500,
+      "width": 500
+    },
+    "doorOpeningSpawn": {
+      "description": "Green passages separate building zones into distinct rooms. When a door token opens a building, spawn is drawn separately for EACH room (building zone) inside, so room separation determines how many spawn draws occur.",
+      "rule": "per_room"
+    },
+    "links": [
+      {
+        "confidence": 0.7,
+        "from": "1P_z_s1",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 2660,
+        "to": "1P_z_s2",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.7,
+        "from": "1P_z_s1",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 2725,
+        "to": "1P_z_s3",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s1",
+        "openableByDoorToken": false,
+        "sharedBorderPx": 947,
+        "to": "1P_z_s4",
+        "type": "WALL",
+        "wallThickness": "thick"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s2",
+        "sharedBorderPx": 2304,
+        "to": "1P_z_s3",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s2",
+        "sharedBorderPx": 3360,
+        "to": "1P_z_s5",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s3",
+        "sharedBorderPx": 3432,
+        "to": "1P_z_s6",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s4",
+        "sharedBorderPx": 3480,
+        "to": "1P_z_s7",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s5",
+        "sharedBorderPx": 3360,
+        "to": "1P_z_s6",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s7",
+        "sharedBorderPx": 3480,
+        "to": "1P_z_s10",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s8",
+        "sharedBorderPx": 3456,
+        "to": "1P_z_s9",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "1P_z_s9",
+        "sharedBorderPx": 3456,
+        "to": "1P_z_s10",
+        "type": "OPEN"
+      },
+      {
+        "blocksLineOfSight": false,
+        "confidence": 0.95,
+        "destructibleByAbomination": true,
+        "edge": "EAST",
+        "from": "1P_z_s3",
+        "note": "Basketball court barbed-wire fence edge approved by Frankie 2026-12-19: does not block line of sight, zombies treat route as open, Abomination can destroy it.",
+        "shootThrough": true,
+        "to": "1P_z_s4",
+        "type": "BARBED_WIRE",
+        "zombiePathing": "open"
+      },
+      {
+        "blocksLineOfSight": false,
+        "confidence": 0.95,
+        "destructibleByAbomination": true,
+        "edge": "EAST",
+        "from": "1P_z_s6",
+        "note": "Basketball court barbed-wire fence edge approved by Frankie 2026-12-19: does not block line of sight, zombies treat route as open, Abomination can destroy it.",
+        "shootThrough": true,
+        "to": "1P_z_s7",
+        "type": "BARBED_WIRE",
+        "zombiePathing": "open"
+      },
+      {
+        "blocksLineOfSight": false,
+        "confidence": 0.95,
+        "destructibleByAbomination": true,
+        "edge": "SOUTH",
+        "from": "1P_z_s5",
+        "note": "Basketball court barbed-wire fence edge approved by Frankie 2026-12-19: does not block line of sight, zombies treat route as open, Abomination can destroy it.",
+        "shootThrough": true,
+        "to": "1P_z_s8",
+        "type": "BARBED_WIRE",
+        "zombiePathing": "open"
+      },
+      {
+        "blocksLineOfSight": false,
+        "confidence": 0.95,
+        "destructibleByAbomination": true,
+        "edge": "SOUTH",
+        "from": "1P_z_s6",
+        "note": "Basketball court barbed-wire fence edge approved by Frankie 2026-12-19: does not block line of sight, zombies treat route as open, Abomination can destroy it.",
+        "shootThrough": true,
+        "to": "1P_z_s9",
+        "type": "BARBED_WIRE",
+        "zombiePathing": "open"
+      }
+    ],
+    "notes": [
+      "Boundaries follow Frankie drawn frames (inside walls); crosswalks split street zones; no room split without passage frame. Green=passage between separate rooms. Orange frame boundary=WALL, openableByDoorToken: mission door token rewrites/opens it. No pre-marked doors. Green passage separation defines rooms: opening a door spawns per room, each building zone draws spawn separately.",
+      "Red frame = very thick wall (Frankie confirmed 2026-12-19): the red-framed area is wall mass, NOT a security corridor/zone. Encoded as type WALL/subtype THICK_WALL, not enterable, no spawn. Links across it are WALL wallThickness=thick, openableByDoorToken=false — door tokens cannot open thick walls. Orange frame boundaries remain openableByDoorToken=true.",
+      "Basketball court fence edges are BARBED_WIRE links: not a line-of-sight blocker, zombies treat the route as open, Abomination can destroy the fence."
+    ],
+    "passages": [],
+    "series": "Classic - Season 2 Prison Outbreak",
+    "sourceImage": "1P.jpg",
+    "tileId": "1P",
+    "zones": [
+      {
+        "bboxNorm": [
+          0.01,
+          0.01,
+          0.682,
+          0.08
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 189,
+          "red": 1378
+        },
+        "centroidNorm": [
+          0.347,
+          0.044
+        ],
+        "code": "S1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s1",
+        "label": "Thick Wall S1",
+        "polygonNorm": [
+          [
+            0.01,
+            0.01
+          ],
+          [
+            0.682,
+            0.01
+          ],
+          [
+            0.682,
+            0.08
+          ],
+          [
+            0.01,
+            0.078
+          ]
+        ],
+        "subtype": "THICK_WALL",
+        "tags": [
+          "WALL",
+          "THICK_WALL",
+          "LOS_BLOCKER",
+          "NOT_ENTERABLE"
+        ],
+        "type": "WALL"
+      },
+      {
+        "bboxNorm": [
+          0.016,
+          0.102,
+          0.294,
+          0.292
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 952,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.155,
+          0.197
+        ],
+        "code": "S2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s2",
+        "label": "Street S2",
+        "polygonNorm": [
+          [
+            0.016,
+            0.102
+          ],
+          [
+            0.294,
+            0.102
+          ],
+          [
+            0.294,
+            0.292
+          ],
+          [
+            0.016,
+            0.292
+          ]
+        ],
+        "subtype": "ALLEY",
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "ALLEY"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.308,
+          0.102,
+          0.592,
+          0.292
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 964,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.45,
+          0.197
+        ],
+        "code": "S3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s3",
+        "label": "Street S3",
+        "polygonNorm": [
+          [
+            0.308,
+            0.102
+          ],
+          [
+            0.592,
+            0.102
+          ],
+          [
+            0.592,
+            0.292
+          ],
+          [
+            0.308,
+            0.292
+          ]
+        ],
+        "subtype": "ALLEY",
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "ALLEY"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.704,
+          0.006,
+          0.992,
+          0.292
+        ],
+        "borderColorVote": {
+          "cyan": 875,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.848,
+          0.149
+        ],
+        "code": "S4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s4",
+        "label": "Street S4",
+        "polygonNorm": [
+          [
+            0.704,
+            0.006
+          ],
+          [
+            0.992,
+            0.006
+          ],
+          [
+            0.992,
+            0.292
+          ],
+          [
+            0.704,
+            0.292
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.016,
+          0.306,
+          0.294,
+          0.584
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 1128,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.155,
+          0.445
+        ],
+        "code": "S5",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s5",
+        "label": "Street S5",
+        "polygonNorm": [
+          [
+            0.016,
+            0.306
+          ],
+          [
+            0.294,
+            0.306
+          ],
+          [
+            0.294,
+            0.584
+          ],
+          [
+            0.016,
+            0.584
+          ]
+        ],
+        "subtype": "ALLEY",
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "ALLEY"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.308,
+          0.306,
+          0.592,
+          0.584
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 1140,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.45,
+          0.445
+        ],
+        "code": "S6",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s6",
+        "label": "Street S6",
+        "polygonNorm": [
+          [
+            0.308,
+            0.306
+          ],
+          [
+            0.592,
+            0.306
+          ],
+          [
+            0.592,
+            0.584
+          ],
+          [
+            0.308,
+            0.584
+          ]
+        ],
+        "subtype": "ALLEY",
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "ALLEY"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.704,
+          0.306,
+          0.992,
+          0.692
+        ],
+        "borderColorVote": {
+          "cyan": 1170,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.848,
+          0.499
+        ],
+        "code": "S7",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s7",
+        "label": "Street S7",
+        "polygonNorm": [
+          [
+            0.704,
+            0.306
+          ],
+          [
+            0.992,
+            0.306
+          ],
+          [
+            0.992,
+            0.692
+          ],
+          [
+            0.704,
+            0.692
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.008,
+          0.706,
+          0.296,
+          0.992
+        ],
+        "borderColorVote": {
+          "cyan": 1019,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.152,
+          0.849
+        ],
+        "code": "S8",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s8",
+        "label": "Street S8",
+        "polygonNorm": [
+          [
+            0.008,
+            0.706
+          ],
+          [
+            0.296,
+            0.706
+          ],
+          [
+            0.296,
+            0.992
+          ],
+          [
+            0.008,
+            0.992
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.31,
+          0.706,
+          0.69,
+          0.992
+        ],
+        "borderColorVote": {
+          "cyan": 1157,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.5,
+          0.849
+        ],
+        "code": "S9",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s9",
+        "label": "Street S9",
+        "polygonNorm": [
+          [
+            0.31,
+            0.706
+          ],
+          [
+            0.69,
+            0.706
+          ],
+          [
+            0.69,
+            0.992
+          ],
+          [
+            0.31,
+            0.992
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.704,
+          0.706,
+          0.992,
+          0.992
+        ],
+        "borderColorVote": {
+          "cyan": 875,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.848,
+          0.849
+        ],
+        "code": "S10",
+        "confidence": 0.9,
+        "features": [],
+        "id": "1P_z_s10",
+        "label": "Street S10",
+        "polygonNorm": [
+          [
+            0.704,
+            0.706
+          ],
+          [
+            0.992,
+            0.706
+          ],
+          [
+            0.992,
+            0.992
+          ],
+          [
+            0.704,
+            0.992
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      }
+    ]
+  },
+  "tileId": "1P",
+  "uncertain": []
+}

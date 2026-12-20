@@ -1,0 +1,415 @@
+{
+  "packId": "cls_an",
+  "schemaVersion": "1.1.0",
+  "tile": {
+    "dimensions": {
+      "height": 250,
+      "width": 250
+    },
+    "links": [
+      {
+        "adjacentDiagonal": true,
+        "confidence": 0.7,
+        "edge": "NW_PLANKS",
+        "from": "10V_z_building_cross",
+        "notes": "Plank ends count as adjacent; diagonal movement allowed across plank.",
+        "to": "10V_z_hole_center",
+        "type": "PLANK"
+      },
+      {
+        "adjacentDiagonal": true,
+        "confidence": 0.7,
+        "edge": "NE_PLANKS",
+        "from": "10V_z_building_cross",
+        "notes": "Plank ends count as adjacent; diagonal movement allowed across plank.",
+        "to": "10V_z_hole_center",
+        "type": "PLANK"
+      },
+      {
+        "confidence": 0.65,
+        "edge": "BROKEN_WALL",
+        "from": "10V_z_building_cross",
+        "to": "10V_z_hole_center",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.6,
+        "edge": "SOUTH_WEST",
+        "from": "10V_z_building_cross",
+        "to": "10V_z_building_sw",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.6,
+        "edge": "SOUTH_EAST",
+        "from": "10V_z_building_cross",
+        "to": "10V_z_building_se",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.7,
+        "edge": "EAST",
+        "from": "10V_z_building_sw",
+        "to": "10V_z_building_se",
+        "type": "WALL"
+      }
+    ],
+    "notes": [
+      "Middle merged into one cross-shaped room per Frankie; zone count 9 -> 6."
+    ],
+    "orientation": "BUILDING_WITH_HOLE",
+    "series": "Classic - Angry Neighbors",
+    "sourceImage": "10V.png",
+    "tileId": "10V",
+    "zones": [
+      {
+        "bboxNorm": [
+          0,
+          0,
+          0.34,
+          0.28
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "10V_z_street_nw",
+        "label": "Northwest Street Corner",
+        "polygonNorm": [
+          [
+            0,
+            0
+          ],
+          [
+            0.34,
+            0
+          ],
+          [
+            0.34,
+            0.1
+          ],
+          [
+            0.28,
+            0.24
+          ],
+          [
+            0.12,
+            0.28
+          ],
+          [
+            0,
+            0.28
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.66,
+          0,
+          1,
+          0.24
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "10V_z_street_ne",
+        "label": "Northeast Street Corner",
+        "polygonNorm": [
+          [
+            0.66,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.24
+          ],
+          [
+            0.84,
+            0.24
+          ],
+          [
+            0.7,
+            0.12
+          ],
+          [
+            0.66,
+            0.08
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "confidence": 0.75,
+        "features": [
+          "staircase_west",
+          "planks_nw",
+          "planks_ne"
+        ],
+        "id": "10V_z_building_cross",
+        "label": "Cross-shaped Room (around Hole)",
+        "notes": "Frankie: no clear door frame in middle; ONE cross-shaped room, not separate N/W/E/S rooms. Polygon traces around Hole Zone.",
+        "polygonNorm": [
+          [
+            0.36,
+            0
+          ],
+          [
+            0.64,
+            0
+          ],
+          [
+            0.64,
+            0.16
+          ],
+          [
+            0.72,
+            0.24
+          ],
+          [
+            1,
+            0.24
+          ],
+          [
+            1,
+            0.64
+          ],
+          [
+            0.64,
+            0.64
+          ],
+          [
+            0.64,
+            1
+          ],
+          [
+            0.36,
+            1
+          ],
+          [
+            0.36,
+            0.64
+          ],
+          [
+            0,
+            0.64
+          ],
+          [
+            0,
+            0.28
+          ],
+          [
+            0.3,
+            0.28
+          ],
+          [
+            0.36,
+            0.18
+          ],
+          [
+            0.4,
+            0.3
+          ],
+          [
+            0.34,
+            0.42
+          ],
+          [
+            0.38,
+            0.6
+          ],
+          [
+            0.5,
+            0.64
+          ],
+          [
+            0.62,
+            0.6
+          ],
+          [
+            0.66,
+            0.42
+          ],
+          [
+            0.6,
+            0.28
+          ],
+          [
+            0.5,
+            0.24
+          ],
+          [
+            0.42,
+            0.27
+          ],
+          [
+            0.36,
+            0.18
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.34,
+          0.27,
+          0.66,
+          0.64
+        ],
+        "confidence": 0.75,
+        "features": [
+          "planks_nw",
+          "planks_ne"
+        ],
+        "id": "10V_z_hole_center",
+        "label": "Central Hole Zone",
+        "polygonNorm": [
+          [
+            0.42,
+            0.27
+          ],
+          [
+            0.58,
+            0.27
+          ],
+          [
+            0.66,
+            0.38
+          ],
+          [
+            0.64,
+            0.56
+          ],
+          [
+            0.54,
+            0.64
+          ],
+          [
+            0.42,
+            0.62
+          ],
+          [
+            0.34,
+            0.5
+          ],
+          [
+            0.35,
+            0.36
+          ]
+        ],
+        "rules": {
+          "doorOpeningSpawns": false,
+          "enterable": true,
+          "exitExtraActions": 2,
+          "losAsStreet": true,
+          "searchable": false
+        },
+        "tags": [
+          "HOLE_ZONE",
+          "ENTERABLE",
+          "LOS_AS_STREET",
+          "EXIT_COST_PLUS_2_ACTIONS",
+          "NO_SEARCH",
+          "DOOR_OPENING_NO_SPAWN"
+        ],
+        "type": "SPECIAL_ZONE"
+      },
+      {
+        "bboxNorm": [
+          0.02,
+          0.66,
+          0.34,
+          0.98
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "10V_z_building_sw",
+        "label": "Southwest Room",
+        "polygonNorm": [
+          [
+            0.02,
+            0.66
+          ],
+          [
+            0.34,
+            0.66
+          ],
+          [
+            0.34,
+            0.98
+          ],
+          [
+            0.02,
+            0.98
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.66,
+          0.66,
+          0.98,
+          0.98
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "10V_z_building_se",
+        "label": "Southeast Room",
+        "polygonNorm": [
+          [
+            0.66,
+            0.66
+          ],
+          [
+            0.98,
+            0.66
+          ],
+          [
+            0.98,
+            0.98
+          ],
+          [
+            0.66,
+            0.98
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "10V",
+  "uncertain": []
+}

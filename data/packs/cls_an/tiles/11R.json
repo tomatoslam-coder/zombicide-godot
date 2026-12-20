@@ -1,0 +1,378 @@
+{
+  "packId": "cls_an",
+  "schemaVersion": "1.1.0",
+  "tile": {
+    "dimensions": {
+      "height": 250,
+      "width": 250
+    },
+    "links": [
+      {
+        "confidence": 0.9,
+        "edge": "CROSSWALK",
+        "from": "11R_z_street_nw",
+        "to": "11R_z_street_w",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.9,
+        "edge": "CROSSWALK",
+        "from": "11R_z_street_w",
+        "to": "11R_z_street_sw",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "edge": "CROSSWALK",
+        "from": "11R_z_street_sw",
+        "to": "11R_z_street_s",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "edge": "CROSSWALK",
+        "from": "11R_z_street_s",
+        "to": "11R_z_street_se",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.9,
+        "edge": "CROSSWALK",
+        "from": "11R_z_street_se",
+        "to": "11R_z_street_e",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.9,
+        "edge": "CROSSWALK",
+        "from": "11R_z_street_e",
+        "to": "11R_z_street_ne",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.4,
+        "edge": "SOUTH",
+        "from": "11R_z_building_center",
+        "missionDoor": true,
+        "notes": "Isolated building: no door frame visible; marked mission/task door, position unconfirmed.",
+        "to": "11R_z_street_s",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.85,
+        "edge": "EAST",
+        "from": "11R_z_street_w",
+        "to": "11R_z_building_center",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.85,
+        "edge": "WEST",
+        "from": "11R_z_street_e",
+        "to": "11R_z_building_center",
+        "type": "WALL"
+      }
+    ],
+    "notes": [
+      "Frankie: crosswalks divide streets; 11R has 7 street zones (was 3). Total zones 4 -> 8."
+    ],
+    "orientation": "VERTICAL_STREET",
+    "series": "Classic - Angry Neighbors",
+    "sourceImage": "11R.png",
+    "tileId": "11R",
+    "zones": [
+      {
+        "bboxNorm": [
+          0,
+          0,
+          0.28,
+          0.23
+        ],
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_street_nw",
+        "label": "Northwest Street",
+        "polygonNorm": [
+          [
+            0,
+            0
+          ],
+          [
+            0.28,
+            0
+          ],
+          [
+            0.28,
+            0.23
+          ],
+          [
+            0,
+            0.23
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.23,
+          0.28,
+          0.73
+        ],
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_street_w",
+        "label": "West Street (between crosswalks)",
+        "polygonNorm": [
+          [
+            0,
+            0.23
+          ],
+          [
+            0.28,
+            0.23
+          ],
+          [
+            0.28,
+            0.73
+          ],
+          [
+            0,
+            0.73
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.73,
+          0.28,
+          1
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "11R_z_street_sw",
+        "label": "Southwest Street Corner",
+        "polygonNorm": [
+          [
+            0,
+            0.73
+          ],
+          [
+            0.28,
+            0.73
+          ],
+          [
+            0.28,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.28,
+          0.75,
+          0.72,
+          1
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "11R_z_street_s",
+        "label": "South Street",
+        "notes": "North boundary is sidewalk edge in front of building wall.",
+        "polygonNorm": [
+          [
+            0.28,
+            0.75
+          ],
+          [
+            0.72,
+            0.75
+          ],
+          [
+            0.72,
+            1
+          ],
+          [
+            0.28,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.72,
+          0.73,
+          1,
+          1
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "11R_z_street_se",
+        "label": "Southeast Street Corner",
+        "polygonNorm": [
+          [
+            0.72,
+            0.73
+          ],
+          [
+            1,
+            0.73
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.72,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.72,
+          0.23,
+          1,
+          0.73
+        ],
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_street_e",
+        "label": "East Street (between crosswalks)",
+        "polygonNorm": [
+          [
+            0.72,
+            0.23
+          ],
+          [
+            1,
+            0.23
+          ],
+          [
+            1,
+            0.73
+          ],
+          [
+            0.72,
+            0.73
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.72,
+          0,
+          1,
+          0.23
+        ],
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_street_ne",
+        "label": "Northeast Street",
+        "polygonNorm": [
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.23
+          ],
+          [
+            0.72,
+            0.23
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.295,
+          0.01,
+          0.705,
+          0.735
+        ],
+        "confidence": 0.75,
+        "features": [],
+        "id": "11R_z_building_center",
+        "label": "Central Building Room",
+        "notes": "Polygon tight to wall inner face; south edge at sidewalk. One room; shelving is furniture, no door frame splitting it.",
+        "polygonNorm": [
+          [
+            0.295,
+            0.01
+          ],
+          [
+            0.705,
+            0.01
+          ],
+          [
+            0.705,
+            0.735
+          ],
+          [
+            0.295,
+            0.735
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "11R",
+  "uncertain": []
+}

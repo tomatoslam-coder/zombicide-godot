@@ -1,0 +1,450 @@
+{
+  "packId": "cls_an",
+  "schemaVersion": "1.1.0",
+  "tile": {
+    "dimensions": {
+      "height": 250,
+      "width": 250
+    },
+    "links": [
+      {
+        "confidence": 0.8,
+        "edge": "CROSSWALK",
+        "from": "10R_z_street_nw",
+        "to": "10R_z_street_w",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.8,
+        "edge": "CROSSWALK",
+        "from": "10R_z_street_w",
+        "to": "10R_z_street_sw",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.8,
+        "edge": "CROSSWALK",
+        "from": "10R_z_street_ne",
+        "to": "10R_z_street_e",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.8,
+        "edge": "CROSSWALK",
+        "from": "10R_z_street_e",
+        "to": "10R_z_street_se",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.55,
+        "edge": "SOUTH_BROKEN_WALL",
+        "from": "10R_z_building_n",
+        "to": "10R_z_hole_center",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.45,
+        "edge": "SOUTH",
+        "from": "10R_z_hole_center",
+        "missionDoor": true,
+        "notes": "No clear door frame at 250px; treat as mission/task door until confirmed.",
+        "to": "10R_z_building_s",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.8,
+        "edge": "EAST",
+        "from": "10R_z_street_w",
+        "to": "10R_z_building_n",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.8,
+        "edge": "WEST",
+        "from": "10R_z_street_e",
+        "to": "10R_z_building_s",
+        "type": "WALL"
+      }
+    ],
+    "notes": [
+      "Crosswalks are street-zone dividing lines (Frankie 2026-12-18). Boundaries tight to wall inner face / sidewalk. Hole Zone official rules applied; LOS_BLOCKER removed."
+    ],
+    "orientation": "VERTICAL_STREET",
+    "series": "Classic - Angry Neighbors",
+    "sourceImage": "10R.png",
+    "tileId": "10R",
+    "zones": [
+      {
+        "bboxNorm": [
+          0,
+          0,
+          0.33,
+          0.15
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "10R_z_street_nw",
+        "label": "Northwest Street",
+        "polygonNorm": [
+          [
+            0,
+            0
+          ],
+          [
+            0.33,
+            0
+          ],
+          [
+            0.33,
+            0.15
+          ],
+          [
+            0,
+            0.15
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.15,
+          0.33,
+          0.38
+        ],
+        "confidence": 0.8,
+        "features": [
+          "manhole_cover_left"
+        ],
+        "id": "10R_z_street_w",
+        "label": "West Street (between crosswalks)",
+        "polygonNorm": [
+          [
+            0,
+            0.15
+          ],
+          [
+            0.33,
+            0.15
+          ],
+          [
+            0.33,
+            0.38
+          ],
+          [
+            0,
+            0.38
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.38,
+          0.33,
+          1
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "10R_z_street_sw",
+        "label": "Southwest Street",
+        "polygonNorm": [
+          [
+            0,
+            0.38
+          ],
+          [
+            0.33,
+            0.38
+          ],
+          [
+            0.33,
+            1
+          ],
+          [
+            0.12,
+            1
+          ],
+          [
+            0.05,
+            0.82
+          ],
+          [
+            0,
+            0.72
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.67,
+          0,
+          1,
+          0.15
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "10R_z_street_ne",
+        "label": "Northeast Street",
+        "polygonNorm": [
+          [
+            0.67,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.15
+          ],
+          [
+            0.67,
+            0.15
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.67,
+          0.15,
+          1,
+          0.38
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "10R_z_street_e",
+        "label": "East Street (between crosswalks)",
+        "polygonNorm": [
+          [
+            0.67,
+            0.15
+          ],
+          [
+            1,
+            0.15
+          ],
+          [
+            1,
+            0.38
+          ],
+          [
+            0.67,
+            0.38
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.67,
+          0.38,
+          1,
+          1
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "10R_z_street_se",
+        "label": "Southeast Street",
+        "polygonNorm": [
+          [
+            0.67,
+            0.38
+          ],
+          [
+            1,
+            0.38
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.67,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.35,
+          0,
+          0.65,
+          0.27
+        ],
+        "confidence": 0.75,
+        "features": [],
+        "id": "10R_z_building_n",
+        "label": "North Building Room",
+        "notes": "Polygon tight to inner wall face.",
+        "polygonNorm": [
+          [
+            0.35,
+            0
+          ],
+          [
+            0.65,
+            0
+          ],
+          [
+            0.65,
+            0.2
+          ],
+          [
+            0.6,
+            0.27
+          ],
+          [
+            0.4,
+            0.27
+          ],
+          [
+            0.35,
+            0.2
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.34,
+          0.27,
+          0.66,
+          0.65
+        ],
+        "confidence": 0.7,
+        "features": [],
+        "id": "10R_z_hole_center",
+        "label": "Central Hole Zone",
+        "polygonNorm": [
+          [
+            0.4,
+            0.27
+          ],
+          [
+            0.6,
+            0.27
+          ],
+          [
+            0.66,
+            0.34
+          ],
+          [
+            0.66,
+            0.58
+          ],
+          [
+            0.6,
+            0.65
+          ],
+          [
+            0.4,
+            0.65
+          ],
+          [
+            0.34,
+            0.58
+          ],
+          [
+            0.34,
+            0.34
+          ]
+        ],
+        "rules": {
+          "doorOpeningSpawns": false,
+          "enterable": true,
+          "exitExtraActions": 2,
+          "losAsStreet": true,
+          "searchable": false
+        },
+        "tags": [
+          "HOLE_ZONE",
+          "ENTERABLE",
+          "LOS_AS_STREET",
+          "EXIT_COST_PLUS_2_ACTIONS",
+          "NO_SEARCH",
+          "DOOR_OPENING_NO_SPAWN"
+        ],
+        "type": "SPECIAL_ZONE"
+      },
+      {
+        "bboxNorm": [
+          0.35,
+          0.65,
+          0.65,
+          1
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "10R_z_building_s",
+        "label": "South Building Room",
+        "polygonNorm": [
+          [
+            0.35,
+            0.65
+          ],
+          [
+            0.65,
+            0.65
+          ],
+          [
+            0.65,
+            1
+          ],
+          [
+            0.35,
+            1
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "10R",
+  "uncertain": []
+}

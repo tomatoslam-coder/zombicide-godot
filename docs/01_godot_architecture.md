@@ -8,11 +8,13 @@
 - **程式語言**：**GDScript**
   - **原因**：原生支援 `--headless` 測試、零 C#/.NET AOT 行動端體積膨脹（實測空場景 `arm64-v8a` APK 僅 27 MB，比 Mono 少超過一半）、免除 iOS JIT 限制、與 Godot 場景樹零橋接成本。
 
-## 2. 觸控優先、安全區與舒適度規範
+## 2. 觸控優先、原生 1:1 縮放、安全區與舒適度規範
 
-- **目標畫面**：橫屏優先（`window/handheld/orientation=0`），`stretch/mode="canvas_items"`、`stretch/aspect="expand"`，同時驗收：
-  - **Android 手機橫屏**：`844×390`
-  - **iPad 橫屏**：`1180×820`（及 `1366×1024`）
+- **目標畫面與縮放設定（已修正 Step 0 Viewport 與 Window 不一致問題）**：
+  - 橫屏優先（`window/handheld/orientation=0`），採用 **`window/stretch/mode="disabled"` + `window/stretch/aspect="ignore"`**（原生 1:1 邏輯像素，**`Viewport == Window`**）：
+    - **Android 手機橫屏**：Window `844×390` → Viewport **`844×390`**（絕不把 1280×720 畫布硬縮塞入細視窗；寬度 `< 1000px` 時預設收合右側卡圖抽屜，把 90% 畫面留給棋盤）。
+    - **iPad 橫屏**：Window `1180×820`（及 `1366×1024`）→ Viewport **`1180×820`**（同步展開右側驗證卡圖抽屜）。
+  - 字體 12–18px、觸控按鈕高度 ≥ 36–44px，完全以 Godot 彈性容器（`HBoxContainer`/`VBoxContainer`/`GridContainer`）自適應佈局。
 - **安全區**：根節點 `MarginContainer` 動態讀取 `DisplayServer.get_display_safe_area()`，避開劉海、挖孔與圓角。
 - **零滑鼠專屬互動**：所有操作皆為單指點擊、拖曳平移、雙指縮放，絕無 hover/右鍵/鍵盤專屬功能。
 - **防暈眩與無 Emoji**：嚴禁彩色 Emoji 圖示；嚴禁畫面閃爍、震屏、快速 zoom；所有鏡頭與單位移動採平滑緩動並可點擊略過。

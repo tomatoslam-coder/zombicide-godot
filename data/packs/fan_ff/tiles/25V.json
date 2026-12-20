@@ -1,0 +1,1086 @@
+{
+  "packId": "fan_ff",
+  "schemaVersion": "1.2.0",
+  "tile": {
+    "annotatedImage": "_annotated/25V_FF.jpg",
+    "buildingRooms": [
+      "25V_z_b1",
+      "25V_z_b2"
+    ],
+    "dimensions": {
+      "height": 1000,
+      "width": 1000
+    },
+    "doorOpeningSpawn": {
+      "description": "Green passages separate building zones into distinct rooms. When a door token opens a building, spawn is drawn separately for EACH room (building zone) inside.",
+      "rule": "per_room"
+    },
+    "features": [],
+    "hedgeLinks": [],
+    "hedgeRule": {
+      "blocksLineOfSight": true,
+      "passable": true,
+      "unseenCrossing": "Survivor crossing a hedge into a zone not in line of sight rolls a die; on a 1, spawn an Orc Walker in the destination zone."
+    },
+    "links": [
+      {
+        "atNorm": [
+          0.299,
+          0.173
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 1236,
+          "artLedgePx": 0,
+          "atNorm": [
+            0.299,
+            0.173
+          ],
+          "blackPx": 2447,
+          "segPx": 19120,
+          "whitePx": 144
+        },
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "25V_z_w1",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 0,
+        "to": "25V_z_b1",
+        "type": "WALL",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "atNorm": [
+          0.162,
+          0.326
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 3676,
+          "artLedgePx": 0,
+          "atNorm": [
+            0.162,
+            0.326
+          ],
+          "blackPx": 550,
+          "segPx": 14004,
+          "whitePx": 518
+        },
+        "borderNote": "Mixed bank+ledge along this shared border; split into per-segment links. Segment extents approximate — verify split point on tile.",
+        "borderSegmentPx": 550,
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_w1",
+        "sharedBorderPx": 4002,
+        "to": "25V_z_w3",
+        "type": "OPEN",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "atNorm": [
+          0.162,
+          0.326
+        ],
+        "border": "bank",
+        "borderEvidence": {
+          "artBankPx": 3676,
+          "artLedgePx": 0,
+          "atNorm": [
+            0.162,
+            0.326
+          ],
+          "blackPx": 550,
+          "segPx": 14004,
+          "whitePx": 518
+        },
+        "borderNote": "Mixed bank+ledge along this shared border; split into per-segment links. Segment extents approximate — verify split point on tile.",
+        "borderSegmentPx": 518,
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_w1",
+        "sharedBorderPx": 4002,
+        "to": "25V_z_w3",
+        "type": "OPEN",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "atNorm": [
+          0.721,
+          0.171
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 677,
+          "artLedgePx": 0,
+          "atNorm": [
+            0.721,
+            0.171
+          ],
+          "blackPx": 2484,
+          "segPx": 16877,
+          "whitePx": 215
+        },
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "25V_z_b1",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 0,
+        "to": "25V_z_w2",
+        "type": "WALL",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "confidence": 0.85,
+        "connection": "passage",
+        "from": "25V_z_b1",
+        "sharedBorderPx": 2342,
+        "to": "25V_z_b2",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.844,
+          0.32
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 1199,
+          "artLedgePx": 5,
+          "atNorm": [
+            0.844,
+            0.32
+          ],
+          "blackPx": 618,
+          "segPx": 12754,
+          "whitePx": 458
+        },
+        "borderNote": "Mixed bank+ledge along this shared border; split into per-segment links. Segment extents approximate — verify split point on tile.",
+        "borderSegmentPx": 618,
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_w2",
+        "sharedBorderPx": 4157,
+        "to": "25V_z_w4",
+        "type": "OPEN",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "atNorm": [
+          0.844,
+          0.32
+        ],
+        "border": "bank",
+        "borderEvidence": {
+          "artBankPx": 1199,
+          "artLedgePx": 5,
+          "atNorm": [
+            0.844,
+            0.32
+          ],
+          "blackPx": 618,
+          "segPx": 12754,
+          "whitePx": 458
+        },
+        "borderNote": "Mixed bank+ledge along this shared border; split into per-segment links. Segment extents approximate — verify split point on tile.",
+        "borderSegmentPx": 458,
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_w2",
+        "sharedBorderPx": 4157,
+        "to": "25V_z_w4",
+        "type": "OPEN",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "atNorm": [
+          0.277,
+          0.502
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 735,
+          "artLedgePx": 5,
+          "atNorm": [
+            0.277,
+            0.502
+          ],
+          "blackPx": 2395,
+          "segPx": 8055,
+          "whitePx": 0
+        },
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "25V_z_w3",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 0,
+        "to": "25V_z_b2",
+        "type": "WALL",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "atNorm": [
+          0.164,
+          0.619
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 1345,
+          "artLedgePx": 0,
+          "atNorm": [
+            0.164,
+            0.619
+          ],
+          "blackPx": 2029,
+          "segPx": 8040,
+          "whitePx": 192
+        },
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_w3",
+        "sharedBorderPx": 2453,
+        "to": "25V_z_s1",
+        "type": "OPEN",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "atNorm": [
+          0.715,
+          0.508
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 561,
+          "artLedgePx": 0,
+          "atNorm": [
+            0.715,
+            0.508
+          ],
+          "blackPx": 1614,
+          "segPx": 13572,
+          "whitePx": 0
+        },
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "25V_z_b2",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 0,
+        "to": "25V_z_w4",
+        "type": "WALL",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "25V_z_b2",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 4040,
+        "to": "25V_z_s2",
+        "type": "WALL"
+      },
+      {
+        "atNorm": [
+          0.829,
+          0.622
+        ],
+        "border": "ledge",
+        "borderEvidence": {
+          "artBankPx": 3854,
+          "artLedgePx": 0,
+          "atNorm": [
+            0.829,
+            0.622
+          ],
+          "blackPx": 1714,
+          "segPx": 13755,
+          "whitePx": 338
+        },
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_w4",
+        "sharedBorderPx": 7583,
+        "to": "25V_z_s3",
+        "type": "OPEN",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_s1",
+        "sharedBorderPx": 7396,
+        "to": "25V_z_s2",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "25V_z_s2",
+        "sharedBorderPx": 5346,
+        "to": "25V_z_s3",
+        "type": "OPEN"
+      }
+    ],
+    "notes": [
+      "Yellow frame = hedge strip: an edge between zones, NOT a zone. Hedge blocks line of sight both ways, is passable; survivor crossing into an unseen zone rolls a die, on 1 spawn Orc Walker there. Encoded as type HEDGE / connection open with hedge rule on the link; hedgeLinks lists every zone pair with yellow px along the shared border.",
+      "Waterhole: black inner frame = ledge, white inner frame = bank, PER BORDER SEGMENT — same waterhole can have bank and ledge edges. Each waterhole link carries border: bank|ledge|uncertain plus connection: wall|door|passage|open and borderEvidence (annotated black/white px + framed artwork grey-white bank / all-green ledge px cross-check). Mixed segments are split into two links, one per border type. Enter water +0 AP either edge; leave via bank +0, via ledge survivor +1 AP and zombies cannot; water-to-water survivor +1 AP.",
+      "Green = room passage (separate rooms, open connection, not a door). Orange frame boundary = WALL, openableByDoorToken=true: mission door token forcibly opens it. No pre-marked doors. Opening a door spawns per room."
+    ],
+    "passages": [
+      {
+        "atNorm": [
+          0.509,
+          0.349
+        ],
+        "connects": [
+          "25V_z_b1",
+          "25V_z_b2"
+        ],
+        "edge": null,
+        "size": 319,
+        "type": "PASSAGE"
+      }
+    ],
+    "series": "Fantasy - Friends & Foes",
+    "sourceImage": "25V_FF.jpg",
+    "tileId": "25V",
+    "waterRule": {
+      "enterExtraAP": 0,
+      "leaveViaBank": {
+        "survivorExtraAP": 0,
+        "zombieCanLeave": true
+      },
+      "leaveViaLedge": {
+        "survivorExtraAP": 1,
+        "zombieCanLeave": false
+      },
+      "waterToWaterSurvivorExtraAP": 1
+    },
+    "waterholes": [
+      "25V_z_w1",
+      "25V_z_w2",
+      "25V_z_w3",
+      "25V_z_w4"
+    ],
+    "zones": [
+      {
+        "bboxNorm": [
+          0.021,
+          0.023,
+          0.315,
+          0.341
+        ],
+        "borderColorVote": {
+          "black": 2446,
+          "cyan": 3410,
+          "darkblue": 183,
+          "orange": 0,
+          "red": 0,
+          "white": 3779,
+          "yellow": 0
+        },
+        "borderNote": "Bank/ledge is per border segment, not per zone: see border on each link. Zone subtype is only the majority frame colour.",
+        "centroidNorm": [
+          0.167,
+          0.185
+        ],
+        "code": "W1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_w1",
+        "label": "Waterhole W1",
+        "polygonNorm": [
+          [
+            0.023,
+            0.023
+          ],
+          [
+            0.314,
+            0.023
+          ],
+          [
+            0.314,
+            0.34
+          ],
+          [
+            0.044,
+            0.34
+          ],
+          [
+            0.048,
+            0.095
+          ],
+          [
+            0.047,
+            0.06
+          ],
+          [
+            0.038,
+            0.055
+          ],
+          [
+            0.031,
+            0.062
+          ],
+          [
+            0.031,
+            0.334
+          ],
+          [
+            0.038,
+            0.34
+          ],
+          [
+            0.021,
+            0.34
+          ]
+        ],
+        "subtype": "MIXED_BANK_LEDGE",
+        "tags": [
+          "WATERHOLE",
+          "WATER",
+          "MIXED_BANK_LEDGE"
+        ],
+        "type": "WATERHOLE",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "bboxNorm": [
+          0.383,
+          0.022,
+          0.636,
+          0.322
+        ],
+        "borderColorVote": {
+          "black": 12,
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3224,
+          "red": 106,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.51,
+          0.172
+        ],
+        "code": "B1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_b1",
+        "label": "Building B1",
+        "polygonNorm": [
+          [
+            0.383,
+            0.022
+          ],
+          [
+            0.636,
+            0.022
+          ],
+          [
+            0.636,
+            0.322
+          ],
+          [
+            0.383,
+            0.322
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.709,
+          0.025,
+          0.98,
+          0.334
+        ],
+        "borderColorVote": {
+          "black": 2465,
+          "cyan": 3075,
+          "darkblue": 134,
+          "orange": 0,
+          "red": 0,
+          "white": 3806,
+          "yellow": 0
+        },
+        "borderNote": "Bank/ledge is per border segment, not per zone: see border on each link. Zone subtype is only the majority frame colour.",
+        "centroidNorm": [
+          0.845,
+          0.184
+        ],
+        "code": "W2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_w2",
+        "label": "Waterhole W2",
+        "polygonNorm": [
+          [
+            0.709,
+            0.025
+          ],
+          [
+            0.98,
+            0.025
+          ],
+          [
+            0.98,
+            0.333
+          ],
+          [
+            0.966,
+            0.333
+          ],
+          [
+            0.964,
+            0.048
+          ],
+          [
+            0.954,
+            0.053
+          ],
+          [
+            0.953,
+            0.067
+          ],
+          [
+            0.958,
+            0.334
+          ],
+          [
+            0.709,
+            0.333
+          ]
+        ],
+        "subtype": "MIXED_BANK_LEDGE",
+        "tags": [
+          "WATERHOLE",
+          "WATER",
+          "MIXED_BANK_LEDGE"
+        ],
+        "type": "WATERHOLE",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "bboxNorm": [
+          0.036,
+          0.384,
+          0.279,
+          0.623
+        ],
+        "borderColorVote": {
+          "black": 2328,
+          "cyan": 734,
+          "darkblue": 5,
+          "orange": 0,
+          "red": 0,
+          "white": 868,
+          "yellow": 0
+        },
+        "borderNote": "Bank/ledge is per border segment, not per zone: see border on each link. Zone subtype is only the majority frame colour.",
+        "centroidNorm": [
+          0.16,
+          0.503
+        ],
+        "code": "W3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_w3",
+        "label": "Waterhole W3",
+        "polygonNorm": [
+          [
+            0.073,
+            0.384
+          ],
+          [
+            0.279,
+            0.385
+          ],
+          [
+            0.279,
+            0.621
+          ],
+          [
+            0.042,
+            0.62
+          ],
+          [
+            0.042,
+            0.385
+          ]
+        ],
+        "subtype": "MIXED_BANK_LEDGE",
+        "tags": [
+          "WATERHOLE",
+          "WATER",
+          "MIXED_BANK_LEDGE"
+        ],
+        "type": "WATERHOLE",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "bboxNorm": [
+          0.37,
+          0.374,
+          0.64,
+          0.627
+        ],
+        "borderColorVote": {
+          "black": 322,
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 2952,
+          "red": 6,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.505,
+          0.5
+        ],
+        "code": "B2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_b2",
+        "label": "Building B2",
+        "polygonNorm": [
+          [
+            0.37,
+            0.374
+          ],
+          [
+            0.639,
+            0.374
+          ],
+          [
+            0.639,
+            0.627
+          ],
+          [
+            0.371,
+            0.627
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.704,
+          0.377,
+          0.959,
+          0.633
+        ],
+        "borderColorVote": {
+          "black": 3081,
+          "cyan": 1904,
+          "darkblue": 516,
+          "orange": 0,
+          "red": 0,
+          "white": 1088,
+          "yellow": 0
+        },
+        "borderNote": "Bank/ledge is per border segment, not per zone: see border on each link. Zone subtype is only the majority frame colour.",
+        "centroidNorm": [
+          0.837,
+          0.5
+        ],
+        "code": "W4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_w4",
+        "label": "Waterhole W4",
+        "polygonNorm": [
+          [
+            0.747,
+            0.377
+          ],
+          [
+            0.959,
+            0.377
+          ],
+          [
+            0.958,
+            0.613
+          ],
+          [
+            0.72,
+            0.618
+          ],
+          [
+            0.738,
+            0.629
+          ],
+          [
+            0.825,
+            0.629
+          ],
+          [
+            0.832,
+            0.619
+          ],
+          [
+            0.848,
+            0.629
+          ],
+          [
+            0.958,
+            0.633
+          ],
+          [
+            0.704,
+            0.632
+          ],
+          [
+            0.704,
+            0.379
+          ],
+          [
+            0.712,
+            0.615
+          ],
+          [
+            0.722,
+            0.604
+          ],
+          [
+            0.722,
+            0.378
+          ]
+        ],
+        "subtype": "MIXED_BANK_LEDGE",
+        "tags": [
+          "WATERHOLE",
+          "WATER",
+          "MIXED_BANK_LEDGE"
+        ],
+        "type": "WATERHOLE",
+        "waterRule": {
+          "enterExtraAP": 0,
+          "leaveViaBank": {
+            "survivorExtraAP": 0,
+            "zombieCanLeave": true
+          },
+          "leaveViaLedge": {
+            "survivorExtraAP": 1,
+            "zombieCanLeave": false
+          },
+          "waterToWaterSurvivorExtraAP": 1
+        }
+      },
+      {
+        "bboxNorm": [
+          0.031,
+          0.672,
+          0.308,
+          0.986
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2833,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0,
+          "white": 21,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.17,
+          0.829
+        ],
+        "code": "S1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_s1",
+        "label": "Street S1",
+        "polygonNorm": [
+          [
+            0.032,
+            0.672
+          ],
+          [
+            0.308,
+            0.672
+          ],
+          [
+            0.308,
+            0.986
+          ],
+          [
+            0.032,
+            0.986
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.345,
+          0.673,
+          0.663,
+          0.988
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2598,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0,
+          "white": 1,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.504,
+          0.83
+        ],
+        "code": "S2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_s2",
+        "label": "Street S2",
+        "polygonNorm": [
+          [
+            0.345,
+            0.673
+          ],
+          [
+            0.662,
+            0.673
+          ],
+          [
+            0.663,
+            0.987
+          ],
+          [
+            0.346,
+            0.987
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.706,
+          0.665,
+          0.97,
+          0.979
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 3207,
+          "darkblue": 2,
+          "orange": 0,
+          "red": 0,
+          "white": 3,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.838,
+          0.821
+        ],
+        "code": "S3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "25V_z_s3",
+        "label": "Street S3",
+        "polygonNorm": [
+          [
+            0.706,
+            0.665
+          ],
+          [
+            0.969,
+            0.665
+          ],
+          [
+            0.969,
+            0.978
+          ],
+          [
+            0.707,
+            0.979
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      }
+    ]
+  },
+  "tileId": "25V",
+  "uncertain": [
+    "25V_z_w1<->25V_z_w3: MIXED waterhole border (black 550px / white 518px); split into bank+ledge segment links, verify split point",
+    "25V_z_w2<->25V_z_w4: MIXED waterhole border (black 618px / white 458px); split into bank+ledge segment links, verify split point",
+    "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 25V_z_w1<->25V_z_b1, 25V_z_b1<->25V_z_w2, 25V_z_w3<->25V_z_b2, 25V_z_b2<->25V_z_w4"
+  ]
+}

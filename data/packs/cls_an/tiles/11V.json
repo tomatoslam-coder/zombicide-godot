@@ -1,0 +1,366 @@
+{
+  "packId": "cls_an",
+  "schemaVersion": "1.1.0",
+  "tile": {
+    "dimensions": {
+      "height": 250,
+      "width": 250
+    },
+    "links": [
+      {
+        "confidence": 0.55,
+        "edge": "CROSSWALK_OR_MIDLINE",
+        "from": "11V_z_street_e_n",
+        "to": "11V_z_street_e_s",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.8,
+        "edge": "CROSSWALK",
+        "from": "11V_z_street_e_s",
+        "to": "11V_z_street_s_e",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.7,
+        "edge": "CROSSWALK",
+        "from": "11V_z_street_s_w",
+        "to": "11V_z_street_s_e",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.6,
+        "edge": "SOUTH",
+        "from": "11V_z_building_n",
+        "to": "11V_z_building_center",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.6,
+        "edge": "EAST",
+        "from": "11V_z_building_w",
+        "to": "11V_z_building_center",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.4,
+        "edge": "EAST",
+        "from": "11V_z_building_center",
+        "missionDoor": true,
+        "notes": "Shop entrance/task door position unconfirmed.",
+        "to": "11V_z_street_e_s",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.75,
+        "edge": "SOUTH",
+        "from": "11V_z_building_w",
+        "to": "11V_z_street_s_w",
+        "type": "WALL"
+      }
+    ],
+    "notes": [
+      "Street split by crosswalks applied; east split point low confidence."
+    ],
+    "orientation": "BUILDING_CORNER_STREET",
+    "series": "Classic - Angry Neighbors",
+    "sourceImage": "11V.png",
+    "tileId": "11V",
+    "zones": [
+      {
+        "bboxNorm": [
+          0,
+          0,
+          0.28,
+          0.33
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "11V_z_street_nw",
+        "label": "Northwest Street Corner",
+        "polygonNorm": [
+          [
+            0,
+            0
+          ],
+          [
+            0.28,
+            0
+          ],
+          [
+            0.28,
+            0.3
+          ],
+          [
+            0.1,
+            0.33
+          ],
+          [
+            0,
+            0.3
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.72,
+          0,
+          1,
+          0.4
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "11V_z_street_e_n",
+        "label": "East Street North",
+        "polygonNorm": [
+          [
+            0.72,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.4
+          ],
+          [
+            0.72,
+            0.4
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.72,
+          0.4,
+          1,
+          0.8
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "11V_z_street_e_s",
+        "label": "East Street South",
+        "polygonNorm": [
+          [
+            0.72,
+            0.4
+          ],
+          [
+            1,
+            0.4
+          ],
+          [
+            1,
+            0.8
+          ],
+          [
+            0.72,
+            0.8
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.82,
+          0.5,
+          1
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "11V_z_street_s_w",
+        "label": "South Street West",
+        "polygonNorm": [
+          [
+            0,
+            0.82
+          ],
+          [
+            0.5,
+            0.82
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.5,
+          0.82,
+          1,
+          1
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "11V_z_street_s_e",
+        "label": "South Street East",
+        "polygonNorm": [
+          [
+            0.5,
+            0.82
+          ],
+          [
+            1,
+            0.82
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.5,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.3,
+          0.02,
+          0.7,
+          0.31
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "11V_z_building_n",
+        "label": "Pet Shop North Room",
+        "polygonNorm": [
+          [
+            0.3,
+            0.02
+          ],
+          [
+            0.7,
+            0.02
+          ],
+          [
+            0.7,
+            0.31
+          ],
+          [
+            0.3,
+            0.31
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.02,
+          0.35,
+          0.28,
+          0.8
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "11V_z_building_w",
+        "label": "Pet Shop West Room",
+        "polygonNorm": [
+          [
+            0.02,
+            0.35
+          ],
+          [
+            0.28,
+            0.35
+          ],
+          [
+            0.28,
+            0.8
+          ],
+          [
+            0.02,
+            0.8
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.3,
+          0.33,
+          0.7,
+          0.8
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "11V_z_building_center",
+        "label": "Pet Shop Central Room",
+        "polygonNorm": [
+          [
+            0.3,
+            0.33
+          ],
+          [
+            0.7,
+            0.33
+          ],
+          [
+            0.7,
+            0.8
+          ],
+          [
+            0.3,
+            0.8
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "11V",
+  "uncertain": []
+}

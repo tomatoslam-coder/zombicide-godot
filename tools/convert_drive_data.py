@@ -160,19 +160,19 @@ def convert_tiles(mirror: Path, out_root: Path, errors: list[str], gaps: dict) -
             zone_json_res = None
             img_res = None
 
-            if pack_id in P1_PACKS:
-                # Write per-tile normalized JSON into data/packs/<pack_id>/tiles/<tileCode>.json
-                tile_out = out_root / "data" / "packs" / pack_id / "tiles" / f"{tile_code}.json"
-                write_json(tile_out, {
-                    "schemaVersion": doc.get("schemaVersion"),
-                    "packId": pack_id,
-                    "tileId": tile_code,
-                    "uncertain": file_uncertain,
-                    "tile": tile_obj,
-                })
-                zone_json_res = f"res://data/packs/{pack_id}/tiles/{tile_code}.json"
+            # Write per-tile normalized JSON for all supported 1.2.0 tiles (small JSON, enables real-tile movement graph tests)
+            tile_out = out_root / "data" / "packs" / pack_id / "tiles" / f"{tile_code}.json"
+            write_json(tile_out, {
+                "schemaVersion": doc.get("schemaVersion"),
+                "packId": pack_id,
+                "tileId": tile_code,
+                "uncertain": file_uncertain,
+                "tile": tile_obj,
+            })
+            zone_json_res = f"res://data/packs/{pack_id}/tiles/{tile_code}.json"
 
-                # Locate matching 500x500 tile art in mirror
+            if pack_id in P1_PACKS:
+                # Locate matching 500x500 tile art in mirror (P1 packs only)
                 series_dir = mirror / "assets" / "maps" / ("fan" if pack_id.startswith("fan_") else "cls")
                 src_img = None
                 for ext in (".jpg", ".webp", ".png", ".jpeg"):

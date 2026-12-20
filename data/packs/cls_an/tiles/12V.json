@@ -1,0 +1,308 @@
+{
+  "packId": "cls_an",
+  "schemaVersion": "1.1.0",
+  "tile": {
+    "dimensions": {
+      "height": 250,
+      "width": 250
+    },
+    "links": [
+      {
+        "confidence": 0.55,
+        "edge": "EAST_BROKEN_WALL",
+        "from": "12V_z_hole_w",
+        "to": "12V_z_building_upper",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.55,
+        "edge": "SOUTH",
+        "from": "12V_z_building_upper",
+        "to": "12V_z_building_s",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.55,
+        "edge": "SOUTH_EAST_DOOR_FRAME",
+        "from": "12V_z_building_upper",
+        "to": "12V_z_building_se",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.55,
+        "edge": "EAST",
+        "from": "12V_z_building_s",
+        "to": "12V_z_building_se",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.4,
+        "edge": "EAST",
+        "from": "12V_z_street_sw",
+        "missionDoor": true,
+        "notes": "Entrance/task door unconfirmed.",
+        "to": "12V_z_building_s",
+        "type": "DOOR"
+      }
+    ],
+    "notes": [
+      "Upper rooms merged 6 -> 5 zones; SE room extended to door frame; polygons not rectangles."
+    ],
+    "orientation": "BUILDING_WITH_HOLE",
+    "series": "Classic - Angry Neighbors",
+    "sourceImage": "12V.png",
+    "tileId": "12V",
+    "zones": [
+      {
+        "bboxNorm": [
+          0.02,
+          0.06,
+          0.32,
+          0.72
+        ],
+        "confidence": 0.75,
+        "features": [],
+        "id": "12V_z_hole_w",
+        "label": "West Hole Zone",
+        "polygonNorm": [
+          [
+            0.06,
+            0.08
+          ],
+          [
+            0.24,
+            0.06
+          ],
+          [
+            0.32,
+            0.16
+          ],
+          [
+            0.3,
+            0.3
+          ],
+          [
+            0.24,
+            0.44
+          ],
+          [
+            0.26,
+            0.66
+          ],
+          [
+            0.16,
+            0.72
+          ],
+          [
+            0.04,
+            0.68
+          ],
+          [
+            0.02,
+            0.3
+          ]
+        ],
+        "rules": {
+          "doorOpeningSpawns": false,
+          "enterable": true,
+          "exitExtraActions": 2,
+          "losAsStreet": true,
+          "searchable": false
+        },
+        "tags": [
+          "HOLE_ZONE",
+          "ENTERABLE",
+          "LOS_AS_STREET",
+          "EXIT_COST_PLUS_2_ACTIONS",
+          "NO_SEARCH",
+          "DOOR_OPENING_NO_SPAWN"
+        ],
+        "type": "SPECIAL_ZONE"
+      },
+      {
+        "bboxNorm": [
+          0.3,
+          0.02,
+          0.98,
+          0.7
+        ],
+        "confidence": 0.7,
+        "features": [],
+        "id": "12V_z_building_upper",
+        "label": "Upper Room (one room, incl. counter area)",
+        "notes": "Frankie: right-upper is ONE room, no clear door frame; former north+central merged. Polygon follows wall/counter shape.",
+        "polygonNorm": [
+          [
+            0.34,
+            0.02
+          ],
+          [
+            0.98,
+            0.02
+          ],
+          [
+            0.98,
+            0.44
+          ],
+          [
+            0.56,
+            0.44
+          ],
+          [
+            0.56,
+            0.58
+          ],
+          [
+            0.34,
+            0.7
+          ],
+          [
+            0.3,
+            0.44
+          ],
+          [
+            0.38,
+            0.44
+          ],
+          [
+            0.38,
+            0.3
+          ],
+          [
+            0.3,
+            0.26
+          ],
+          [
+            0.34,
+            0.16
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.74,
+          0.28,
+          1
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "12V_z_street_sw",
+        "label": "Southwest Street Corner",
+        "polygonNorm": [
+          [
+            0,
+            0.74
+          ],
+          [
+            0.28,
+            0.74
+          ],
+          [
+            0.28,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.3,
+          0.74,
+          0.68,
+          0.98
+        ],
+        "confidence": 0.75,
+        "features": [],
+        "id": "12V_z_building_s",
+        "label": "South Room",
+        "polygonNorm": [
+          [
+            0.3,
+            0.74
+          ],
+          [
+            0.68,
+            0.74
+          ],
+          [
+            0.68,
+            0.98
+          ],
+          [
+            0.3,
+            0.98
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.7,
+          0.54,
+          0.98,
+          0.98
+        ],
+        "confidence": 0.75,
+        "features": [],
+        "id": "12V_z_building_se",
+        "label": "Southeast Room (extended to door frame)",
+        "notes": "Extended vertically up to door frame/wall notch per Frankie (was top at 0.72, now 0.54).",
+        "polygonNorm": [
+          [
+            0.7,
+            0.58
+          ],
+          [
+            0.88,
+            0.58
+          ],
+          [
+            0.88,
+            0.54
+          ],
+          [
+            0.98,
+            0.54
+          ],
+          [
+            0.98,
+            0.98
+          ],
+          [
+            0.7,
+            0.98
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "12V",
+  "uncertain": []
+}

@@ -1,0 +1,438 @@
+{
+  "packId": "cls_an",
+  "schemaVersion": "1.1.0",
+  "tile": {
+    "dimensions": {
+      "height": 250,
+      "width": 250
+    },
+    "links": [
+      {
+        "confidence": 0.85,
+        "edge": "CROSSWALK",
+        "from": "12R_z_street_nw",
+        "to": "12R_z_street_w",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "edge": "CROSSWALK",
+        "from": "12R_z_street_w",
+        "to": "12R_z_street_sw",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "edge": "CROSSWALK",
+        "from": "12R_z_street_sw",
+        "to": "12R_z_street_s",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.8,
+        "edge": "CROSSWALK",
+        "from": "12R_z_street_s",
+        "to": "12R_z_street_se",
+        "type": "OPEN"
+      },
+      {
+        "adjacentDiagonal": true,
+        "confidence": 0.65,
+        "edge": "SOUTHWEST_PLANKS",
+        "from": "12R_z_hole_center",
+        "notes": "Plank ends adjacent, diagonal allowed.",
+        "to": "12R_z_street_s",
+        "type": "PLANK"
+      },
+      {
+        "confidence": 0.4,
+        "edge": "SOUTH",
+        "from": "12R_z_building_n",
+        "missionDoor": true,
+        "notes": "Isolated north room; no door frame visible, mission/task door.",
+        "to": "12R_z_hole_center",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.4,
+        "edge": "WEST",
+        "from": "12R_z_building_e",
+        "missionDoor": true,
+        "notes": "Isolated east room; mission/task door unconfirmed.",
+        "to": "12R_z_hole_center",
+        "type": "DOOR"
+      },
+      {
+        "confidence": 0.75,
+        "edge": "EAST",
+        "from": "12R_z_street_w",
+        "to": "12R_z_hole_center",
+        "type": "WALL"
+      }
+    ],
+    "notes": [
+      "Crosswalk street splits + Hole rules + plank link; isolated rooms given mission doors."
+    ],
+    "orientation": "BUILDING_WITH_HOLE",
+    "series": "Classic - Angry Neighbors",
+    "sourceImage": "12R.png",
+    "tileId": "12R",
+    "zones": [
+      {
+        "bboxNorm": [
+          0,
+          0,
+          0.28,
+          0.2
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "12R_z_street_nw",
+        "label": "Northwest Street",
+        "polygonNorm": [
+          [
+            0,
+            0
+          ],
+          [
+            0.28,
+            0
+          ],
+          [
+            0.28,
+            0.2
+          ],
+          [
+            0,
+            0.2
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.2,
+          0.28,
+          0.82
+        ],
+        "confidence": 0.9,
+        "features": [],
+        "id": "12R_z_street_w",
+        "label": "West Street (between crosswalks)",
+        "polygonNorm": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.28,
+            0.2
+          ],
+          [
+            0.28,
+            0.82
+          ],
+          [
+            0,
+            0.82
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0,
+          0.82,
+          0.28,
+          1
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "12R_z_street_sw",
+        "label": "Southwest Street Corner",
+        "polygonNorm": [
+          [
+            0,
+            0.82
+          ],
+          [
+            0.28,
+            0.82
+          ],
+          [
+            0.28,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.28,
+          0.82,
+          0.72,
+          1
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "12R_z_street_s",
+        "label": "South Street",
+        "polygonNorm": [
+          [
+            0.28,
+            0.82
+          ],
+          [
+            0.72,
+            0.82
+          ],
+          [
+            0.72,
+            1
+          ],
+          [
+            0.28,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.72,
+          0.82,
+          1,
+          1
+        ],
+        "confidence": 0.8,
+        "features": [],
+        "id": "12R_z_street_se",
+        "label": "Southeast Street Corner",
+        "polygonNorm": [
+          [
+            0.72,
+            0.82
+          ],
+          [
+            1,
+            0.82
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.72,
+            1
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.68,
+          0,
+          1,
+          0.32
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "12R_z_street_ne",
+        "label": "Northeast Street Corner",
+        "polygonNorm": [
+          [
+            0.68,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0.32
+          ],
+          [
+            0.68,
+            0.32
+          ]
+        ],
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.3,
+          0.02,
+          0.66,
+          0.3
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "12R_z_building_n",
+        "label": "North Room",
+        "polygonNorm": [
+          [
+            0.3,
+            0.02
+          ],
+          [
+            0.66,
+            0.02
+          ],
+          [
+            0.66,
+            0.3
+          ],
+          [
+            0.3,
+            0.3
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.29,
+          0.32,
+          0.66,
+          0.8
+        ],
+        "confidence": 0.75,
+        "features": [
+          "planks_southwest",
+          "planks_northeast"
+        ],
+        "id": "12R_z_hole_center",
+        "label": "Central Hole Zone",
+        "polygonNorm": [
+          [
+            0.32,
+            0.34
+          ],
+          [
+            0.58,
+            0.32
+          ],
+          [
+            0.66,
+            0.42
+          ],
+          [
+            0.66,
+            0.74
+          ],
+          [
+            0.58,
+            0.8
+          ],
+          [
+            0.34,
+            0.8
+          ],
+          [
+            0.29,
+            0.66
+          ],
+          [
+            0.29,
+            0.44
+          ]
+        ],
+        "rules": {
+          "doorOpeningSpawns": false,
+          "enterable": true,
+          "exitExtraActions": 2,
+          "losAsStreet": true,
+          "searchable": false
+        },
+        "tags": [
+          "HOLE_ZONE",
+          "ENTERABLE",
+          "LOS_AS_STREET",
+          "EXIT_COST_PLUS_2_ACTIONS",
+          "NO_SEARCH",
+          "DOOR_OPENING_NO_SPAWN"
+        ],
+        "type": "SPECIAL_ZONE"
+      },
+      {
+        "bboxNorm": [
+          0.7,
+          0.34,
+          0.98,
+          0.8
+        ],
+        "confidence": 0.85,
+        "features": [],
+        "id": "12R_z_building_e",
+        "label": "East Room",
+        "polygonNorm": [
+          [
+            0.7,
+            0.34
+          ],
+          [
+            0.98,
+            0.34
+          ],
+          [
+            0.98,
+            0.8
+          ],
+          [
+            0.7,
+            0.8
+          ]
+        ],
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "12R",
+  "uncertain": []
+}

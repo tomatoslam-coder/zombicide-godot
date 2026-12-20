@@ -1,0 +1,622 @@
+{
+  "packId": "cls_s2",
+  "schemaVersion": "1.2.0",
+  "tile": {
+    "annotatedImage": "_annotated/6P.jpg",
+    "buildingRooms": [
+      "6P_z_b1",
+      "6P_z_b2",
+      "6P_z_b3",
+      "6P_z_b4",
+      "6P_z_b5"
+    ],
+    "dimensions": {
+      "height": 500,
+      "width": 500
+    },
+    "doorOpeningSpawn": {
+      "description": "Green passages separate building zones into distinct rooms. When a door token opens a building, spawn is drawn separately for EACH room (building zone) inside, so room separation determines how many spawn draws occur.",
+      "rule": "per_room"
+    },
+    "features": [],
+    "links": [
+      {
+        "confidence": 0.85,
+        "from": "6P_z_b1",
+        "sharedBorderPx": 1501,
+        "to": "6P_z_b2",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "from": "6P_z_b1",
+        "sharedBorderPx": 830,
+        "to": "6P_z_b4",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "from": "6P_z_b2",
+        "sharedBorderPx": 1258,
+        "to": "6P_z_b3",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "from": "6P_z_b3",
+        "sharedBorderPx": 151,
+        "to": "6P_z_b5",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "from": "6P_z_s1",
+        "sharedBorderPx": 2518,
+        "to": "6P_z_s3",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "6P_z_s2",
+        "sharedBorderPx": 1142,
+        "to": "6P_z_s3",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "from": "6P_z_s3",
+        "sharedBorderPx": 1310,
+        "to": "6P_z_s4",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.7,
+        "from": "6P_z_b2",
+        "note": "Orange building boundary facing central street zone across unzoned corridor strip; mission door token can open this boundary.",
+        "openableByDoorToken": true,
+        "to": "6P_z_s1",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.7,
+        "from": "6P_z_b4",
+        "note": "Orange building boundary facing central street zone across unzoned corridor strip; mission door token can open this boundary.",
+        "openableByDoorToken": true,
+        "to": "6P_z_s1",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.7,
+        "from": "6P_z_b5",
+        "note": "Orange building boundary facing central street zone across unzoned corridor strip; mission door token can open this boundary.",
+        "openableByDoorToken": true,
+        "to": "6P_z_s1",
+        "type": "WALL"
+      }
+    ],
+    "notes": [
+      "Boundaries follow Frankie drawn frames (inside walls); crosswalks split street zones; no room split without passage frame. Green=passage between separate rooms. Orange frame boundary=WALL, openableByDoorToken: mission door token rewrites/opens it. No pre-marked doors. Green passage separation defines rooms: opening a door spawns per room, each building zone draws spawn separately.",
+      "Red frame = very thick wall (Frankie confirmed 2026-12-19): the red-framed area is wall mass, NOT a security corridor/zone. Encoded as type WALL/subtype THICK_WALL, not enterable, no spawn. Links across it are WALL wallThickness=thick, openableByDoorToken=false — door tokens cannot open thick walls. Orange frame boundaries remain openableByDoorToken=true.",
+      "Manhole (purple circle) is in street zone 6P_z_s3. Building cluster B1-B5 is sealed from street except via mission door token opening an orange boundary (WALL links to 6P_z_s1)."
+    ],
+    "passages": [
+      {
+        "atNorm": [
+          0.653,
+          0.138
+        ],
+        "connects": [
+          "6P_z_b2",
+          "6P_z_b3"
+        ],
+        "edge": null,
+        "size": 164,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.346,
+          0.141
+        ],
+        "connects": [
+          "6P_z_b1",
+          "6P_z_b2"
+        ],
+        "edge": null,
+        "size": 122,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.097,
+          0.289
+        ],
+        "connects": [
+          "6P_z_b1",
+          "6P_z_b4"
+        ],
+        "edge": null,
+        "size": 147,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.901,
+          0.305
+        ],
+        "connects": [
+          "6P_z_b3",
+          "6P_z_b5"
+        ],
+        "edge": null,
+        "size": 142,
+        "type": "PASSAGE"
+      }
+    ],
+    "series": "Classic - Season 2 Prison Outbreak",
+    "sourceImage": "6P.jpg",
+    "tileId": "6P",
+    "zones": [
+      {
+        "bboxNorm": [
+          0.028,
+          0.022,
+          0.328,
+          0.272
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 935,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.177,
+          0.148
+        ],
+        "code": "B1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_b1",
+        "label": "Building B1",
+        "polygonNorm": [
+          [
+            0.144,
+            0.022
+          ],
+          [
+            0.326,
+            0.024
+          ],
+          [
+            0.326,
+            0.272
+          ],
+          [
+            0.028,
+            0.272
+          ],
+          [
+            0.028,
+            0.024
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.364,
+          0.024,
+          0.634,
+          0.272
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 669,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.498,
+          0.148
+        ],
+        "code": "B2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_b2",
+        "label": "Building B2",
+        "polygonNorm": [
+          [
+            0.364,
+            0.024
+          ],
+          [
+            0.632,
+            0.024
+          ],
+          [
+            0.632,
+            0.272
+          ],
+          [
+            0.364,
+            0.272
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.672,
+          0.022,
+          0.974,
+          0.274
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 1053,
+          "red": 7
+        },
+        "centroidNorm": [
+          0.823,
+          0.148
+        ],
+        "code": "B3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_b3",
+        "label": "Building B3",
+        "polygonNorm": [
+          [
+            0.794,
+            0.022
+          ],
+          [
+            0.972,
+            0.024
+          ],
+          [
+            0.972,
+            0.272
+          ],
+          [
+            0.674,
+            0.272
+          ],
+          [
+            0.674,
+            0.024
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.022,
+          0.312,
+          0.172,
+          0.652
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 738,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.097,
+          0.482
+        ],
+        "code": "B4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_b4",
+        "label": "Building B4",
+        "polygonNorm": [
+          [
+            0.022,
+            0.312
+          ],
+          [
+            0.172,
+            0.312
+          ],
+          [
+            0.172,
+            0.652
+          ],
+          [
+            0.022,
+            0.652
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.238,
+          0.338,
+          0.766,
+          0.71
+        ],
+        "borderColorVote": {
+          "cyan": 1143,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.502,
+          0.524
+        ],
+        "code": "S1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_s1",
+        "label": "Street S1",
+        "polygonNorm": [
+          [
+            0.26,
+            0.338
+          ],
+          [
+            0.766,
+            0.338
+          ],
+          [
+            0.764,
+            0.708
+          ],
+          [
+            0.24,
+            0.708
+          ],
+          [
+            0.238,
+            0.34
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.828,
+          0.33,
+          0.978,
+          0.65
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 715,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.903,
+          0.49
+        ],
+        "code": "B5",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_b5",
+        "label": "Building B5",
+        "polygonNorm": [
+          [
+            0.828,
+            0.33
+          ],
+          [
+            0.978,
+            0.33
+          ],
+          [
+            0.978,
+            0.65
+          ],
+          [
+            0.828,
+            0.65
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.018,
+          0.72,
+          0.22,
+          0.968
+        ],
+        "borderColorVote": {
+          "cyan": 728,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.118,
+          0.844
+        ],
+        "code": "S2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_s2",
+        "label": "Street S2",
+        "polygonNorm": [
+          [
+            0.02,
+            0.72
+          ],
+          [
+            0.218,
+            0.722
+          ],
+          [
+            0.218,
+            0.966
+          ],
+          [
+            0.018,
+            0.968
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.258,
+          0.748,
+          0.748,
+          0.972
+        ],
+        "borderColorVote": {
+          "cyan": 924,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.503,
+          0.858
+        ],
+        "code": "S3",
+        "confidence": 0.9,
+        "features": [
+          "manhole"
+        ],
+        "id": "6P_z_s3",
+        "label": "Street S3",
+        "polygonNorm": [
+          [
+            0.298,
+            0.748
+          ],
+          [
+            0.746,
+            0.75
+          ],
+          [
+            0.746,
+            0.97
+          ],
+          [
+            0.26,
+            0.97
+          ],
+          [
+            0.26,
+            0.75
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.784,
+          0.724,
+          0.98,
+          0.972
+        ],
+        "borderColorVote": {
+          "cyan": 686,
+          "darkblue": 0,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.883,
+          0.849
+        ],
+        "code": "S4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "6P_z_s4",
+        "label": "Street S4",
+        "polygonNorm": [
+          [
+            0.83,
+            0.724
+          ],
+          [
+            0.98,
+            0.726
+          ],
+          [
+            0.98,
+            0.972
+          ],
+          [
+            0.786,
+            0.97
+          ],
+          [
+            0.786,
+            0.726
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      }
+    ]
+  },
+  "tileId": "6P",
+  "uncertain": []
+}

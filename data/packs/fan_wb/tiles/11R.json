@@ -1,0 +1,753 @@
+{
+  "packId": "fan_wb",
+  "schemaVersion": "1.2.0",
+  "tile": {
+    "annotatedImage": "_annotated/11R_WB.jpg",
+    "buildingRooms": [
+      "11R_z_b1",
+      "11R_z_b2"
+    ],
+    "dimensions": {
+      "height": 1000,
+      "width": 1000
+    },
+    "doorOpeningSpawn": {
+      "description": "Green passages separate building zones into distinct rooms. When a door token opens a building, spawn is drawn separately for EACH room (building zone) inside.",
+      "rule": "per_room"
+    },
+    "features": [],
+    "links": [
+      {
+        "confidence": 0.85,
+        "connection": "passage",
+        "from": "11R_z_b1",
+        "sharedBorderPx": 1242,
+        "to": "11R_z_s1",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "connection": "passage",
+        "from": "11R_z_b1",
+        "sharedBorderPx": 102,
+        "to": "11R_z_s3",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s1",
+        "sharedBorderPx": 0,
+        "to": "11R_z_s2",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s1",
+        "sharedBorderPx": 5859,
+        "to": "11R_z_s4",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s2",
+        "sharedBorderPx": 0,
+        "to": "11R_z_s5",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s3",
+        "sharedBorderPx": 8500,
+        "to": "11R_z_s4",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "11R_z_s3",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 0,
+        "to": "11R_z_b2",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s4",
+        "sharedBorderPx": 0,
+        "to": "11R_z_s5",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s4",
+        "sharedBorderPx": 1692,
+        "to": "11R_z_s6",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s5",
+        "sharedBorderPx": 5742,
+        "to": "11R_z_s7",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.85,
+        "connection": "open",
+        "from": "11R_z_s6",
+        "sharedBorderPx": 0,
+        "to": "11R_z_s7",
+        "type": "OPEN"
+      },
+      {
+        "confidence": 0.7,
+        "connection": "wall",
+        "from": "11R_z_s6",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 0,
+        "to": "11R_z_b2",
+        "type": "WALL"
+      },
+      {
+        "atNorm": [
+          0.016,
+          0.846
+        ],
+        "confidence": 0.8,
+        "connection": "passage",
+        "edge": "WEST_EDGE",
+        "from": "11R_z_b2",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      }
+    ],
+    "notes": [
+      "Whole tile is a tower tile (tower:true on tile and all 9 zones); zones are still BUILDING (searchable) or STREET (not searchable) per rulebook p.6.",
+      "Rampart: blocks movement for survivors and zombies, does NOT block line of sight, can be shot through. Tower LOS: see/shoot over adjacent building zone to beyond; no LOS into rampart-bordered building zone next to tower zone even with open door.",
+      "Green = room passage (separate rooms, open, not a door). Orange boundary without green = WALL openableByDoorToken=true. Opening a door spawns per room.",
+      "Internal crenellated borders between zones are not separately framed by Frankie; rampartEdges lists tile-edge ramparts. Verify internal rampart segments against tile art before engine use."
+    ],
+    "passages": [
+      {
+        "atNorm": [
+          0.341,
+          0.219
+        ],
+        "connects": [
+          "11R_z_b1",
+          "11R_z_s1"
+        ],
+        "edge": null,
+        "size": 208,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.213,
+          0.354
+        ],
+        "connects": [
+          "11R_z_b1",
+          "11R_z_s3"
+        ],
+        "edge": null,
+        "size": 373,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.016,
+          0.846
+        ],
+        "connects": [
+          "11R_z_b2"
+        ],
+        "edge": "WEST_EDGE",
+        "size": 295,
+        "type": "PASSAGE"
+      }
+    ],
+    "rampartEdges": [
+      {
+        "border": "rampart",
+        "confidence": 0.75,
+        "connection": "rampart",
+        "edge": "EAST_EDGE",
+        "from": "11R_z_s2",
+        "note": "Crenellated tile-edge rampart; crossing blocked unless mission setup/opening says otherwise. Verify openings against tile art.",
+        "rampart": {
+          "blocksLineOfSight": false,
+          "blocksMovement": true,
+          "canShootThrough": true,
+          "note": "Rampart cannot be crossed by survivors or zombies; does not block LOS and can be shot through. Actor in a tower zone can see/shoot over an adjacent building zone to zones beyond (building zone counts for range, is not itself a target); no LOS into a building zone bordered by ramparts next to the tower zone, even with an open door."
+        },
+        "to": "EXTERIOR",
+        "type": "RAMPART"
+      },
+      {
+        "border": "rampart",
+        "confidence": 0.75,
+        "connection": "rampart",
+        "edge": "NORTH_EDGE",
+        "from": "11R_z_s2",
+        "note": "Crenellated tile-edge rampart; crossing blocked unless mission setup/opening says otherwise. Verify openings against tile art.",
+        "rampart": {
+          "blocksLineOfSight": false,
+          "blocksMovement": true,
+          "canShootThrough": true,
+          "note": "Rampart cannot be crossed by survivors or zombies; does not block LOS and can be shot through. Actor in a tower zone can see/shoot over an adjacent building zone to zones beyond (building zone counts for range, is not itself a target); no LOS into a building zone bordered by ramparts next to the tower zone, even with an open door."
+        },
+        "to": "EXTERIOR",
+        "type": "RAMPART"
+      },
+      {
+        "border": "rampart",
+        "confidence": 0.75,
+        "connection": "rampart",
+        "edge": "SOUTH_EDGE",
+        "from": "11R_z_b2",
+        "note": "Crenellated tile-edge rampart; crossing blocked unless mission setup/opening says otherwise. Verify openings against tile art.",
+        "rampart": {
+          "blocksLineOfSight": false,
+          "blocksMovement": true,
+          "canShootThrough": true,
+          "note": "Rampart cannot be crossed by survivors or zombies; does not block LOS and can be shot through. Actor in a tower zone can see/shoot over an adjacent building zone to zones beyond (building zone counts for range, is not itself a target); no LOS into a building zone bordered by ramparts next to the tower zone, even with an open door."
+        },
+        "to": "EXTERIOR",
+        "type": "RAMPART"
+      }
+    ],
+    "rampartRule": {
+      "blocksLineOfSight": false,
+      "blocksMovement": true,
+      "canShootThrough": true,
+      "note": "Rampart cannot be crossed by survivors or zombies; does not block LOS and can be shot through. Actor in a tower zone can see/shoot over an adjacent building zone to zones beyond (building zone counts for range, is not itself a target); no LOS into a building zone bordered by ramparts next to the tower zone, even with an open door."
+    },
+    "series": "Fantasy - Wulfsburg",
+    "sourceImage": "11R_WB.jpg",
+    "tileId": "11R",
+    "tower": true,
+    "zones": [
+      {
+        "bboxNorm": [
+          0.079,
+          0.081,
+          0.31,
+          0.322
+        ],
+        "borderColorVote": {
+          "black": 376,
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 2909,
+          "red": 0,
+          "white": 0,
+          "yellow": 1
+        },
+        "centroidNorm": [
+          0.194,
+          0.202
+        ],
+        "code": "B1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_b1",
+        "label": "Building B1",
+        "polygonNorm": [
+          [
+            0.152,
+            0.081
+          ],
+          [
+            0.309,
+            0.082
+          ],
+          [
+            0.309,
+            0.321
+          ],
+          [
+            0.08,
+            0.321
+          ],
+          [
+            0.08,
+            0.082
+          ]
+        ],
+        "searchable": true,
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.365,
+          0.058,
+          0.572,
+          0.336
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2637,
+          "darkblue": 229,
+          "orange": 0,
+          "red": 0,
+          "white": 4,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.468,
+          0.197
+        ],
+        "code": "S1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_s1",
+        "label": "Street S1",
+        "polygonNorm": [
+          [
+            0.366,
+            0.058
+          ],
+          [
+            0.572,
+            0.058
+          ],
+          [
+            0.571,
+            0.336
+          ],
+          [
+            0.365,
+            0.335
+          ]
+        ],
+        "searchable": false,
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.681,
+          0.025,
+          0.982,
+          0.316
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 3338,
+          "darkblue": 219,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.832,
+          0.17
+        ],
+        "code": "S2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_s2",
+        "label": "Street S2",
+        "polygonNorm": [
+          [
+            0.681,
+            0.025
+          ],
+          [
+            0.982,
+            0.025
+          ],
+          [
+            0.982,
+            0.315
+          ],
+          [
+            0.681,
+            0.315
+          ]
+        ],
+        "searchable": false,
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.073,
+          0.381,
+          0.339,
+          0.638
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2882,
+          "darkblue": 277,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.206,
+          0.509
+        ],
+        "code": "S3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_s3",
+        "label": "Street S3",
+        "polygonNorm": [
+          [
+            0.102,
+            0.381
+          ],
+          [
+            0.339,
+            0.382
+          ],
+          [
+            0.339,
+            0.637
+          ],
+          [
+            0.073,
+            0.637
+          ],
+          [
+            0.073,
+            0.382
+          ]
+        ],
+        "searchable": false,
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.366,
+          0.367,
+          0.57,
+          0.631
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2690,
+          "darkblue": 9,
+          "orange": 0,
+          "red": 0,
+          "white": 1,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.468,
+          0.499
+        ],
+        "code": "S4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_s4",
+        "label": "Street S4",
+        "polygonNorm": [
+          [
+            0.366,
+            0.367
+          ],
+          [
+            0.569,
+            0.367
+          ],
+          [
+            0.569,
+            0.631
+          ],
+          [
+            0.366,
+            0.631
+          ]
+        ],
+        "searchable": false,
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.678,
+          0.379,
+          0.932,
+          0.637
+        ],
+        "borderColorVote": {
+          "black": 3,
+          "cyan": 2632,
+          "darkblue": 314,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.805,
+          0.508
+        ],
+        "code": "S5",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_s5",
+        "label": "Street S5",
+        "polygonNorm": [
+          [
+            0.678,
+            0.379
+          ],
+          [
+            0.931,
+            0.379
+          ],
+          [
+            0.931,
+            0.637
+          ],
+          [
+            0.678,
+            0.635
+          ]
+        ],
+        "searchable": false,
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.417,
+          0.667,
+          0.63,
+          0.933
+        ],
+        "borderColorVote": {
+          "black": 6,
+          "cyan": 2457,
+          "darkblue": 59,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.514,
+          0.824
+        ],
+        "code": "S6",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_s6",
+        "label": "Street S6",
+        "polygonNorm": [
+          [
+            0.417,
+            0.667
+          ],
+          [
+            0.486,
+            0.667
+          ],
+          [
+            0.493,
+            0.756
+          ],
+          [
+            0.629,
+            0.756
+          ],
+          [
+            0.629,
+            0.933
+          ],
+          [
+            0.42,
+            0.93
+          ]
+        ],
+        "searchable": false,
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.695,
+          0.673,
+          0.928,
+          0.913
+        ],
+        "borderColorVote": {
+          "black": 0,
+          "cyan": 2414,
+          "darkblue": 191,
+          "orange": 0,
+          "red": 0,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.811,
+          0.793
+        ],
+        "code": "S7",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_s7",
+        "label": "Street S7",
+        "polygonNorm": [
+          [
+            0.695,
+            0.673
+          ],
+          [
+            0.928,
+            0.673
+          ],
+          [
+            0.928,
+            0.913
+          ],
+          [
+            0.695,
+            0.913
+          ]
+        ],
+        "searchable": false,
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.044,
+          0.715,
+          0.3,
+          0.977
+        ],
+        "borderColorVote": {
+          "black": 286,
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3074,
+          "red": 6,
+          "white": 0,
+          "yellow": 0
+        },
+        "centroidNorm": [
+          0.172,
+          0.846
+        ],
+        "code": "B2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "11R_z_b2",
+        "label": "Building B2",
+        "polygonNorm": [
+          [
+            0.054,
+            0.715
+          ],
+          [
+            0.3,
+            0.716
+          ],
+          [
+            0.3,
+            0.976
+          ],
+          [
+            0.045,
+            0.977
+          ],
+          [
+            0.044,
+            0.716
+          ]
+        ],
+        "searchable": true,
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER",
+          "TOWER"
+        ],
+        "tower": true,
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "11R",
+  "uncertain": [
+    "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
+  ]
+}
