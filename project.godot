@@ -1,0 +1,38 @@
+; Engine configuration file.
+; Godot 4.7.2-stable — Zombicide Tactical Engine (Offline iPad + Android)
+
+config_version=5
+
+[application]
+
+config/name="Zombicide Tactical"
+config/description="Offline Zombicide Tactical Boardgame Engine for iPad & Android"
+config/version="0.1.0-step0"
+run/main_scene="res://scenes/main_menu.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon=""
+
+[autoload]
+
+DataRegistry="*res://scripts/autoload/data_registry.gd"
+GameState="*res://scripts/autoload/game_state.gd"
+SaveManager="*res://scripts/autoload/save_manager.gd"
+AudioManager="*res://scripts/autoload/audio_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=0
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

@@ -1,0 +1,27 @@
+# Godot 4+ caches
+.godot/
+*.translation
+
+# Build outputs
+build/
+*.apk
+*.aab
+*.ipa
+*.pck
+*.xcarchive
+
+# Signing secrets & credentials (NEVER commit!)
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+*.cer
+*.pem
+*secret*
+*credentials*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
