@@ -1,0 +1,5462 @@
+{
+  "missions": [
+    {
+      "difficulty": "Medium",
+      "id": "cls_s2_m00",
+      "minutes": 90,
+      "name": "Tutorial: The Break-In",
+      "number": "M00",
+      "objectives": [
+        "Find the violet key: take the violet Objective, hidden face down among the red Objectives in the marked rooms; a green Objective among them wakes an Abomination.",
+        "Enter the prison: open the neutral prison main entry door and get every Survivor to the Exit; a Survivor may leave through the Exit Zone at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.97,
+            0.06
+          ],
+          "note": "Police car, spans 3P/18P boundary",
+          "tile": "3P",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "3P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.42,
+            0.42
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "3P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "3P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.42
+          ],
+          "color": "green",
+          "note": "Open door",
+          "tile": "3P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "3P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.42
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "18P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "18P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.42
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "18P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "18P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.42,
+            0.42
+          ],
+          "note": "Player starting area",
+          "tile": "18P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "18P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.42
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "18P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "18P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.42
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "18P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "18P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.42,
+            0.65
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "3P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "3P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.04
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "17P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "17P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.02
+          ],
+          "note": "Police car spanning tile corner 3P/18P/17P/4P",
+          "tile": "4P",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "4P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "17P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "17P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.24,
+            0.5
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.74,
+            0.5
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.87,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "17P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "17P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.5
+          ],
+          "color": "green",
+          "note": "Open door on 17P/4P boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "17P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.42,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "4P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.58,
+            0.73
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "4P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "4P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.94
+          ],
+          "color": "violet",
+          "note": "Violet Spawn Zone, inactive until violet Objective taken",
+          "tile": "17P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "17P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.97,
+            0.94
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "4P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S7",
+          "zoneId": "4P_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.45
+          ],
+          "color": "violet",
+          "note": "Violet prison main entry door",
+          "tile": "1P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "1P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.87
+          ],
+          "color": "red",
+          "note": "Spawn Zone inside courtyard",
+          "tile": "1P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "1P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.87
+          ],
+          "note": "Exit Zone on 1P/2P boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "1P",
+          "type": "exit",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "1P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.96
+          ],
+          "note": "Neutral prison main entry door below Exit, on 1P/2P boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "1P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "1P_z_s2"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "The green Objective is shuffled face down with the red ones; taking it immediately places an Abomination in that Zone (or a Fatty and two Walkers if the Abomination is already in play).",
+        "The violet Objective is shuffled face down with the red ones; taking it allows the violet prison main entry door to be opened.",
+        "Taking the violet Objective activates the violet Spawn Zone (silent alarm).",
+        "Cars may be used. Police cars may be Searched repeatedly: draw until a weapon is found and discard the rest; an Aaahh! card spawns a Walker and interrupts the Search as usual."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "3P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "18P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "17P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "4P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "1P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "2P"
+        }
+      ],
+      "tilesNeeded": [
+        "1P",
+        "2P",
+        "3P",
+        "4P",
+        "17P",
+        "18P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s2_m01",
+      "minutes": 150,
+      "name": "The Blueprints",
+      "number": "M01",
+      "objectives": [
+        "Take all red Objectives (maps, blueprints and anything useful) in the marked places of interest.",
+        "Fall back inside the prison with the remaining Survivors, lock the violet gate and white doors, and kill every Zombie that entered until none has an open path to the Survivors; at least one Survivor must be inside the prison safe area."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.47,
+            0.53
+          ],
+          "note": "Observation tower: Rifle + Scope cards",
+          "tile": "2P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "2P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.01,
+            0.05
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge, near 2P boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "3P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "3P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.27
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "3P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "3P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.95
+          ],
+          "color": "green",
+          "note": "Open door",
+          "tile": "3P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "3P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.01,
+            0.05
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge, near 3P boundary",
+          "tile": "1P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S10",
+          "zoneId": "1P_z_s10"
+        },
+        {
+          "approxTileXY": [
+            0.54,
+            0.53
+          ],
+          "color": "red",
+          "note": "Red X objective in observation tower",
+          "tile": "1P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "1P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.54,
+            0.77
+          ],
+          "note": "Marker 1: Berserker Abomination starts here",
+          "tile": "1P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "1P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.44,
+            0.95
+          ],
+          "note": "Prison main entry door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "2P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "2P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.43
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.65,
+            0.32
+          ],
+          "note": "Prison main entry door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "9P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.97
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge near 6P boundary",
+          "tile": "9P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "9P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.1
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "18P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "18P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.5
+          ],
+          "note": "Police car",
+          "tile": "18P",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "18P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.77
+          ],
+          "color": "violet",
+          "note": "Violet prison main entry door",
+          "tile": "18P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "18P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.01
+          ],
+          "color": "white",
+          "note": "White cell door on tile boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "5P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.58,
+            0.1
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "5P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.99
+          ],
+          "note": "Pimpimobile spanning 5P/11P and row boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "5P",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "5P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.92
+          ],
+          "color": "green",
+          "note": "Open door",
+          "tile": "5P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "5P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.49
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "6P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.01,
+            0.99
+          ],
+          "note": "Pimpimobile spanning tile corner 9P/18P/6P/16P",
+          "tile": "18P",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "18P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.51
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.12
+          ],
+          "note": "Rotating security gate",
+          "tile": "16P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "16P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.39
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "16P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "16P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.25,
+            0.37
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "16P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "16P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.61
+          ],
+          "color": "yellow",
+          "note": "Yellow Objective (5 XP)",
+          "tile": "16P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "16P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.25,
+            0.61
+          ],
+          "color": "yellow",
+          "note": "Yellow Switch",
+          "tile": "16P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "16P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.76,
+            0.49
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "16P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "16P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.88,
+            0.61
+          ],
+          "color": "white",
+          "note": "White Switch",
+          "tile": "16P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "16P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.78
+          ],
+          "note": "Player starting area",
+          "tile": "16P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "16P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.94
+          ],
+          "color": "violet",
+          "note": "Violet Spawn Zone",
+          "tile": "16P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "16P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.04,
+            0.82
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "16P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "16P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.97,
+            0.82
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "16P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "16P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.25
+          ],
+          "color": "white",
+          "note": "White cell door (diagonal); token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "11P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "11P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.37
+          ],
+          "color": "green",
+          "note": "Open door",
+          "tile": "11P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "11P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.04,
+            0.49
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "11P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "11P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.61
+          ],
+          "color": "green",
+          "note": "Open door",
+          "tile": "11P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "11P_z_s4"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "A Scope and a Rifle card start in the marked observation tower; a Survivor there may spend one Action to take both.",
+        "Activating the yellow Switch rotates the rotating security gate a quarter turn left or right (chosen each use); first activation also takes the yellow Objective for 5 XP.",
+        "Activating the violet Switch opens the violet door; first activation also takes the violet Objective for 5 XP. Resetting the Switch closes the violet door.",
+        "Activating the violet Switch also activates the violet Spawn Zone inside the prison; resetting it stops that Spawn Zone.",
+        "Activating the white Switch opens all white cell doors (spawn Zombies in the whole area when first opened, including the small bottom-right room); first activation also takes the white Objective for 5 XP. Resetting closes the white cell doors.",
+        "A Berserker Abomination starts in the marked Zone by the observation tower.",
+        "Cars may be used. Each pimpimobile may be Searched once and contains a Gunblade. Police cars may be Searched repeatedly for a weapon as usual, with Aaahh! interrupting."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "2P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "3P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "1P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "9P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "18P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "5P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "6P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "16P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "11P"
+        }
+      ],
+      "tilesNeeded": [
+        "1P",
+        "2P",
+        "3P",
+        "5P",
+        "6P",
+        "9P",
+        "11P",
+        "16P",
+        "18P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s2_m02",
+      "minutes": 120,
+      "name": "Finding the Keys",
+      "number": "M02",
+      "objectives": [
+        "Find the keys: take all Objectives in the administrative areas.",
+        "Continue inside the prison: reach the Exit Zone with all Survivors; a Survivor may leave through it at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.15,
+            0.14
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool); token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "10P",
+          "type": "objective",
+          "uncertain": true,
+          "zoneCode": "SEC",
+          "zoneId": "10P_z_security"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.09
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "10P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "10P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.41
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "10P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "10P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.65,
+            0.41
+          ],
+          "note": "Prison main entry door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "10P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "10P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.09
+          ],
+          "note": "Player starting area on 10P/9P boundary",
+          "tile": "10P",
+          "type": "start",
+          "uncertain": true,
+          "zoneCode": "S6",
+          "zoneId": "10P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.95
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "10P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "10P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.55,
+            0.18
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.41
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.41
+          ],
+          "note": "Prison main entry door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "9P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.95
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "9P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "9P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.5
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "4P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "4P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "4P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "4P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.96,
+            0.5
+          ],
+          "color": "green",
+          "note": "Open door near 17P boundary",
+          "tile": "4P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "4P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.94
+          ],
+          "color": "blue",
+          "note": "Blue Spawn Zone, inactive until blue Objective taken",
+          "tile": "4P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "4P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.23,
+            0.5
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.5
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "17P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "17P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.94
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "17P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "17P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.57
+          ],
+          "color": "red",
+          "note": "Spawn Zone inside courtyard",
+          "tile": "2P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "2P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.55,
+            0.57
+          ],
+          "color": "red",
+          "note": "Spawn Zone inside courtyard",
+          "tile": "1P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "1P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.94
+          ],
+          "note": "Exit Zone on 2P/1P boundary",
+          "tile": "2P",
+          "type": "exit",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "2P_z_s2"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "The green Objective is shuffled face down with the red ones; taking it gives 5 XP and immediately places an Abomination in that Zone (or a Fatty and two Walkers if already in play).",
+        "The blue Objective is shuffled face down with the red ones; taking it gives 5 XP and immediately places a Berserker Abomination in that Zone (or a Berserker Fatty and two Berserker Walkers if already in play).",
+        "Taking the blue Objective activates the blue Spawn Zone."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "10P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "9P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "4P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "17P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "2P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "1P"
+        }
+      ],
+      "tilesNeeded": [
+        "1P",
+        "2P",
+        "4P",
+        "9P",
+        "10P",
+        "17P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s2_m03",
+      "minutes": 120,
+      "name": "Concrete Saw",
+      "number": "M03",
+      "objectives": [
+        "Get the Concrete saw (see special rules).",
+        "Open the green door, which only a Concrete saw can open.",
+        "Clean this prison sector: take all Objectives inside the prison and clear the central corridor, white sector and violet sector of Zombies."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.7,
+            0.05
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "8P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.7,
+            0.21
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.7,
+            0.45
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "8P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.7,
+            0.69
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "8P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.7,
+            0.87
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B5",
+          "zoneId": "8P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.05
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "8P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.56,
+            0.87
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "8P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "8P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.47
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "15P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "15P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.25,
+            0.95
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "15P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "15P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.95
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "15P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "15P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.05
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "7P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.05
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B5",
+          "zoneId": "7P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.21
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.45
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "7P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.69
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "7P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.87
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "7P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.47
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "7P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "7P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.94
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge near row boundary",
+          "tile": "9P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S6",
+          "zoneId": "9P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.13
+          ],
+          "note": "Rotating security gate",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "5P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.88,
+            0.04
+          ],
+          "color": "yellow",
+          "note": "Yellow Switch",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "5P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.88,
+            0.16
+          ],
+          "color": "yellow",
+          "note": "Yellow Objective (5 XP)",
+          "tile": "5P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "5P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.31
+          ],
+          "color": "green",
+          "note": "Green door (Concrete saw only)",
+          "tile": "5P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "5P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.34
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.34
+          ],
+          "color": "white",
+          "note": "White Switch",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "5P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.55
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "5P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.88,
+            0.55
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "5P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "5P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.07
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "10P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "10P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.96,
+            0.94
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge near row boundary",
+          "tile": "10P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "10P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.22
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "3P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "3P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.96,
+            0.49
+          ],
+          "color": "red",
+          "note": "Closed door near 17P boundary",
+          "tile": "3P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "3P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.23,
+            0.42
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.48
+          ],
+          "note": "Player starting area",
+          "tile": "17P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.48
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.04,
+            0.48
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "4P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.48
+          ],
+          "color": "green",
+          "note": "Green X objective: Concrete saw",
+          "tile": "4P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.22
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "4P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "4P_z_s3"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "The green X marks the Concrete saw: taking the green Objective gives 5 XP, the Concrete saw card, and a free inventory reorganisation.",
+        "The green door can only be opened with a Concrete saw.",
+        "Activating the violet Switch opens all violet cell doors; first activation also takes the violet Objective for 5 XP. Resetting closes them.",
+        "Activating the white Switch opens all white cell doors; first activation also takes the white Objective for 5 XP. Resetting closes them.",
+        "Activating the yellow Switch rotates the rotating security gate a quarter turn left or right (chosen each use), needed to reach half the building; first activation also takes the yellow Objective for 5 XP."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "8P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "15P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "7P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "9P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "5P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "10P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "3P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 2,
+          "tile": "17P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 2,
+          "tile": "4P"
+        }
+      ],
+      "tilesNeeded": [
+        "3P",
+        "4P",
+        "5P",
+        "7P",
+        "8P",
+        "9P",
+        "10P",
+        "15P",
+        "17P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s2_m04",
+      "minutes": 90,
+      "name": "The Welder",
+      "number": "M04",
+      "objectives": [
+        "Open the violet door; its Switch is in the security room.",
+        "Operate the security gate: a Survivor must activate the rotating security gate from inside via the yellow Switch and will be left alone for a while.",
+        "Find the welder: take the Objective.",
+        "Get all Survivors back into the prison, then lock the violet door and the rotating security gate."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.14,
+            0.14
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "12P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.33
+          ],
+          "color": "white",
+          "note": "White Switch",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.44,
+            0.14
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "12P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.72,
+            0.31
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "12P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.31
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "12P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.71
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "12P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.3,
+            0.91
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B6",
+          "zoneId": "12P_z_b6"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.96
+          ],
+          "color": "white",
+          "note": "White door at tile edge",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.26,
+            0.14
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "SEC",
+          "zoneId": "9P_z_security"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.31
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.42
+          ],
+          "note": "Player starting area",
+          "tile": "9P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "9P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.96
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile corner",
+          "tile": "9P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S6",
+          "zoneId": "9P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.09
+          ],
+          "color": "violet",
+          "note": "Violet Spawn Zone, inactive until violet Switch activated",
+          "tile": "6P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.09
+          ],
+          "color": "yellow",
+          "note": "Yellow Objective (5 XP)",
+          "tile": "6P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.62,
+            0.09
+          ],
+          "color": "yellow",
+          "note": "Yellow Switch",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.45
+          ],
+          "note": "Rotating security gate",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "6P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.32,
+            0.45
+          ],
+          "color": "violet",
+          "note": "Violet door; token centre outside drawn zones (corridor/boundary), nearest enterable zone S1 assigned from 6P zone JSON",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "6P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.93
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "6P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.62,
+            0.93
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.96
+          ],
+          "color": "red",
+          "note": "Spawn Zone on 6P/1P boundary; token centre outside drawn zones (corridor/boundary), nearest enterable zone S2 assigned from 6P zone JSON",
+          "tile": "6P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "6P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.45
+          ],
+          "note": "Extra Zone overlay (welder room)",
+          "tile": "1P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "1P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.45
+          ],
+          "color": "red",
+          "note": "Red X objective: the welder",
+          "tile": "1P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "1P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.63,
+            0.77
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "1P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "1P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.44,
+            0.81
+          ],
+          "note": "Marker 1: Abomination starts here",
+          "tile": "1P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "1P_z_s3"
+        }
+      ],
+      "specialRules": [
+        "The welder Objective gives the Survivor who takes it 5 experience points.",
+        "Activating the violet Switch opens all violet cell doors and the violet door; first activation also takes the violet Objective for 5 XP. Resetting closes the violet doors.",
+        "Activating the white Switch opens all white cell doors and the white door; first activation also takes the white Objective for 5 XP. Resetting closes the white doors.",
+        "The violet Spawn Zone activates when the violet Switch is activated; resetting the Switch shuts it down.",
+        "Activating the yellow Switch rotates the rotating security gate a quarter turn left or right (chosen each use); first activation also takes the yellow Objective for 5 XP.",
+        "An Abomination starts in the marked Zone by the welder; it will break through the barbed wire toward the welder."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "12P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "9P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "6P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "1P"
+        }
+      ],
+      "tilesNeeded": [
+        "1P",
+        "6P",
+        "9P",
+        "12P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s2_m05",
+      "minutes": 150,
+      "name": "An Easy Mission",
+      "number": "M05",
+      "objectives": [
+        "Open the violet and white cells by activating the violet and white Switches.",
+        "Come back: reach the Exit Zone with all remaining Survivors; a Survivor may leave through it at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.08,
+            0.08
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "15P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "15P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.19
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "15P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "15P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.19
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "15P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "15P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.23,
+            0.35
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "15P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "15P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.47
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "15P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "15P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.73
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "15P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "15P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.23,
+            0.73
+          ],
+          "color": "white",
+          "note": "White Switch",
+          "tile": "15P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "15P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.86
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "15P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "15P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.23
+          ],
+          "color": "red",
+          "note": "Closed dining hall door",
+          "tile": "15P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "15P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.77
+          ],
+          "color": "red",
+          "note": "Closed dining hall door",
+          "tile": "15P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "15P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.08
+          ],
+          "color": "violet",
+          "note": "Violet Spawn Zone (dining hall), inactive until violet Switch activated",
+          "tile": "7P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.05
+          ],
+          "note": "Exit Zone",
+          "tile": "7P",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.17
+          ],
+          "note": "Player starting area",
+          "tile": "7P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.09
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.27
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.51
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "7P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.73
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "7P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.91
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "7P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.23,
+            0.03
+          ],
+          "color": "red",
+          "note": "Closed door at tile edge",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.09
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "12P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.21
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.28,
+            0.21
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.8,
+            0.15
+          ],
+          "note": "Gunblade + Riot Shield equipment",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.86,
+            0.37
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.71
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.91
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.09
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "8P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.27
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "8P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.51
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "8P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.73
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.91
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.96
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "8P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "A Gunblade and a Riot Shield start in the guards' checkroom; a Survivor may spend one Action in that Zone to collect this equipment.",
+        "Activating the violet Switch opens all violet cell doors; first activation also takes the violet Objective for 5 XP. This Switch can only be activated once.",
+        "Activating the white Switch opens all white cell doors; first activation also takes the white Objective for 5 XP. This Switch can only be activated once.",
+        "The violet Spawn Zone (dining hall) activates when the violet Switch is activated."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "15P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "7P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "12P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "8P"
+        }
+      ],
+      "tilesNeeded": [
+        "7P",
+        "8P",
+        "12P",
+        "15P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s2_m06",
+      "minutes": 150,
+      "name": "Rescue Mission",
+      "number": "M06",
+      "objectives": [
+        "Open the violet doors by activating the violet Switch, reuniting the team.",
+        "Open the white doors by activating the white Switch; they are the only thing between the team and the exit.",
+        "No one gets left behind: reach the Exit Zone with all Survivors; a Survivor may leave through it at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.12,
+            0.06
+          ],
+          "color": "white",
+          "note": "White Switch",
+          "tile": "14P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "14P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.18,
+            0.26
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "14P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "14P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.82
+          ],
+          "note": "Player starting area (group 1)",
+          "tile": "14P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "14P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.99
+          ],
+          "color": "violet",
+          "note": "Violet cell door on row boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "14P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "14P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.17
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "12P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.06
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "12P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "12P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.28
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.28
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.98,
+            0.12
+          ],
+          "color": "white",
+          "note": "White cell door near 6P boundary",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.39
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "12P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.04,
+            0.71
+          ],
+          "color": "green",
+          "note": "Open door",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.32,
+            0.72
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "12P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.32,
+            0.9
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B6",
+          "zoneId": "12P_z_b6"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.99
+          ],
+          "color": "violet",
+          "note": "Violet cell door on row boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.48,
+            0.29
+          ],
+          "color": "violet",
+          "note": "Violet door; token centre outside drawn zones (corridor/boundary), nearest enterable zone B2 assigned from 6P zone JSON",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "6P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.96,
+            0.94
+          ],
+          "note": "Exit Zone at tile edge",
+          "tile": "6P",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "6P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.15
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "15P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "15P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.79
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "15P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "15P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.85
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "15P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "15P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.97
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "15P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "15P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.11
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "11P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "11P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.32,
+            0.11
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "11P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "11P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.32,
+            0.23
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "11P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "11P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.23
+          ],
+          "color": "red",
+          "note": "Closed door (diagonal)",
+          "tile": "11P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "11P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.63
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "11P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "11P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.85
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "11P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "11P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.97
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "11P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "11P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.47
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "10P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "10P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.42,
+            0.43
+          ],
+          "note": "Player starting area (group 2)",
+          "tile": "10P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "10P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.83
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "10P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "SEC",
+          "zoneId": "10P_z_security"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "The team is split in two: divide Survivors into two equal groups (choose which group gets the extra Survivor if odd, after distributing starting Equipment); each group starts in one of the two starting areas.",
+        "Activating the violet Switch opens all violet cell doors and the violet door; first activation also takes the violet Objective for 5 XP. This Switch can only be activated once.",
+        "Activating the white Switch opens all white cell doors; first activation also takes the white Objective for 5 XP. This Switch can only be activated once."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "14P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "12P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "6P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "15P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "11P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "10P"
+        }
+      ],
+      "tilesNeeded": [
+        "6P",
+        "10P",
+        "11P",
+        "12P",
+        "14P",
+        "15P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s2_m07",
+      "minutes": 120,
+      "name": "The Haven",
+      "number": "M07",
+      "objectives": [
+        "Open the violet doors by activating the violet Switch.",
+        "Open the white doors by activating the white Switch.",
+        "Body count: after the previous two objectives, the mission succeeds as soon as no Zombies are left on the board."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.86,
+            0.82
+          ],
+          "color": "red",
+          "note": "Spawn Zone",
+          "tile": "2P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "2P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.82
+          ],
+          "color": "violet",
+          "note": "Violet prison main entry door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "2P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "2P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.82
+          ],
+          "note": "Marker 1: Abomination starts here (yard)",
+          "tile": "2P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "2P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.86,
+            0.15
+          ],
+          "color": "red",
+          "note": "Spawn Zone",
+          "tile": "1P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "1P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.15
+          ],
+          "color": "white",
+          "note": "White prison main entry door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "1P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "1P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.46
+          ],
+          "color": "red",
+          "note": "Spawn Zone",
+          "tile": "6P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.4
+          ],
+          "note": "Police car",
+          "tile": "6P",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "6P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.34
+          ],
+          "color": "white",
+          "note": "White Switch; token centre outside drawn zones (corridor/boundary), nearest enterable zone B4 assigned from 6P zone JSON",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.46
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "6P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.65
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "6P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.65,
+            0.82
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre outside drawn zones (corridor/boundary), nearest enterable zone B2 assigned from 6P zone JSON",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "6P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.82
+          ],
+          "color": "white",
+          "note": "White cell door; token centre outside drawn zones (corridor/boundary), nearest enterable zone B2 assigned from 6P zone JSON",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "6P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.69,
+            0.12
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B6",
+          "zoneId": "12P_z_b6"
+        },
+        {
+          "approxTileXY": [
+            0.69,
+            0.28
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "12P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.87,
+            0.46
+          ],
+          "note": "Player starting area",
+          "tile": "12P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "12P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.65
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "12P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.65
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "12P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.76,
+            0.74
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "12P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.87,
+            0.91
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.82
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.15
+          ],
+          "note": "Rotating security gate",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "5P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.27
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "5P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.51
+          ],
+          "color": "red",
+          "note": "Spawn Zone",
+          "tile": "5P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.69
+          ],
+          "note": "Police car",
+          "tile": "5P",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "5P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.51
+          ],
+          "color": "yellow",
+          "note": "Yellow Objective (5 XP)",
+          "tile": "5P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "5P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.69
+          ],
+          "color": "yellow",
+          "note": "Yellow Switch; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "5P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "5P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.03
+          ],
+          "color": "red",
+          "note": "Closed door at tile edge",
+          "tile": "7P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.15
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "7P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "7P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.96,
+            0.15
+          ],
+          "color": "violet",
+          "note": "Violet Spawn Zone, inactive until violet Switch activated",
+          "tile": "7P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.27
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "7P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.27
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "7P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.27
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "7P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.72,
+            0.27
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.27
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        }
+      ],
+      "specialRules": [
+        "An Abomination starts in the marked Zone in the yard.",
+        "Activating the violet Switch opens all violet cell doors and the violet door; first activation also takes the violet Objective for 5 XP. Resetting closes the violet doors.",
+        "The violet Spawn Zone activates when the violet Switch is activated; resetting the Switch stops it spawning.",
+        "Activating the white Switch opens all white cell doors and the white door; first activation also takes the white Objective for 5 XP. Resetting closes the white doors.",
+        "Activating the yellow Switch rotates the rotating security gate a quarter turn left or right (chosen each use); first activation also takes the yellow Objective for 5 XP.",
+        "Cars may be used. Two police cars may each be Searched repeatedly for a weapon as usual, with Aaahh! interrupting."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "2P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "6P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "12P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "1P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "5P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "7P"
+        }
+      ],
+      "tilesNeeded": [
+        "1P",
+        "2P",
+        "5P",
+        "6P",
+        "7P",
+        "12P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s2_m08",
+      "minutes": 180,
+      "name": "Foooood!",
+      "number": "M08",
+      "objectives": [
+        "Gather food: take all Objectives in the marked food stores.",
+        "Go back to the yard: return to the starting area with at least eight food cards granted by the Objectives; if a Survivor carrying one of these cards is eliminated, the game is lost."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.37,
+            0.5
+          ],
+          "note": "Police car",
+          "tile": "5P",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "5P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.65,
+            0.5
+          ],
+          "note": "Open door token",
+          "tile": "5P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "5P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.12
+          ],
+          "color": "yellow",
+          "note": "Yellow Objective (5 XP)",
+          "tile": "6P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.69,
+            0.12
+          ],
+          "color": "yellow",
+          "note": "Yellow Switch; token centre just outside drawn B5 boundary, assigned to B5 with paired Yellow Objective",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.13,
+            0.5
+          ],
+          "note": "Rotating security gate",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "6P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.5
+          ],
+          "note": "Open door token",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "6P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.63,
+            0.5
+          ],
+          "note": "Police car",
+          "tile": "6P",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "6P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.25,
+            0.86
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "6P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.86
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "6P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.86
+          ],
+          "color": "white",
+          "note": "White Switch",
+          "tile": "6P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.02
+          ],
+          "note": "Open prison main entry door at tile edge; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "2P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "2P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.14
+          ],
+          "note": "Player starting area (yard)",
+          "tile": "1P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "1P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.98
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile corner",
+          "tile": "2P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S8",
+          "zoneId": "2P_z_s8"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.98
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile corner",
+          "tile": "1P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S10",
+          "zoneId": "1P_z_s10"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.34
+          ],
+          "color": "violet",
+          "note": "Violet Switch; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "9P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.5
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.43,
+            0.26
+          ],
+          "color": "white",
+          "note": "White prison main entry door",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "9P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.43,
+            0.82
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.86
+          ],
+          "note": "Marker 1: one Runner starts here; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "SEC",
+          "zoneId": "9P_z_security"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.5
+          ],
+          "color": "red",
+          "note": "Spawn Zone on 9P/10P boundary",
+          "tile": "9P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "9P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.26
+          ],
+          "color": "violet",
+          "note": "Violet prison main entry door",
+          "tile": "10P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "10P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "10P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "10P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.9
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "10P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "10P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.18
+          ],
+          "note": "Marker 1: one Runner starts here",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.1
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.38
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "12P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.5
+          ],
+          "note": "Marker 1: one Runner starts here",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "12P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.43,
+            0.58
+          ],
+          "note": "Marker 1: one Runner starts here",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "12P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.7
+          ],
+          "color": "green",
+          "note": "Open door (diagonal)",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.86
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "12P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.9
+          ],
+          "note": "Marker 1: one Runner starts here",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "12P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.9
+          ],
+          "note": "Marker 1: one Runner starts here",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.67,
+            0.78
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.87,
+            0.78
+          ],
+          "color": "violet",
+          "note": "Violet cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.86
+          ],
+          "color": "violet",
+          "note": "Violet cell door near 11P boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.18
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "11P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "11P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.18
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "11P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "11P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.13,
+            0.58
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "11P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "11P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.13,
+            0.86
+          ],
+          "color": "red",
+          "note": "Red X objective (food)",
+          "tile": "11P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "11P_z_b1"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "Set aside all Canned Food, Rice and Water cards at the start; each time a red Objective is taken, that Survivor receives one of these cards at random and may reorganise their inventory for free.",
+        "One Runner starts in each marked Zone.",
+        "Activating the violet Switch opens the violet prison main entry and violet cell doors; first activation also takes the violet Objective for 5 XP. Resetting closes them.",
+        "Activating the white Switch opens the white cell doors; first activation also takes the white Objective for 5 XP. Resetting closes them.",
+        "Activating the yellow Switch rotates the rotating security gate a quarter turn left or right (chosen each use); first activation also takes the yellow Objective for 5 XP.",
+        "Cars may be used. Police cars may be Searched repeatedly for a weapon as usual, with Aaahh! interrupting."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "5P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "6P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "2P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "1P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "9P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 2,
+          "tile": "10P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 3,
+          "tile": "12P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 3,
+          "tile": "11P"
+        }
+      ],
+      "tilesNeeded": [
+        "1P",
+        "2P",
+        "5P",
+        "6P",
+        "9P",
+        "10P",
+        "11P",
+        "12P"
+      ],
+      "uncertain": [
+        "Legend lists an Exit Zone but no EXIT token is visible on the map; objective 2 returns to the starting area, so the start Zone likely serves as the exit."
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s2_m09",
+      "minutes": 120,
+      "name": "Endless Cleaning (A Possible End)",
+      "number": "M09",
+      "objectives": [
+        "Find the green master key: take Objectives in the marked warden's rooms until the green one is found; it opens the green door behind which the white Switch sits.",
+        "Open the white and violet cells.",
+        "We have to leave: reach the Exit Zone with all Survivors; a Survivor may leave through it at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.48,
+            0.28
+          ],
+          "color": "violet",
+          "note": "Violet prison main entry door",
+          "tile": "10P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "10P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.8,
+            0.43
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "10P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "10P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.69
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "10P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "10P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.89
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "10P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "10P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.74,
+            0.89
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "10P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "SEC",
+          "zoneId": "10P_z_security"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.95
+          ],
+          "note": "Exit Zone at tile edge",
+          "tile": "10P",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "10P_z_s6"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.69
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B5",
+          "zoneId": "7P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.28,
+            0.69
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "7P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.69
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "7P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.71,
+            0.69
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "7P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.69
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "7P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.69
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "12P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.69,
+            0.1
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B6",
+          "zoneId": "12P_z_b6"
+        },
+        {
+          "approxTileXY": [
+            0.69,
+            0.28
+          ],
+          "color": "white",
+          "note": "White cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "12P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.87,
+            0.05
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "12P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "12P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.87,
+            0.59
+          ],
+          "color": "white",
+          "note": "White Switch; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "12P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.77
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "12P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.99
+          ],
+          "color": "green",
+          "note": "Green door (green master key) on row boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.44,
+            0.09
+          ],
+          "color": "yellow",
+          "note": "Yellow Switch",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.23
+          ],
+          "color": "yellow",
+          "note": "Yellow Objective (5 XP)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.65,
+            0.13
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.86,
+            0.13
+          ],
+          "note": "Rotating security gate; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "SEC",
+          "zoneId": "9P_z_security"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.31
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "9P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.43
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.55
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.65
+          ],
+          "color": "white",
+          "note": "White prison main entry door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "9P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.95
+          ],
+          "color": "blue",
+          "note": "Blue Spawn Zone, inactive until blue Objective taken",
+          "tile": "9P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "9P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.23
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.28,
+            0.23
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.23
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "8P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.23
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "8P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.23
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "8P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.78,
+            0.15
+          ],
+          "note": "Player starting area",
+          "tile": "16P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "16P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.96,
+            0.09
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "16P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "16P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.43
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "16P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "16P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.39,
+            0.43
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "16P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "16P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.43
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "16P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "16P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.43
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool)",
+          "tile": "16P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "16P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.95
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "16P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "16P_z_s5"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "The green Objective is shuffled face down with the red ones; once taken, the green door can be opened, and the taker gains 5 XP.",
+        "The blue Objective is shuffled face down with the red ones; taking it activates the blue Spawn Zone and gives the taker 5 XP.",
+        "Activating the violet Switch opens the violet cell doors and violet prison main entrance; first activation also takes the violet Objective for 5 XP. Resetting closes them.",
+        "Activating the white Switch opens the white cell doors and white prison main entrance; first activation also takes the white Objective for 5 XP. Resetting closes them.",
+        "Activating the yellow Switch rotates the rotating security gate a quarter turn left or right (chosen each use); first activation also takes the yellow Objective for 5 XP."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "10P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "7P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "12P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "9P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "8P"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "16P"
+        }
+      ],
+      "tilesNeeded": [
+        "7P",
+        "8P",
+        "9P",
+        "10P",
+        "12P",
+        "16P"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s2_m10",
+      "minutes": 120,
+      "name": "Prison Is Hell (An Alternative Ending)",
+      "number": "M10",
+      "objectives": [
+        "Find the blue master key: take all marked Objectives in the warden's rooms and find the blue Objective among them; it opens the locked prison main entry.",
+        "Open the violet and white cells and kill every Zombie you see.",
+        "Explore all areas of interest: take all the Objectives to finish the mission."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.95,
+            0.12
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "6P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.3
+          ],
+          "color": "red",
+          "note": "Closed door; token centre outside drawn zones (corridor/boundary), nearest enterable zone B2 assigned from 6P zone JSON",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "6P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.42
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "6P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "6P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.54
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool, outside main building)",
+          "tile": "6P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.94
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "6P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "6P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.3
+          ],
+          "color": "red",
+          "note": "Closed door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "5P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "5P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.54
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool, outside main building)",
+          "tile": "5P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "5P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.94
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile edge",
+          "tile": "5P",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "5P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.1
+          ],
+          "note": "Pimpimobile spanning 18P/17P boundary",
+          "tile": "18P",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "18P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool, outside main building)",
+          "tile": "18P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "18P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.23,
+            0.5
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "18P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "18P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.98
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile corner",
+          "tile": "18P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "18P_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.5
+          ],
+          "note": "Observation tower on 18P/17P boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "18P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "18P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective in observation tower, on 18P/17P boundary; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "18P",
+          "type": "objective",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "18P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.1
+          ],
+          "note": "Player starting area",
+          "tile": "17P",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "17P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.5
+          ],
+          "note": "Pimpimobile",
+          "tile": "17P",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.5
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "17P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "17P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.5
+          ],
+          "color": "red",
+          "note": "Red X objective (face-down pool, outside main building)",
+          "tile": "17P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "17P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.98
+          ],
+          "color": "red",
+          "note": "Spawn Zone at tile corner",
+          "tile": "17P",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S7",
+          "zoneId": "17P_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.7
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B5",
+          "zoneId": "8P_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.28,
+            0.7
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "8P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.7
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "8P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.72,
+            0.7
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "8P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.7
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "8P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "8P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.94
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "8P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.47,
+            0.34
+          ],
+          "note": "Prison main entry door (blue master key); token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "9P_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.46
+          ],
+          "color": "violet",
+          "note": "Violet Switch",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.09,
+            0.58
+          ],
+          "color": "violet",
+          "note": "Violet Objective (5 XP)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.82
+          ],
+          "note": "Rotating security gate; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "SEC",
+          "zoneId": "9P_z_security"
+        },
+        {
+          "approxTileXY": [
+            0.43,
+            0.7
+          ],
+          "color": "white",
+          "note": "White Objective (5 XP)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.7
+          ],
+          "color": "white",
+          "note": "White Switch",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.43,
+            0.86
+          ],
+          "color": "yellow",
+          "note": "Yellow Objective (5 XP)",
+          "tile": "9P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.86
+          ],
+          "color": "yellow",
+          "note": "Yellow Switch",
+          "tile": "9P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.94
+          ],
+          "note": "Police car spanning 9P/7P row boundary",
+          "tile": "9P",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "9P_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.79,
+            0.18
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "12P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "12P_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.18
+          ],
+          "color": "red",
+          "note": "Closed door",
+          "tile": "7P",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.3
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B6",
+          "zoneId": "12P_z_b6"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.3
+          ],
+          "color": "violet",
+          "note": "Violet cell door; token centre on zone boundary/wall, nearest enterable zone assigned",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "12P_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.7
+          ],
+          "color": "red",
+          "note": "Red X objective",
+          "tile": "12P",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "12P_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.7
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.9
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "12P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "12P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.1
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.3
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7P_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.54
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "7P_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.74
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "7P_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.94
+          ],
+          "color": "white",
+          "note": "White cell door",
+          "tile": "7P",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "7P_z_s1"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 experience points.",
+        "The blue Objective is shuffled face down among the five red Objective tokens marked outside the main building; once taken, the main entry to the prison wing can be opened.",
+        "Activating the violet Switch opens the violet cell doors; first activation also takes the violet Objective for 5 XP. Resetting closes them.",
+        "Activating the white Switch opens the white cell doors; first activation also takes the white Objective for 5 XP. Resetting closes them.",
+        "Activating the yellow Switch rotates the rotating security gate a quarter turn left or right (chosen each use); first activation also takes the yellow Objective for 5 XP.",
+        "Cars may be used. Each pimpimobile may be Searched once and contains a Gunblade. The police car may be Searched repeatedly for a weapon as usual, with Aaahh! interrupting."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "6P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "5P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "18P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "17P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "8P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "9P"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 3,
+          "tile": "12P"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 3,
+          "tile": "7P"
+        }
+      ],
+      "tilesNeeded": [
+        "5P",
+        "6P",
+        "7P",
+        "8P",
+        "9P",
+        "12P",
+        "17P",
+        "18P"
+      ],
+      "uncertain": []
+    }
+  ],
+  "series": "Classic",
+  "set": "Season 2: Prison Outbreak",
+  "source": "Rulebook missions printed pp.29-45 (M00-M10); text cls_s2.txt + rendered pages p-29..p-45; zone JSONs map_cls_s2_tile_*.json (18/18 incl. 6P, completed 2026-12-19). rotationDeg = clockwise rotation of the canonical tile image to match the mission map, determined by template matching each map tile cell against framed tile images at 0/90/180/270 and verified against printed tile codes. approxTileXY is in mission orientation (x right, y down, 0..1 within the tile); zoneId found by converting to canonical orientation and point-in-polygon against polygonNorm."
+}

@@ -1,0 +1,47 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== Zombicide Godot 4.7.2 Step 4 Mission Loader & PackComposer Test Suite ===
+  --- 33-MISSION AUDIT TABLE ---
+  [OK] cls_s1_m00 | Tutorial | tiles=2 zones=17 tok=7 unc=0 null=0 | win=COLLECT_OBJECTIVES
+  [OK] cls_s1_m01 | City Blocks | tiles=9 zones=73 tok=22 unc=4 null=4 | win=COLLECT_OBJECTIVES,REACH_EXIT
+  [OK] cls_s1_m02 | Y-Zone | tiles=9 zones=67 tok=17 unc=4 null=4 | win=REACH_EXIT
+  [OK] cls_s1_m03 | The 24hrs Race of Zombicity | tiles=9 zones=70 tok=24 unc=7 null=7 | win=SURVIVE_OR_LEVEL_GOAL
+  [OK] cls_s1_m04 | Drive-By Shooting | tiles=8 zones=63 tok=25 unc=8 null=8 | win=COLLECT_OBJECTIVES
+  [OK] cls_s1_m05 | Big W | tiles=9 zones=73 tok=21 unc=4 null=4 | win=COLLECT_OBJECTIVES
+  [OK] cls_s1_m06 | The Escape | tiles=6 zones=45 tok=15 unc=4 null=4 | win=COLLECT_OBJECTIVES,REACH_EXIT
+  [OK] cls_s1_m07 | Grindhouse | tiles=4 zones=31 tok=27 unc=9 null=9 | win=CUSTOM_RULE_UNIMPLEMENTED
+  [OK] cls_s1_m08 | Zombie Police | tiles=6 zones=45 tok=18 unc=7 null=7 | win=CUSTOM_RULE_UNIMPLEMENTED
+  [OK] cls_s1_m09 | Might Makes Right | tiles=4 zones=32 tok=13 unc=5 null=5 | win=COLLECT_OBJECTIVES
+  [OK] cls_s1_m10 | Small Town | tiles=4 zones=33 tok=15 unc=4 null=4 | win=COLLECT_OBJECTIVES
+  [OK] cls_s2_m00 | Tutorial: The Break-In | tiles=6 zones=56 tok=24 unc=6 null=0 | win=COLLECT_OBJECTIVES,REACH_EXIT,KILL_TARGET
+  [OK] cls_s2_m01 | The Blueprints | tiles=9 zones=84 tok=36 unc=9 null=0 | win=COLLECT_OBJECTIVES,KILL_TARGET
+  [OK] cls_s2_m02 | Finding the Keys | tiles=6 zones=58 tok=22 unc=6 null=0 | win=COLLECT_OBJECTIVES,REACH_EXIT
+  [OK] cls_s2_m03 | Concrete Saw | tiles=9 zones=85 tok=36 unc=14 null=0 | win=COLLECT_OBJECTIVES
+  [OK] cls_s2_m04 | The Welder | tiles=4 zones=42 tok=24 unc=10 null=0 | win=COLLECT_OBJECTIVES
+  [OK] cls_s2_m05 | An Easy Mission | tiles=4 zones=42 tok=32 unc=2 null=0 | win=REACH_EXIT
+  [OK] cls_s2_m06 | Rescue Mission | tiles=6 zones=57 tok=30 unc=9 null=0 | win=REACH_EXIT
+  [OK] cls_s2_m07 | The Haven | tiles=6 zones=61 tok=34 unc=9 null=0 | win=COLLECT_OBJECTIVES
+  [OK] cls_s2_m08 | Foooood! | tiles=8 zones=80 tok=39 unc=11 null=0 | win=COLLECT_OBJECTIVES,KILL_TARGET
+  [OK] cls_s2_m09 | Endless Cleaning (A Possible End) | tiles=6 zones=63 tok=39 unc=15 null=0 | win=COLLECT_OBJECTIVES,REACH_EXIT
+  [OK] cls_s2_m10 | Prison Is Hell (An Alternative Ending) | tiles=8 zones=80 tok=46 unc=17 null=0 | win=COLLECT_OBJECTIVES,KILL_TARGET
+  [OK] fan_bp_q0 | Tutorial: Danse Macabre | tiles=2 zones=15 tok=18 unc=7 null=2 | win=REACH_EXIT
+  [OK] fan_bp_q1 | Big Game Hunting | tiles=4 zones=28 tok=25 unc=7 null=2 | win=COLLECT_OBJECTIVES,KILL_TARGET
+  [OK] fan_bp_q2 | The Black Book | tiles=4 zones=32 tok=20 unc=6 null=2 | win=COLLECT_OBJECTIVES,SURVIVE_OR_LEVEL_GOAL
+  [OK] fan_bp_q3 | The Shepherds | tiles=6 zones=49 tok=27 unc=12 null=0 | win=COLLECT_OBJECTIVES
+  [OK] fan_bp_q4 | Famine | tiles=6 zones=50 tok=23 unc=10 null=4 | win=COLLECT_OBJECTIVES
+  [OK] fan_bp_q5 | The Commandry | tiles=6 zones=46 tok=27 unc=10 null=0 | win=REACH_EXIT
+  [OK] fan_bp_q6 | In Caligine Abditus | tiles=6 zones=49 tok=24 unc=9 null=2 | win=REACH_EXIT
+  [OK] fan_bp_q7 | Dead Trail | tiles=6 zones=49 tok=27 unc=11 null=4 | win=COLLECT_OBJECTIVES,REACH_EXIT
+  [OK] fan_bp_q8 | The Evil Temple | tiles=6 zones=43 tok=20 unc=5 null=1 | win=COLLECT_OBJECTIVES,KILL_TARGET
+  [OK] fan_bp_q9 | The Hellhole | tiles=6 zones=44 tok=21 unc=11 null=2 | win=CUSTOM_RULE_UNIMPLEMENTED
+  [OK] fan_bp_q10 | Trial by Fire | tiles=9 zones=68 tok=21 unc=11 null=0 | win=KILL_TARGET
+  --- AUDIT TOTAL: missions=33/33 ok | tokens=819 | uncertain=263 | nullZone=75 ---
+PASS: S4-1. All 33 missions (S1 11 + S2 11 + BP 11) audited: 819 tokens, 263 uncertain, 75 nullZone
+PASS: S4-2. PackComposer BP + Wulfsburg merge (tiles 18+4=22, equip by count_total, spawn, chars 6+4=10)
+PASS: S4-3. Strict pack isolation: BP-only excludes WB/Rat King/unselected packs & King's Mace excluded everywhere
+PASS: S4-4. Pre-load Manifest validation catches missing art, uncertain/null tokens & blocks unsupported packs
+PASS: S4-5. Fantasy 37 available characters (BP 6, WB 4, GH 6, F&F 4, HB 5, WD 6, EE 6) with standees & dashboard=null
+PASS: S4-6. Per-mission victory conditions parsed from JSON (COLLECT / EXIT / KILL / SURVIVE — not one-size-fits-all)
+PASS: S4-7. Atomic save/restore preserves selectedPacks, missionId & selectedSurvivors across restart
+--------------------------------------------------
+STEP 4 RESULT: 7 passed, 0 failed

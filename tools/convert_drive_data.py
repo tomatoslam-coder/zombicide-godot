@@ -15,9 +15,10 @@ import sys
 from pathlib import Path
 from PIL import Image
 
-CONVERTER_VERSION = "1.0.0"
+CONVERTER_VERSION = "1.1.0"
 CANONICAL_DRIVE_DATE = "2026-12-19"
 P1_PACKS = ("fan_bp", "cls_s1")
+BUNDLED_MAP_PACKS = ("fan_bp", "cls_s1", "cls_s2", "fan_wb")
 
 UNSUPPORTED_PACKS = [
     ("fan_wd", "White Death", "NO_ZONE_JSON"),
@@ -171,8 +172,8 @@ def convert_tiles(mirror: Path, out_root: Path, errors: list[str], gaps: dict) -
             })
             zone_json_res = f"res://data/packs/{pack_id}/tiles/{tile_code}.json"
 
-            if pack_id in P1_PACKS:
-                # Locate matching 500x500 tile art in mirror (P1 packs only)
+            if pack_id in BUNDLED_MAP_PACKS:
+                # Locate matching 500x500 tile art in mirror
                 series_dir = mirror / "assets" / "maps" / ("fan" if pack_id.startswith("fan_") else "cls")
                 src_img = None
                 for ext in (".jpg", ".webp", ".png", ".jpeg"):
@@ -219,7 +220,17 @@ def convert_characters(mirror: Path, out_root: Path, errors: list[str], gaps: di
         errors.append("[ERROR] map_characters.json :: <root> :: characters — Expected list")
         return {"characters": {}}
 
-    pack_map = {"bp_core": "fan_bp", "modern_s1": "cls_s1"}
+    pack_map = {
+        "bp_core": "fan_bp",
+        "bp_wulfsburg": "fan_wb",
+        "gh_core": "fan_gh",
+        "gh_friends_foes": "fan_ff",
+        "bp_hero_box": "fan_hb",
+        "wd_core": "fan_wd",
+        "wd_eternal_empire": "fan_ee",
+        "modern_s1": "cls_s1",
+    }
+    fantasy_packs = ("fan_bp", "fan_wb", "fan_gh", "fan_ff", "fan_hb", "fan_wd", "fan_ee")
     out_chars: dict[str, dict] = {}
     dashboard_null_count = 0
 
@@ -237,8 +248,9 @@ def convert_characters(mirror: Path, out_root: Path, errors: list[str], gaps: di
         id_card_res = None
         missing_assets = []
 
-        if pack_id in P1_PACKS:
-            spr_dir = mirror / "assets" / "sprites" / "survivors" / ("fantasy" if pack_id == "fan_bp" else "classic")
+        if pack_id in fantasy_packs or pack_id == "cls_s1":
+            is_fan = pack_id in fantasy_packs
+            spr_dir = mirror / "assets" / "sprites" / "survivors" / ("fantasy" if is_fan else "classic")
             src_st = find_ci_file(spr_dir, c.get("standee"))
             if src_st:
                 dst_st = out_root / "assets" / "packs" / pack_id / "sprites" / "survivors" / f"{cid}.webp"
@@ -253,7 +265,7 @@ def convert_characters(mirror: Path, out_root: Path, errors: list[str], gaps: di
                 dst_id = out_root / "assets" / "packs" / pack_id / "id_cards" / f"{cid}.webp"
                 optimize_image(src_id, dst_id, max_dim=384, quality=84)
                 id_card_res = f"res://assets/packs/{pack_id}/id_cards/{cid}.webp"
-            else:
+            elif pack_id in P1_PACKS:
                 missing_assets.append("idCard")
 
         out_chars[cid] = {
@@ -388,6 +400,35 @@ def convert_equipment(mirror: Path, out_root: Path, errors: list[str], gaps: dic
             "card": card_res,
         }
 
+    # 1b. Wulfsburg expansion equipment (packId = fan_wb)
+    wb_eq_path = mirror / "linked" / "fan_wulfsburg_equipment_linked.json"
+    if wb_eq_path.exists():
+        wb_doc = load_json(wb_eq_path)
+        for idx, it in enumerate(wb_doc.get("equipment", [])):
+            eid = it.get("id") or f"fan_wb_{slugify(str(it.get('name', idx)))}"
+            card_res = None
+            src_card = find_ci_file(fan_eq_dir, it.get("card")) or find_ci_file(fan_eq_dir, it.get("image"))
+            if src_card:
+                dst_card = out_root / "assets" / "packs" / "fan_wb" / "equipment" / f"{eid}.webp"
+                optimize_image(src_card, dst_card, max_dim=360, quality=82)
+                card_res = f"res://assets/packs/fan_wb/equipment/{eid}.webp"
+            else:
+                missing_cards.append(eid)
+            items_out[eid] = {
+                "id": eid,
+                "name": it.get("name"),
+                "packId": "fan_wb",
+                "type": it.get("type"),
+                "slot": it.get("slot"),
+                "deck": it.get("deck"),
+                "count_total": it.get("count_total"),
+                "keywords": it.get("keywords", []),
+                "special": it.get("special"),
+                "verified": it.get("verified"),
+                "unverified_fields": it.get("unverified_fields", []),
+                "card": card_res,
+            }
+
     # 2. Classic S1 equipment (filter set/source from cls_classic_equipment_linked.json)
     cls_doc = load_json(mirror / "linked" / "cls_classic_equipment_linked.json")
     cls_list = cls_doc.get("equipment")
@@ -497,6 +538,33 @@ def convert_spawn(mirror: Path, out_root: Path, errors: list[str], gaps: dict) -
             "cards": out_cards,
         }
 
+    # Wulfsburg expansion special spawn cards (only merged when player selects fan_wb)
+    wb_ver_path = mirror / "linked" / "fan_wulfsburg_verified.json"
+    if wb_ver_path.exists():
+        wb_ver = load_json(wb_ver_path)
+        wb_raw_spawns = wb_ver.get("spawn_cards", [])
+        wb_cards = []
+        for idx, c in enumerate(wb_raw_spawns):
+            cnum = c.get("card_number", idx + 1)
+            cid = f"fan_wb_spawn_{idx + 1:03d}"
+            wb_cards.append({
+                "id": cid,
+                "card_number": cnum,
+                "title": c.get("title") or c.get("name") or f"Wulfsburg Spawn #{cnum}",
+                "category": c.get("category", "wulfsburg_special"),
+                "rows": c.get("rows") or c.get("spawns"),
+                "special_text": c.get("special_text") or c.get("note"),
+                "uncertain": bool(c.get("uncertain", False)),
+                "image": None,
+            })
+        packs_out["fan_wb"] = {
+            "packId": "fan_wb",
+            "cardCount": len(wb_cards),
+            "verifiedComplete": len(wb_cards) > 0,
+            "isExpansionOverlay": True,
+            "cards": wb_cards,
+        }
+
     # Explicit unverified/missing spawn gaps (never treated as complete)
     packs_out["fan_special"] = {
         "packId": "fan_special",
@@ -584,6 +652,7 @@ def convert_missions(mirror: Path, out_root: Path, errors: list[str], gaps: dict
     mission_sources = [
         ("fan_bp", "missions_fan_bp.json"),
         ("cls_s1", "missions_cls_s1.json"),
+        ("cls_s2", "missions_cls_s2.json"),
     ]
     total_uncertain = 0
     total_null_zone = 0

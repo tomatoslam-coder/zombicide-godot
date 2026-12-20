@@ -25,9 +25,12 @@ static func build_from_mission(
 	# 1. Load each tile instance, rotate polygons/holes/centroids/passages
 	for entry in layout:
 		var tcode := str(entry.get("tile", ""))
-		var col := int(entry.get("col", 0))
-		var row := int(entry.get("row", 0))
-		var rot := int(entry.get("rotationDeg", 0))
+		var raw_col = entry.get("col", 0)
+		var raw_row = entry.get("row", 0)
+		var raw_rot = entry.get("rotationDeg", 0)
+		var col := int(raw_col) if raw_col != null else 0
+		var row := int(raw_row) if raw_row != null else 0
+		var rot := int(raw_rot) if raw_rot != null else 0
 		if not tile_docs_by_code.has(tcode):
 			continue
 		var doc: Dictionary = tile_docs_by_code[tcode]

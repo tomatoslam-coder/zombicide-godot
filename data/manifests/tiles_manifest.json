@@ -270,7 +270,7 @@
     },
     "cls_s2_10P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/10P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -281,7 +281,7 @@
     },
     "cls_s2_11P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/11P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -292,7 +292,7 @@
     },
     "cls_s2_12P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/12P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -303,7 +303,7 @@
     },
     "cls_s2_13P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/13P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -314,7 +314,7 @@
     },
     "cls_s2_14P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/14P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -325,7 +325,7 @@
     },
     "cls_s2_15P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/15P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -336,7 +336,7 @@
     },
     "cls_s2_16P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/16P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -347,7 +347,7 @@
     },
     "cls_s2_17P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/17P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -358,7 +358,7 @@
     },
     "cls_s2_18P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/18P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -369,7 +369,7 @@
     },
     "cls_s2_1P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/1P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -380,7 +380,7 @@
     },
     "cls_s2_2P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/2P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -391,7 +391,7 @@
     },
     "cls_s2_3P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/3P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -402,7 +402,7 @@
     },
     "cls_s2_4P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/4P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -413,7 +413,7 @@
     },
     "cls_s2_5P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/5P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -424,7 +424,7 @@
     },
     "cls_s2_6P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/6P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -435,7 +435,7 @@
     },
     "cls_s2_7P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/7P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -446,7 +446,7 @@
     },
     "cls_s2_8P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/8P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -457,7 +457,7 @@
     },
     "cls_s2_9P": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/cls_s2/maps/9P.webp",
       "p1Bundled": false,
       "packId": "cls_s2",
       "supported": true,
@@ -1035,7 +1035,7 @@
     },
     "fan_wb_10R": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/fan_wb/maps/10R.webp",
       "p1Bundled": false,
       "packId": "fan_wb",
       "supported": true,
@@ -1048,7 +1048,7 @@
     },
     "fan_wb_10V": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/fan_wb/maps/10V.webp",
       "p1Bundled": false,
       "packId": "fan_wb",
       "supported": true,
@@ -1062,7 +1062,7 @@
     },
     "fan_wb_11R": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/fan_wb/maps/11R.webp",
       "p1Bundled": false,
       "packId": "fan_wb",
       "supported": true,
@@ -1075,7 +1075,7 @@
     },
     "fan_wb_11V": {
       "hasHoles": false,
-      "image": null,
+      "image": "res://assets/packs/fan_wb/maps/11V.webp",
       "p1Bundled": false,
       "packId": "fan_wb",
       "supported": true,

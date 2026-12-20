@@ -78,15 +78,26 @@ func _refresh_labels() -> void:
 
 func _handle_cli_args() -> void:
 	var open_mission := ""
+	var open_char_select := false
 	var out_path := ""
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--open-mission="):
 			open_mission = arg.substr("--open-mission=".length())
+		elif arg == "--open-char-select=1":
+			open_char_select = true
 		elif arg.begins_with("--screenshot="):
 			out_path = arg.substr("--screenshot=".length())
 
+	if open_char_select:
+		get_tree().call_deferred("change_scene_to_file", "res://scenes/survivor_sheet.tscn")
+		return
+
 	if not open_mission.is_empty():
-		var pack_id := "fan_bp" if open_mission.begins_with("fan_bp") else "cls_s1"
+		var pack_id := "fan_bp"
+		if open_mission.begins_with("cls_s1"):
+			pack_id = "cls_s1"
+		elif open_mission.begins_with("cls_s2"):
+			pack_id = "cls_s2"
 		GameState.current_state["packId"] = pack_id
 		GameState.current_state["missionId"] = open_mission
 		get_tree().call_deferred("change_scene_to_file", "res://scenes/tactical_board.tscn")

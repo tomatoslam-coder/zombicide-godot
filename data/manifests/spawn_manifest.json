@@ -2386,6 +2386,94 @@
       "packId": "fan_special",
       "verifiedComplete": false
     },
+    "fan_wb": {
+      "cardCount": 8,
+      "cards": [
+        {
+          "card_number": 1,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_001",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #1",
+          "uncertain": false
+        },
+        {
+          "card_number": 2,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_002",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #2",
+          "uncertain": false
+        },
+        {
+          "card_number": 3,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_003",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #3",
+          "uncertain": false
+        },
+        {
+          "card_number": 4,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_004",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #4",
+          "uncertain": false
+        },
+        {
+          "card_number": 5,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_005",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #5",
+          "uncertain": false
+        },
+        {
+          "card_number": 6,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_006",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #6",
+          "uncertain": false
+        },
+        {
+          "card_number": 7,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_007",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #7",
+          "uncertain": false
+        },
+        {
+          "card_number": 8,
+          "category": "wulfsburg_special",
+          "id": "fan_wb_spawn_008",
+          "image": null,
+          "rows": null,
+          "special_text": null,
+          "title": "Wulfsburg Spawn #8",
+          "uncertain": false
+        }
+      ],
+      "isExpansionOverlay": true,
+      "packId": "fan_wb",
+      "verifiedComplete": true
+    },
     "m2e_core": {
       "packId": "m2e_core",
       "reason": "FULL_DECK_UNVERIFIED",

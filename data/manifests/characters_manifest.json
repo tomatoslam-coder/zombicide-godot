@@ -970,7 +970,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Ariane",
-      "packId": "bp_wulfsburg",
+      "packId": "fan_wb",
       "series": "fan",
       "set": "Wulfsburg",
       "skillIds": {
@@ -991,7 +991,7 @@
         ]
       },
       "slug": "ariane",
-      "standee": null
+      "standee": "res://assets/packs/fan_wb/sprites/survivors/fan_ariane.webp"
     },
     "fan_arnaud": {
       "dashboard": null,
@@ -999,7 +999,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Arnaud",
-      "packId": "bp_hero_box",
+      "packId": "fan_hb",
       "series": "fan",
       "set": "Hero Box",
       "skillIds": {
@@ -1020,7 +1020,7 @@
         ]
       },
       "slug": "arnaud",
-      "standee": null
+      "standee": "res://assets/packs/fan_hb/sprites/survivors/fan_arnaud.webp"
     },
     "fan_asim": {
       "dashboard": null,
@@ -1028,7 +1028,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Asim",
-      "packId": "gh_core",
+      "packId": "fan_gh",
       "series": "fan",
       "set": "Green Horde",
       "skillIds": {
@@ -1049,7 +1049,7 @@
         ]
       },
       "slug": "asim",
-      "standee": null
+      "standee": "res://assets/packs/fan_gh/sprites/survivors/fan_asim.webp"
     },
     "fan_baldric": {
       "dashboard": null,
@@ -1086,7 +1086,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Berin",
-      "packId": "gh_core",
+      "packId": "fan_gh",
       "series": "fan",
       "set": "Green Horde",
       "skillIds": {
@@ -1107,7 +1107,7 @@
         ]
       },
       "slug": "berin",
-      "standee": null
+      "standee": "res://assets/packs/fan_gh/sprites/survivors/fan_berin.webp"
     },
     "fan_clovis": {
       "dashboard": null,
@@ -1144,7 +1144,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Doran",
-      "packId": "gh_friends_foes",
+      "packId": "fan_ff",
       "series": "fan",
       "set": "Friends and Foes",
       "skillIds": {
@@ -1165,7 +1165,7 @@
         ]
       },
       "slug": "doran",
-      "standee": null
+      "standee": "res://assets/packs/fan_ff/sprites/survivors/fan_doran.webp"
     },
     "fan_dragomir": {
       "dashboard": null,
@@ -1173,7 +1173,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Dragomir",
-      "packId": "wd_core",
+      "packId": "fan_wd",
       "series": "fan",
       "set": "White Death",
       "skillIds": {
@@ -1195,7 +1195,7 @@
         ]
       },
       "slug": "dragomir",
-      "standee": null
+      "standee": "res://assets/packs/fan_wd/sprites/survivors/fan_dragomir.webp"
     },
     "fan_fengbao": {
       "dashboard": null,
@@ -1203,7 +1203,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Fengbao",
-      "packId": "wd_eternal_empire",
+      "packId": "fan_ee",
       "series": "fan",
       "set": "Eternal Empire",
       "skillIds": {
@@ -1225,7 +1225,7 @@
         ]
       },
       "slug": "fengbao",
-      "standee": null
+      "standee": "res://assets/packs/fan_ee/sprites/survivors/fan_fengbao.webp"
     },
     "fan_glynda": {
       "dashboard": null,
@@ -1233,7 +1233,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Glynda",
-      "packId": "bp_hero_box",
+      "packId": "fan_hb",
       "series": "fan",
       "set": "Hero Box",
       "skillIds": {
@@ -1254,7 +1254,7 @@
         ]
       },
       "slug": "glynda",
-      "standee": null
+      "standee": "res://assets/packs/fan_hb/sprites/survivors/fan_glynda.webp"
     },
     "fan_jenia": {
       "dashboard": null,
@@ -1262,7 +1262,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Jenia",
-      "packId": "wd_core",
+      "packId": "fan_wd",
       "series": "fan",
       "set": "White Death",
       "skillIds": {
@@ -1284,7 +1284,7 @@
         ]
       },
       "slug": "jenia",
-      "standee": null
+      "standee": "res://assets/packs/fan_wd/sprites/survivors/fan_jenia.webp"
     },
     "fan_jianrui": {
       "dashboard": null,
@@ -1292,7 +1292,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Jianrui",
-      "packId": "wd_eternal_empire",
+      "packId": "fan_ee",
       "series": "fan",
       "set": "Eternal Empire",
       "skillIds": {
@@ -1314,7 +1314,7 @@
         ]
       },
       "slug": "jianrui",
-      "standee": null
+      "standee": "res://assets/packs/fan_ee/sprites/survivors/fan_jianrui.webp"
     },
     "fan_johannes": {
       "dashboard": null,
@@ -1322,7 +1322,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Johannes",
-      "packId": "gh_core",
+      "packId": "fan_gh",
       "series": "fan",
       "set": "Green Horde",
       "skillIds": {
@@ -1343,7 +1343,7 @@
         ]
       },
       "slug": "johannes",
-      "standee": null
+      "standee": "res://assets/packs/fan_gh/sprites/survivors/fan_johannes.webp"
     },
     "fan_julian": {
       "dashboard": null,
@@ -1351,7 +1351,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Julian",
-      "packId": "bp_hero_box",
+      "packId": "fan_hb",
       "series": "fan",
       "set": "Hero Box",
       "skillIds": {
@@ -1372,7 +1372,7 @@
         ]
       },
       "slug": "julian",
-      "standee": null
+      "standee": "res://assets/packs/fan_hb/sprites/survivors/fan_julian.webp"
     },
     "fan_kabral": {
       "dashboard": null,
@@ -1380,7 +1380,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Kabral",
-      "packId": "gh_friends_foes",
+      "packId": "fan_ff",
       "series": "fan",
       "set": "Friends and Foes",
       "skillIds": {
@@ -1401,7 +1401,7 @@
         ]
       },
       "slug": "kabral",
-      "standee": null
+      "standee": "res://assets/packs/fan_ff/sprites/survivors/fan_kabral.webp"
     },
     "fan_karl": {
       "dashboard": null,
@@ -1409,7 +1409,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Karl",
-      "packId": "bp_wulfsburg",
+      "packId": "fan_wb",
       "series": "fan",
       "set": "Wulfsburg",
       "skillIds": {
@@ -1430,7 +1430,7 @@
         ]
       },
       "slug": "karl",
-      "standee": null
+      "standee": "res://assets/packs/fan_wb/sprites/survivors/fan_karl.webp"
     },
     "fan_katelyn": {
       "dashboard": null,
@@ -1438,7 +1438,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Katelyn",
-      "packId": "gh_friends_foes",
+      "packId": "fan_ff",
       "series": "fan",
       "set": "Friends and Foes",
       "skillIds": {
@@ -1459,7 +1459,7 @@
         ]
       },
       "slug": "katelyn",
-      "standee": null
+      "standee": "res://assets/packs/fan_ff/sprites/survivors/fan_katelyn.webp"
     },
     "fan_lorna": {
       "dashboard": null,
@@ -1467,7 +1467,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Lorna",
-      "packId": "wd_core",
+      "packId": "fan_wd",
       "series": "fan",
       "set": "White Death",
       "skillIds": {
@@ -1489,7 +1489,7 @@
         ]
       },
       "slug": "lorna",
-      "standee": null
+      "standee": "res://assets/packs/fan_wd/sprites/survivors/fan_lorna.webp"
     },
     "fan_megan": {
       "dashboard": null,
@@ -1497,7 +1497,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Megan",
-      "packId": "gh_core",
+      "packId": "fan_gh",
       "series": "fan",
       "set": "Green Horde",
       "skillIds": {
@@ -1518,7 +1518,7 @@
         ]
       },
       "slug": "megan",
-      "standee": null
+      "standee": "res://assets/packs/fan_gh/sprites/survivors/fan_megan.webp"
     },
     "fan_morrigan": {
       "dashboard": null,
@@ -1526,7 +1526,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Morrigan",
-      "packId": "bp_wulfsburg",
+      "packId": "fan_wb",
       "series": "fan",
       "set": "Wulfsburg",
       "skillIds": {
@@ -1547,7 +1547,7 @@
         ]
       },
       "slug": "morrigan",
-      "standee": null
+      "standee": "res://assets/packs/fan_wb/sprites/survivors/fan_morrigan.webp"
     },
     "fan_nelly": {
       "dashboard": null,
@@ -1584,7 +1584,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Ogon",
-      "packId": "wd_core",
+      "packId": "fan_wd",
       "series": "fan",
       "set": "White Death",
       "skillIds": {
@@ -1606,7 +1606,7 @@
         ]
       },
       "slug": "ogon",
-      "standee": null
+      "standee": "res://assets/packs/fan_wd/sprites/survivors/fan_ogon.webp"
     },
     "fan_rolf": {
       "dashboard": null,
@@ -1614,7 +1614,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Rolf",
-      "packId": "gh_core",
+      "packId": "fan_gh",
       "series": "fan",
       "set": "Green Horde",
       "skillIds": {
@@ -1635,7 +1635,7 @@
         ]
       },
       "slug": "rolf",
-      "standee": null
+      "standee": "res://assets/packs/fan_gh/sprites/survivors/fan_rolf.webp"
     },
     "fan_samson": {
       "dashboard": null,
@@ -1672,7 +1672,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Sarnaï",
-      "packId": "wd_core",
+      "packId": "fan_wd",
       "series": "fan",
       "set": "White Death",
       "skillIds": {
@@ -1694,7 +1694,7 @@
         ]
       },
       "slug": "sarnai",
-      "standee": null
+      "standee": "res://assets/packs/fan_wd/sprites/survivors/fan_sarnai.webp"
     },
     "fan_seli": {
       "dashboard": null,
@@ -1702,7 +1702,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Seli",
-      "packId": "gh_core",
+      "packId": "fan_gh",
       "series": "fan",
       "set": "Green Horde",
       "skillIds": {
@@ -1723,7 +1723,7 @@
         ]
       },
       "slug": "seli",
-      "standee": null
+      "standee": "res://assets/packs/fan_gh/sprites/survivors/fan_seli.webp"
     },
     "fan_shao": {
       "dashboard": null,
@@ -1731,7 +1731,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Shao",
-      "packId": "wd_eternal_empire",
+      "packId": "fan_ee",
       "series": "fan",
       "set": "Eternal Empire",
       "skillIds": {
@@ -1753,7 +1753,7 @@
         ]
       },
       "slug": "shao",
-      "standee": null
+      "standee": "res://assets/packs/fan_ee/sprites/survivors/fan_shao.webp"
     },
     "fan_silas": {
       "dashboard": null,
@@ -1790,7 +1790,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Solveig",
-      "packId": "gh_friends_foes",
+      "packId": "fan_ff",
       "series": "fan",
       "set": "Friends and Foes",
       "skillIds": {
@@ -1811,7 +1811,7 @@
         ]
       },
       "slug": "solveig",
-      "standee": null
+      "standee": "res://assets/packs/fan_ff/sprites/survivors/fan_solveig.webp"
     },
     "fan_sylvia": {
       "dashboard": null,
@@ -1819,7 +1819,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Sylvia",
-      "packId": "bp_hero_box",
+      "packId": "fan_hb",
       "series": "fan",
       "set": "Hero Box",
       "skillIds": {
@@ -1840,7 +1840,7 @@
         ]
       },
       "slug": "sylvia",
-      "standee": null
+      "standee": "res://assets/packs/fan_hb/sprites/survivors/fan_sylvia.webp"
     },
     "fan_theo": {
       "dashboard": null,
@@ -1848,7 +1848,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Theo",
-      "packId": "bp_wulfsburg",
+      "packId": "fan_wb",
       "series": "fan",
       "set": "Wulfsburg",
       "skillIds": {
@@ -1869,7 +1869,7 @@
         ]
       },
       "slug": "theo",
-      "standee": null
+      "standee": "res://assets/packs/fan_wb/sprites/survivors/fan_theo.webp"
     },
     "fan_tucker": {
       "dashboard": null,
@@ -1877,7 +1877,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Tucker",
-      "packId": "bp_hero_box",
+      "packId": "fan_hb",
       "series": "fan",
       "set": "Hero Box",
       "skillIds": {
@@ -1898,7 +1898,7 @@
         ]
       },
       "slug": "tucker",
-      "standee": null
+      "standee": "res://assets/packs/fan_hb/sprites/survivors/fan_tucker.webp"
     },
     "fan_yasuke": {
       "dashboard": null,
@@ -1906,7 +1906,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Yasuke",
-      "packId": "wd_core",
+      "packId": "fan_wd",
       "series": "fan",
       "set": "White Death",
       "skillIds": {
@@ -1928,7 +1928,7 @@
         ]
       },
       "slug": "yasuke",
-      "standee": null
+      "standee": "res://assets/packs/fan_wd/sprites/survivors/fan_yasuke.webp"
     },
     "fan_yinying": {
       "dashboard": null,
@@ -1936,7 +1936,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Yinying",
-      "packId": "wd_eternal_empire",
+      "packId": "fan_ee",
       "series": "fan",
       "set": "Eternal Empire",
       "skillIds": {
@@ -1958,7 +1958,7 @@
         ]
       },
       "slug": "yinying",
-      "standee": null
+      "standee": "res://assets/packs/fan_ee/sprites/survivors/fan_yinying.webp"
     },
     "fan_zhi_shen": {
       "dashboard": null,
@@ -1966,7 +1966,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Zhi Shen",
-      "packId": "wd_eternal_empire",
+      "packId": "fan_ee",
       "series": "fan",
       "set": "Eternal Empire",
       "skillIds": {
@@ -1988,7 +1988,7 @@
         ]
       },
       "slug": "zhi_shen",
-      "standee": null
+      "standee": "res://assets/packs/fan_ee/sprites/survivors/fan_zhi_shen.webp"
     },
     "fan_zhi_yang": {
       "dashboard": null,
@@ -1996,7 +1996,7 @@
       "idCard": null,
       "missingAssets": [],
       "name": "Zhi Yang",
-      "packId": "wd_eternal_empire",
+      "packId": "fan_ee",
       "series": "fan",
       "set": "Eternal Empire",
       "skillIds": {
@@ -2018,7 +2018,7 @@
         ]
       },
       "slug": "zhi_yang",
-      "standee": null
+      "standee": "res://assets/packs/fan_ee/sprites/survivors/fan_zhi_yang.webp"
     },
     "m2e_amy_2": {
       "dashboard": null,

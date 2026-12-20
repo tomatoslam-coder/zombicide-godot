@@ -80,6 +80,22 @@
       "unverified_fields": [],
       "verified": true
     },
+    "axe_of_carnage": {
+      "card": "res://assets/packs/fan_wb/equipment/axe_of_carnage.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "axe_of_carnage",
+      "keywords": [],
+      "name": "Axe Of Carnage",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Add an additional success on each Melee Action resolved with this weapon.",
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
     "bag_of_rice": {
       "card": "res://assets/packs/cls_s1/equipment/bag_of_rice.webp",
       "count_total": null,
@@ -94,6 +110,22 @@
         "set",
         "door_open"
       ],
+      "verified": true
+    },
+    "bastard_sword": {
+      "card": "res://assets/packs/fan_wb/equipment/bastard_sword.webp",
+      "count_total": 2,
+      "deck": {
+        "standard": 2
+      },
+      "id": "bastard_sword",
+      "keywords": [],
+      "name": "Bastard Sword",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": null,
+      "type": "melee",
+      "unverified_fields": [],
       "verified": true
     },
     "bismuth": {
@@ -144,6 +176,22 @@
       ],
       "verified": true
     },
+    "chain_lightning": {
+      "card": "res://assets/packs/fan_wb/equipment/chain_lightning.webp",
+      "count_total": 2,
+      "deck": {
+        "standard": 2
+      },
+      "id": "chain_lightning",
+      "keywords": [],
+      "name": "Chain Lightning",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Roll 6: +1 die.",
+      "type": "combat_spell",
+      "unverified_fields": [],
+      "verified": true
+    },
     "chainmail_armor": {
       "accuracy": null,
       "armor": 4,
@@ -166,6 +214,24 @@
       "slot": "body",
       "special": "Armor roll succeeds on 4+ per Wound.",
       "type": "armor",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "chaos_longbow": {
+      "card": "res://assets/packs/fan_wb/equipment/chaos_longbow.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "chaos_longbow",
+      "keywords": [
+        "arrows"
+      ],
+      "name": "Chaos Longbow",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "4 or more hits on a Ranged Action with this weapon: Dragon Fire in the targeted Zone.",
+      "type": "ranged",
       "unverified_fields": [],
       "verified": true
     },
@@ -272,6 +338,22 @@
       "unverified_fields": [],
       "verified": true
     },
+    "deflecting_dagger": {
+      "card": "res://assets/packs/fan_wb/equipment/deflecting_dagger.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "deflecting_dagger",
+      "keywords": [],
+      "name": "Deflecting Dagger",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Gain +1 die with another equipped Melee weapon. Counts as a melee weapon and a shield (Armor roll 4+ or re-roll Armor rolls once).",
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
     "desert_eagle": {
       "card": "res://assets/packs/cls_s1/equipment/desert_eagle.webp",
       "count_total": null,
@@ -286,6 +368,22 @@
         "set",
         "door_open"
       ],
+      "verified": true
+    },
+    "disintegrate": {
+      "card": "res://assets/packs/fan_wb/equipment/disintegrate.webp",
+      "count_total": 2,
+      "deck": {
+        "standard": 2
+      },
+      "id": "disintegrate",
+      "keywords": [],
+      "name": "Disintegrate",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Roll 6: +1 Damage.",
+      "type": "combat_spell",
+      "unverified_fields": [],
       "verified": true
     },
     "double_barrel": {
@@ -342,6 +440,38 @@
       "slot": "hand",
       "special": "Spend an Action and discard from Hand: put a Dragon Bile token at Range 0-1.",
       "type": "item",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "dragon_fire_blade": {
+      "card": "res://assets/packs/fan_wb/equipment/dragon_fire_blade.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "dragon_fire_blade",
+      "keywords": [],
+      "name": "Dragon Fire Blade",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Discard this card: Create a Dragon Fire at Range 0-1.",
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "earthquake_hammer": {
+      "card": "res://assets/packs/fan_wb/equipment/earthquake_hammer.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "earthquake_hammer",
+      "keywords": [],
+      "name": "Earthquake Hammer",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Roll 6: +1 die and +1 Damage.",
+      "type": "melee",
       "unverified_fields": [],
       "verified": true
     },
@@ -416,6 +546,22 @@
         "set",
         "door_open"
       ],
+      "verified": true
+    },
+    "flaming_great_sword": {
+      "card": "res://assets/packs/fan_wb/equipment/flaming_great_sword.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "flaming_great_sword",
+      "keywords": [],
+      "name": "Flaming Great Sword",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "1 Action: Ignite Dragon Bile at Range 0-1 (Dragon Fire).",
+      "type": "melee",
+      "unverified_fields": [],
       "verified": true
     },
     "flashlight": {
@@ -759,6 +905,22 @@
       "unverified_fields": [],
       "verified": true
     },
+    "ironclad_zombie_wolfz": {
+      "card": "res://assets/packs/fan_wb/equipment/ironclad_zombie_wolfz.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "ironclad_zombie_wolfz",
+      "keywords": [],
+      "name": "Ironclad: Zombie Wolfz",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Once per Turn. The targeted Survivor gains the Ironclad: Zombie Wolfz Skill until the end of Game Round (ignores all Wounds from Zombies with 'Wolfz' in name).",
+      "type": "enchantment",
+      "unverified_fields": [],
+      "verified": true
+    },
     "jack_jill": {
       "card": "res://assets/packs/cls_s1/equipment/jack_jill.webp",
       "count_total": null,
@@ -947,25 +1109,15 @@
       "verified": true
     },
     "mana_blast": {
-      "accuracy": 4,
-      "armor": null,
-      "card": "res://assets/packs/fan_bp/equipment/mana_blast.webp",
-      "count_total": 2,
-      "damage": 1,
+      "card": "res://assets/packs/fan_wb/equipment/mana_blast.webp",
+      "count_total": 1,
       "deck": {
-        "standard": 1,
         "starting": 1
       },
-      "dice": 1,
-      "door_open": null,
-      "dual": true,
       "id": "mana_blast",
       "keywords": [],
       "name": "Mana Blast",
-      "noisy": true,
-      "packId": "fan_bp",
-      "range_max": 1,
-      "range_min": 0,
+      "packId": "fan_wb",
       "slot": "hand",
       "special": null,
       "type": "combat_spell",
@@ -1301,6 +1453,22 @@
       "unverified_fields": [],
       "verified": true
     },
+    "quicksilver_sword": {
+      "card": "res://assets/packs/fan_wb/equipment/quicksilver_sword.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "quicksilver_sword",
+      "keywords": [],
+      "name": "Quicksilver Sword",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Gain the Lucky Skill.",
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
     "repeating_crossbow": {
       "accuracy": 5,
       "armor": null,
@@ -1485,28 +1653,34 @@
       "unverified_fields": [],
       "verified": true
     },
-    "short_bow": {
-      "accuracy": 3,
-      "armor": null,
-      "card": "res://assets/packs/fan_bp/equipment/short_bow.webp",
-      "count_total": 2,
-      "damage": 1,
+    "shield_of_ages": {
+      "card": "res://assets/packs/fan_wb/equipment/shield_of_ages.webp",
+      "count_total": 1,
       "deck": {
-        "standard": 1,
+        "standard": 1
+      },
+      "id": "shield_of_ages",
+      "keywords": [],
+      "name": "Shield Of Ages",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Gain the Shove Skill. Choose one: Armor 4+, or re-roll once Armor rolls made with another equipped armor (new roll replaces previous).",
+      "type": "shield",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "short_bow": {
+      "card": "res://assets/packs/fan_wb/equipment/short_bow.webp",
+      "count_total": 1,
+      "deck": {
         "starting": 1
       },
-      "dice": 1,
-      "door_open": null,
-      "dual": false,
       "id": "short_bow",
       "keywords": [
         "arrows"
       ],
       "name": "Short Bow",
-      "noisy": false,
-      "packId": "fan_bp",
-      "range_max": 1,
-      "range_min": 0,
+      "packId": "fan_wb",
       "slot": "hand",
       "special": null,
       "type": "ranged",
@@ -1514,30 +1688,15 @@
       "verified": true
     },
     "short_sword": {
-      "accuracy": 4,
-      "armor": null,
-      "card": "res://assets/packs/fan_bp/equipment/short_sword.webp",
-      "count_total": 4,
-      "damage": 1,
+      "card": "res://assets/packs/fan_wb/equipment/short_sword.webp",
+      "count_total": 2,
       "deck": {
-        "standard": 1,
-        "starting": 3
+        "starting": 2
       },
-      "dice": 1,
-      "door_open": {
-        "can_open": true,
-        "noisy": true,
-        "note": "Roll weapon dice; door opens if any die >= accuracy. Noise token placed.",
-        "requires_roll": true
-      },
-      "dual": true,
       "id": "short_sword",
       "keywords": [],
       "name": "Short Sword",
-      "noisy": false,
-      "packId": "fan_bp",
-      "range_max": 0,
-      "range_min": 0,
+      "packId": "fan_wb",
       "slot": "hand",
       "special": null,
       "type": "melee",
@@ -1630,6 +1789,24 @@
       "slot": "hand",
       "special": "Once per Turn. Select a Survivor in a Zone without Zombies; he may immediately perform a Move Action of up to 2 Zones. Cast at target Actor/Zone within Line of Sight (no numeric range).",
       "type": "enchantment",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "storm_bow": {
+      "card": "res://assets/packs/fan_wb/equipment/storm_bow.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "storm_bow",
+      "keywords": [
+        "arrows"
+      ],
+      "name": "Storm Bow",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Roll 6: +1 die.",
+      "type": "ranged",
       "unverified_fields": [],
       "verified": true
     },
@@ -1768,6 +1945,22 @@
       "unverified_fields": [],
       "verified": true
     },
+    "transmutation": {
+      "card": "res://assets/packs/fan_wb/equipment/transmutation.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "transmutation",
+      "keywords": [],
+      "name": "Transmutation",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "Once per Turn. Discard an Equipment card from the targeted Survivor's inventory, then draw a new Equipment card; free reorganise. Not a Search Action; Aaahh!! resolved as usual.",
+      "type": "enchantment",
+      "unverified_fields": [],
+      "verified": true
+    },
     "uber_shield": {
       "card": "res://assets/packs/cls_s1/equipment/uber_shield.webp",
       "count_total": null,
@@ -1782,6 +1975,22 @@
         "set",
         "door_open"
       ],
+      "verified": true
+    },
+    "vampire_crossbow": {
+      "card": "res://assets/packs/fan_wb/equipment/vampire_crossbow.webp",
+      "count_total": 1,
+      "deck": {
+        "standard": 1
+      },
+      "id": "vampire_crossbow",
+      "keywords": [],
+      "name": "Vampire Crossbow",
+      "packId": "fan_wb",
+      "slot": "hand",
+      "special": "The Survivor heals 1 Wound each time he kills a Zombie with this weapon.",
+      "type": "ranged",
+      "unverified_fields": [],
       "verified": true
     },
     "water": {
@@ -1833,5 +2042,5 @@
       "verified": true
     }
   },
-  "totalItems": 94
+  "totalItems": 109
 }

@@ -32,10 +32,9 @@ DRIVE_FOLDERS = {
     "assets/spawn/classic-s1": "1gPtHF1M_rSkNqRB1iEPmrjUS1ocYALSM",
 }
 
-# Filter prefixes for shared series folders so we only pull P1 (BP + S1) map tiles in Step 1
 FOLDER_FILTERS = {
-    "assets/maps/fan": lambda name: name.lower().startswith("map_fan_bp_"),
-    "assets/maps/cls": lambda name: name.lower().startswith("map_cls_s1_"),
+    "assets/maps/fan": lambda name: name.lower().startswith(("map_fan_bp_", "map_fan_wb_")),
+    "assets/maps/cls": lambda name: name.lower().startswith(("map_cls_s1_", "map_cls_s2_")),
 }
 
 
