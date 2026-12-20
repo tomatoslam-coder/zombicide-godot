@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://scripts/ui/tactical_board.gd" id="1"]
 [ext_resource type="Script" path="res://scripts/ui/board_canvas.gd" id="2"]
@@ -14,9 +14,9 @@ corner_radius_top_left = 6
 corner_radius_top_right = 6
 corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
-content_margin_left = 8.0
+content_margin_left = 6.0
 content_margin_top = 6.0
-content_margin_right = 8.0
+content_margin_right = 6.0
 content_margin_bottom = 6.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_placeholder"]
@@ -34,6 +34,22 @@ content_margin_left = 6.0
 content_margin_top = 4.0
 content_margin_right = 6.0
 content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_zoom"]
+bg_color = Color(0.07, 0.10, 0.15, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.95, 0.82, 0.25, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
 
 [node name="TacticalBoard" type="Control"]
 layout_mode = 3
@@ -71,7 +87,7 @@ layout_mode = 2
 theme_override_constants/separation = 8
 
 [node name="BtnMenu" type="Button" parent="SafeMargin/RootVBox/TopBar"]
-custom_minimum_size = Vector2(58, 30)
+custom_minimum_size = Vector2(56, 30)
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Menu"
@@ -80,24 +96,30 @@ text = "Menu"
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 14
-text = "FAN_BP | Tutorial: Danse Macabre"
+text = "FAN_BP | Big Game Hunting"
 
 [node name="LblPreflight" type="Label" parent="SafeMargin/RootVBox/TopBar"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.98, 0.82, 0.35, 1)
+theme_override_colors/font_color = Color(0.98, 0.85, 0.25, 1)
 theme_override_font_sizes/font_size = 12
-text = "AP:3 | Unc:7 | Null:2"
+text = "ACT: Ann (AP 3/3) | BLUE XP:0"
+
+[node name="BtnUndo" type="Button" parent="SafeMargin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(56, 30)
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "Undo"
 
 [node name="BtnToggleCards" type="Button" parent="SafeMargin/RootVBox/TopBar"]
-custom_minimum_size = Vector2(62, 30)
+custom_minimum_size = Vector2(58, 30)
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
+theme_override_font_sizes/font_size = 12
 text = "Cards"
 
 [node name="BodyHBox" type="HBoxContainer" parent="SafeMargin/RootVBox"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/separation = 8
+theme_override_constants/separation = 6
 
 [node name="BoardCanvas" type="Control" parent="SafeMargin/RootVBox/BodyHBox"]
 layout_mode = 2
@@ -107,66 +129,69 @@ clip_contents = true
 script = ExtResource("2")
 
 [node name="CardDrawer" type="PanelContainer" parent="SafeMargin/RootVBox/BodyHBox"]
-custom_minimum_size = Vector2(260, 0)
+custom_minimum_size = Vector2(144, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
 
 [node name="VBox" type="VBoxContainer" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer"]
 layout_mode = 2
-theme_override_constants/separation = 6
+theme_override_constants/separation = 4
 
 [node name="LblDrawerTitle" type="Label" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 13
-text = "Verified Pack Cards (ID Manifest)"
-
-[node name="CardsRow" type="HBoxContainer" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox"]
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/separation = 6
-
-[node name="IdCardBox" type="VBoxContainer" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow"]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="Lbl" type="Label" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/IdCardBox"]
-layout_mode = 2
 theme_override_font_sizes/font_size = 11
-text = "ID Card"
+text = "Cards (Tap to Zoom)"
 
-[node name="TexIdCard" type="TextureRect" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/IdCardBox"]
+[node name="CardsCol" type="VBoxContainer" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox"]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_constants/separation = 4
+
+[node name="BtnZoomId" type="Button" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol"]
+layout_mode = 2
+size_flags_vertical = 3
+flat = true
+
+[node name="TexIdCard" type="TextureRect" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomId"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
 
-[node name="EquipCardBox" type="VBoxContainer" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow"]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="Lbl" type="Label" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/EquipCardBox"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 11
-text = "Equip"
-
-[node name="TexEquipCard" type="TextureRect" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/EquipCardBox"]
+[node name="BtnZoomEquip" type="Button" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol"]
 layout_mode = 2
 size_flags_vertical = 3
+flat = true
+
+[node name="TexEquipCard" type="TextureRect" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomEquip"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
 
-[node name="SpawnCardBox" type="VBoxContainer" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow"]
-layout_mode = 2
-size_flags_horizontal = 3
-
-[node name="Lbl" type="Label" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/SpawnCardBox"]
-layout_mode = 2
-theme_override_font_sizes/font_size = 11
-text = "Spawn"
-
-[node name="TexSpawnCard" type="TextureRect" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/SpawnCardBox"]
+[node name="BtnZoomSpawn" type="Button" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol"]
 layout_mode = 2
 size_flags_vertical = 3
+flat = true
+
+[node name="TexSpawnCard" type="TextureRect" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomSpawn"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
 
@@ -177,12 +202,12 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_placeholder")
 [node name="LblMissing" type="Label" parent="SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/PlaceholderBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 0.9, 0.6, 1)
-theme_override_font_sizes/font_size = 11
-text = "MISSING ART [PLACEHOLDER]"
+theme_override_font_sizes/font_size = 10
+text = "MISSING ART: Aaahh!!"
 autowrap_mode = 3
 
 [node name="MoveConfirmBar" type="HBoxContainer" parent="SafeMargin/RootVBox"]
-custom_minimum_size = Vector2(0, 38)
+custom_minimum_size = Vector2(0, 36)
 layout_mode = 2
 theme_override_constants/separation = 8
 
@@ -194,19 +219,19 @@ theme_override_font_sizes/font_size = 13
 text = "Tap highlighted zone to preview path..."
 
 [node name="BtnCancelMove" type="Button" parent="SafeMargin/RootVBox/MoveConfirmBar"]
-custom_minimum_size = Vector2(84, 36)
+custom_minimum_size = Vector2(78, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Cancel"
 
 [node name="BtnConfirmMove" type="Button" parent="SafeMargin/RootVBox/MoveConfirmBar"]
-custom_minimum_size = Vector2(124, 36)
+custom_minimum_size = Vector2(118, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
 text = "Confirm Move"
 
 [node name="FooterBar" type="HBoxContainer" parent="SafeMargin/RootVBox"]
-custom_minimum_size = Vector2(0, 20)
+custom_minimum_size = Vector2(0, 18)
 layout_mode = 2
 
 [node name="LblFooter" type="Label" parent="SafeMargin/RootVBox/FooterBar"]
@@ -215,3 +240,51 @@ size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.6, 0.72, 0.85, 1)
 theme_override_font_sizes/font_size = 11
 text = "Data: ... | Viewport == Window"
+
+[node name="CardZoomOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.05, 0.84)
+
+[node name="CenterBox" type="CenterContainer" parent="CardZoomOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ZoomPanel" type="PanelContainer" parent="CardZoomOverlay/CenterBox"]
+custom_minimum_size = Vector2(300, 340)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_zoom")
+
+[node name="VBox" type="VBoxContainer" parent="CardZoomOverlay/CenterBox/ZoomPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox"]
+layout_mode = 2
+
+[node name="LblZoomTitle" type="Label" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 15
+text = "Card Preview"
+
+[node name="BtnCloseZoom" type="Button" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header"]
+custom_minimum_size = Vector2(68, 32)
+layout_mode = 2
+text = "Close"
+
+[node name="TexZoomCard" type="TextureRect" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox"]
+custom_minimum_size = Vector2(260, 270)
+layout_mode = 2
+size_flags_vertical = 3
+expand_mode = 1
+stretch_mode = 5

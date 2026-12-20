@@ -290,15 +290,35 @@ func _draw() -> void:
 			draw_arc(world_pt, icon_sz * 0.62, 0.0, TAU, 18, badge_col, 2.0, true)
 			draw_string(ThemeDB.fallback_font, world_pt + Vector2(icon_sz * 0.32, -icon_sz * 0.32), "NULL" if is_null_zone else "?", HORIZONTAL_ALIGNMENT_LEFT, -1, 10, badge_col)
 
-	# 6. Draw real survivor standees in active_survivor_zone
-	var standee_h := clampf(56.0 * sc, 36.0, 72.0)
+	# 6. Draw real survivor standees in non-overlapping 2x2 grid + clear ACTIVE halo & count badge
+	var standee_h := clampf(50.0 * sc, 34.0, 64.0)
 	var start_pos := _world_to_screen(graph.zones[active_survivor_zone]["worldCentroid"], tf) if graph.zones.has(active_survivor_zone) else orig + Vector2(TILE_PX * 0.5, TILE_PX * 0.5) * sc
+	var grid_offsets: Array[Vector2] = [
+		Vector2(-standee_h * 0.48, -standee_h * 0.22),
+		Vector2(standee_h * 0.48, -standee_h * 0.22),
+		Vector2(-standee_h * 0.48, standee_h * 0.36),
+		Vector2(standee_h * 0.48, standee_h * 0.36),
+	]
 	for i in range(_survivor_textures.size()):
 		var tex: Texture2D = _survivor_textures[i]["tex"]
 		var aspect := float(tex.get_width()) / maxf(1.0, float(tex.get_height()))
 		var sz := Vector2(standee_h * aspect, standee_h)
-		var pos := start_pos + Vector2((float(i) - 1.5) * (standee_h * 0.45), 14.0)
-		draw_texture_rect(tex, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.85), sz), false)
+		var pos: Vector2 = start_pos + grid_offsets[i % grid_offsets.size()]
+		# Active survivor (#0) gets clear gold halo + [ACT] text tag (never color-only!)
+		if i == 0:
+			draw_circle(pos + Vector2(0, 2), standee_h * 0.38, Color(0.98, 0.84, 0.20, 0.32))
+			draw_arc(pos + Vector2(0, 2), standee_h * 0.38, 0.0, TAU, 24, Color(1.0, 0.88, 0.25, 0.98), 2.5, true)
+		draw_texture_rect(tex, Rect2(pos - Vector2(sz.x * 0.5, sz.y * 0.78), sz), false)
+		if i == 0:
+			var tag_rect := Rect2(pos + Vector2(-18, 6), Vector2(36, 14))
+			draw_rect(tag_rect, Color(0.98, 0.84, 0.20, 0.95), true)
+			draw_string(ThemeDB.fallback_font, pos + Vector2(-14, 17), "ACT", HORIZONTAL_ALIGNMENT_LEFT, -1, 10, Color(0.05, 0.07, 0.1, 1))
+
+	if _survivor_textures.size() > 1:
+		var cnt_rect := Rect2(start_pos + Vector2(standee_h * 0.62, -standee_h * 0.65), Vector2(30, 16))
+		draw_rect(cnt_rect, Color(0.10, 0.22, 0.38, 0.92), true)
+		draw_rect(cnt_rect, Color(0.65, 0.85, 1.0, 0.85), false, 1.0)
+		draw_string(ThemeDB.fallback_font, cnt_rect.position + Vector2(5, 12), "x%d" % _survivor_textures.size(), HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color(1, 1, 1, 1))
 
 	# 7. Draw real zombie standees
 	for j in range(mini(_zombie_textures.size(), zombie_anchor_positions.size())):

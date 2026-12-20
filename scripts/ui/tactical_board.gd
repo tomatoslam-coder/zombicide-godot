@@ -1,26 +1,37 @@
 extends Control
-## Tactical Board Screen (Step 2: Movement Graph Preview + Confirm/Cancel + Immediate Atomic Save).
+## Tactical Board Screen (Step 5: Polished Section C UI, Tap-to-Zoom Card Lightbox,
+## Active Survivor Indicator, Undo + Immediate Atomic Save).
 
 @onready var safe_margin: MarginContainer = $SafeMargin
 @onready var lbl_mission: Label = $SafeMargin/RootVBox/TopBar/LblMission
 @onready var lbl_preflight: Label = $SafeMargin/RootVBox/TopBar/LblPreflight
 @onready var btn_menu: Button = $SafeMargin/RootVBox/TopBar/BtnMenu
+@onready var btn_undo: Button = $SafeMargin/RootVBox/TopBar/BtnUndo
 @onready var btn_toggle_cards: Button = $SafeMargin/RootVBox/TopBar/BtnToggleCards
 @onready var board_canvas: Control = $SafeMargin/RootVBox/BodyHBox/BoardCanvas
 @onready var card_drawer: PanelContainer = $SafeMargin/RootVBox/BodyHBox/CardDrawer
-@onready var tex_id_card: TextureRect = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/IdCardBox/TexIdCard
-@onready var tex_equip_card: TextureRect = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/EquipCardBox/TexEquipCard
-@onready var tex_spawn_card: TextureRect = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsRow/SpawnCardBox/TexSpawnCard
+@onready var btn_zoom_id: Button = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomId
+@onready var btn_zoom_equip: Button = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomEquip
+@onready var btn_zoom_spawn: Button = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomSpawn
+@onready var tex_id_card: TextureRect = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomId/TexIdCard
+@onready var tex_equip_card: TextureRect = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomEquip/TexEquipCard
+@onready var tex_spawn_card: TextureRect = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/CardsCol/BtnZoomSpawn/TexSpawnCard
 @onready var lbl_missing_card: Label = $SafeMargin/RootVBox/BodyHBox/CardDrawer/VBox/PlaceholderBox/LblMissing
 @onready var move_bar: HBoxContainer = $SafeMargin/RootVBox/MoveConfirmBar
 @onready var lbl_move_info: Label = $SafeMargin/RootVBox/MoveConfirmBar/LblMoveInfo
 @onready var btn_confirm_move: Button = $SafeMargin/RootVBox/MoveConfirmBar/BtnConfirmMove
 @onready var btn_cancel_move: Button = $SafeMargin/RootVBox/MoveConfirmBar/BtnCancelMove
 @onready var lbl_footer: Label = $SafeMargin/RootVBox/FooterBar/LblFooter
+@onready var card_zoom_overlay: ColorRect = $CardZoomOverlay
+@onready var lbl_zoom_title: Label = $CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header/LblZoomTitle
+@onready var btn_close_zoom: Button = $CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header/BtnCloseZoom
+@onready var tex_zoom_card: TextureRect = $CardZoomOverlay/CenterBox/ZoomPanel/VBox/TexZoomCard
 
 var _ap_left: int = 3
+var _xp: int = 0
 var _reachable: Dictionary = {}
 var _pending_dest: String = ""
+var _active_name: String = "Ann"
 
 
 func _ready() -> void:
@@ -28,22 +39,33 @@ func _ready() -> void:
 	get_viewport().size_changed.connect(_apply_safe_area)
 	btn_menu.pressed.connect(func(): get_tree().change_scene_to_file("res://scenes/main_menu.tscn"))
 	btn_toggle_cards.pressed.connect(func(): card_drawer.visible = not card_drawer.visible)
+	btn_undo.pressed.connect(_on_undo)
 	btn_confirm_move.pressed.connect(_on_confirm_move)
 	btn_cancel_move.pressed.connect(_on_cancel_move)
+	btn_zoom_id.pressed.connect(_open_card_zoom.bind("Survivor ID Card", tex_id_card))
+	btn_zoom_equip.pressed.connect(_open_card_zoom.bind("Equipment Card", tex_equip_card))
+	btn_zoom_spawn.pressed.connect(_open_card_zoom.bind("Spawn Card", tex_spawn_card))
+	btn_close_zoom.pressed.connect(func(): card_zoom_overlay.visible = false)
 	board_canvas.zone_tapped.connect(_on_zone_tapped)
 
-	# On compact mobile landscape (< 1000px wide), keep card drawer collapsed by default so map dominates
 	if get_viewport_rect().size.x < 1000.0:
 		card_drawer.visible = false
 
 	var pack_id := str(GameState.current_state.get("packId", "fan_bp"))
-	var mission_id := str(GameState.current_state.get("missionId", "fan_bp_q0"))
+	var mission_id := str(GameState.current_state.get("missionId", "fan_bp_q1"))
 	_open_mission(pack_id, mission_id)
 	_handle_cli_args()
 
 
+func _open_card_zoom(title: String, src_rect: TextureRect) -> void:
+	if src_rect == null or src_rect.texture == null:
+		return
+	lbl_zoom_title.text = title
+	tex_zoom_card.texture = src_rect.texture
+	card_zoom_overlay.visible = true
+
+
 func _apply_safe_area() -> void:
-	var vp_size := get_viewport_rect().size
 	var safe := DisplayServer.get_display_safe_area()
 	var win_size := Vector2(DisplayServer.window_get_size())
 	var pad_l := 8
@@ -72,22 +94,11 @@ func _open_mission(pack_id: String, mission_id: String) -> void:
 	if target.is_empty() and not missions.is_empty():
 		target = missions[0]
 
-	var preflight := PackComposer.validate_mission_preflight(
-		target,
-		[pack_id],
-		DataRegistry.get_manifest("tiles"),
-		DataRegistry.get_manifest("equipment"),
-		DataRegistry.get_manifest("spawn"),
-		DataRegistry.get_manifest("tokens")
-	)
+	var chars := DataRegistry.get_pack_characters(pack_id)
+	if not chars.is_empty():
+		_active_name = str(chars[0].get("name", "Survivor"))
 
 	lbl_mission.text = "%s | %s" % [pack_id.to_upper(), str(target.get("name", mission_id))]
-	lbl_preflight.text = "AP:%d | Unc:%d | Null:%d" % [
-		_ap_left,
-		int(preflight["uncertainTokens"]),
-		int(preflight["nullZoneTokens"])
-	]
-
 	board_canvas.load_mission(pack_id, target)
 	_populate_real_cards(pack_id)
 	_refresh_reachable_preview()
@@ -96,10 +107,11 @@ func _open_mission(pack_id: String, mission_id: String) -> void:
 	GameState.current_state["missionId"] = str(target.get("id", mission_id))
 	GameState.current_state["activeZone"] = board_canvas.active_survivor_zone
 	GameState.current_state["apLeft"] = _ap_left
+	GameState.current_state["xp"] = _xp
 	GameState.current_state["turn"] = maxi(1, int(GameState.current_state.get("turn", 1)))
-	GameState.current_state["phase"] = "PLAYER_MOVE_PREVIEW"
+	GameState.current_state["phase"] = "PLAYER_TURN"
 	SaveManager.save_now(GameState.current_state)
-	_update_footer()
+	_update_header_and_footer()
 
 
 func _refresh_reachable_preview() -> void:
@@ -109,11 +121,12 @@ func _refresh_reachable_preview() -> void:
 	_pending_dest = ""
 	board_canvas.set_movement_preview(_reachable, "")
 	move_bar.visible = true
-	lbl_move_info.text = "Zone %s | AP %d | Reachable: %d zones (Tap highlighted zone to preview path)" % [
-		board_canvas.active_survivor_zone, _ap_left, _reachable.size()
+	lbl_move_info.text = "ACTIVE: %s @ %s | AP %d/3 | Reachable: %d zones" % [
+		_active_name, board_canvas.active_survivor_zone, _ap_left, _reachable.size()
 	]
 	btn_confirm_move.disabled = true
 	btn_cancel_move.disabled = true
+	_update_header_and_footer()
 
 
 func _on_zone_tapped(zone_id: String) -> void:
@@ -122,11 +135,8 @@ func _on_zone_tapped(zone_id: String) -> void:
 	_pending_dest = zone_id
 	var info: Dictionary = _reachable[zone_id]
 	board_canvas.set_movement_preview(_reachable, _pending_dest)
-	lbl_move_info.text = "Preview: %s -> %s (%d AP, %d steps)" % [
-		board_canvas.active_survivor_zone,
-		zone_id,
-		int(info["apCost"]),
-		info["path"].size() - 1
+	lbl_move_info.text = "Confirm Move: %s -> %s (-%d AP, %d steps)" % [
+		board_canvas.active_survivor_zone, zone_id, int(info["apCost"]), info["path"].size() - 1
 	]
 	btn_confirm_move.disabled = false
 	btn_cancel_move.disabled = false
@@ -143,7 +153,17 @@ func _on_confirm_move() -> void:
 	GameState.current_state["apLeft"] = _ap_left
 	SaveManager.save_now(GameState.current_state)
 	_refresh_reachable_preview()
-	_update_footer()
+
+
+func _on_undo() -> void:
+	var res := MatchEngine.pop_undo(GameState.undo_ring)
+	if not res["ok"]:
+		return
+	GameState.current_state = res["state"]
+	board_canvas.active_survivor_zone = str(GameState.current_state.get("activeZone", board_canvas.active_survivor_zone))
+	_ap_left = int(GameState.current_state.get("apLeft", 3))
+	SaveManager.save_now(GameState.current_state)
+	_refresh_reachable_preview()
 
 
 func _on_cancel_move() -> void:
@@ -164,12 +184,21 @@ func _populate_real_cards(pack_id: String) -> void:
 			tex_equip_card.texture = DataRegistry.load_texture_by_res_path(e.get("card"))
 		if e.get("card") == null:
 			missing_names.append(str(e.get("name", e.get("id"))))
-	lbl_missing_card.text = "PLACEHOLDER: None" if missing_names.is_empty() else ("MISSING ART [PLACEHOLDER]\n" + ", ".join(missing_names.slice(0, 3)))
+	lbl_missing_card.text = "PLACEHOLDER: None" if missing_names.is_empty() else ("MISSING ART:\n" + ", ".join(missing_names.slice(0, 2)))
 	for s in DataRegistry.get_pack_spawn_cards(pack_id):
 		var t := DataRegistry.load_texture_by_res_path(s.get("image"))
 		if t:
 			tex_spawn_card.texture = t
 			break
+
+
+func _update_header_and_footer() -> void:
+	if lbl_preflight:
+		var lvl := CombatResolver.get_danger_level(_xp)
+		lbl_preflight.text = "ACT: %s (AP %d/3) | %s XP:%d | Undo:%d" % [
+			_active_name, _ap_left, lvl, _xp, GameState.undo_ring.size()
+		]
+	_update_footer()
 
 
 func _update_footer() -> void:
@@ -182,76 +211,20 @@ func _update_footer() -> void:
 	]
 
 
-func _run_zombie_and_spawn_demo() -> void:
-	if board_canvas.graph == null:
-		return
-	var g: MovementGraph = board_canvas.graph
-	var pack_id := str(GameState.current_state.get("packId", "fan_bp"))
-	var survivors := [{"id": "fan_clovis", "zoneId": board_canvas.active_survivor_zone, "eliminated": false}]
-	# Demonstrate ZombieAI LOS/Noise pathfinding from 9R_z_s1 toward survivors in 9R_z_s3
-	var z_step := ZombieAI.choose_target_steps(g, "9R_z_s1", survivors, {}, "ZOMBIE")
-	var step_summary := "Zombie[9R_z_s1] -> %s (%s)" % [
-		str(z_step.get("firstSteps", [])),
-		str(z_step.get("reason", ""))
-	]
-	# Demonstrate deterministic SpawnManager draw from real BP 54-card deck + immediate atomic save
-	var bp_cards := DataRegistry.get_pack_spawn_cards(pack_id)
-	var by_id := {}
-	for c in bp_cards:
-		by_id[str(c.get("id", ""))] = c
-	var sp_st := SpawnManager.create_deck_state(bp_cards, 20261220)
-	var sp_zones := ["9R_z_s1", "4V_z_s1"]
-	var drawn_res := SpawnManager.step_next_spawn_zone(sp_st, sp_zones, "blue", by_id)
-	var ev: Dictionary = drawn_res["events"][0] if not drawn_res["events"].is_empty() else {}
-	if not ev.is_empty():
-		var card_obj: Dictionary = by_id.get(str(ev["cardId"]), {})
-		var sp_tex := DataRegistry.load_texture_by_res_path(card_obj.get("image"))
-		if sp_tex:
-			tex_spawn_card.texture = sp_tex
-
-	# Persist mid-spawn state immediately via atomic SaveManager
-	GameState.current_state["phase"] = "ZOMBIE_SPAWN_PHASE"
-	GameState.current_state["spawnState"] = sp_st
-	SaveManager.save_now(GameState.current_state)
-
-	lbl_preflight.text = "ZOMBIE PHASE | Seed:20261220 | Drawn:1/2"
-	lbl_move_info.text = "%s | Spawn[%s]: %s (%s x%d)" % [
-		step_summary,
-		str(ev.get("zoneId", "")),
-		str(ev.get("title", "")),
-		str(ev.get("zombieType", "")),
-		int(ev.get("count", 0))
-	]
-	btn_confirm_move.text = "Next Spawn"
-	btn_confirm_move.disabled = false
-	btn_cancel_move.text = "Skip Anim"
-	btn_cancel_move.disabled = false
-	board_canvas.set_movement_preview({}, "")
-
-
 func _handle_cli_args() -> void:
 	var out_path := ""
-	var want_preview := false
-	var want_zombie_phase := false
+	var zoom_card := ""
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--screenshot="):
 			out_path = arg.substr("--screenshot=".length())
-		elif arg == "--preview-move=1":
-			want_preview = true
-		elif arg == "--zombie-phase=1":
-			want_zombie_phase = true
-	if want_zombie_phase:
-		_run_zombie_and_spawn_demo()
-	elif want_preview and not _reachable.is_empty():
-		var best_z := ""
-		var best_cost := -1
-		for zid in _reachable:
-			var c := int(_reachable[zid]["apCost"])
-			if c > best_cost:
-				best_cost = c
-				best_z = str(zid)
-		if not best_z.is_empty():
-			_on_zone_tapped(best_z)
+		elif arg.begins_with("--zoom-card="):
+			zoom_card = arg.substr("--zoom-card=".length())
+	if zoom_card == "equip":
+		_open_card_zoom("Equipment Card (Tap to Zoom)", tex_equip_card)
+	elif zoom_card == "spawn":
+		_open_card_zoom("Spawn Card (Tap to Zoom)", tex_spawn_card)
+	elif zoom_card == "id":
+		_open_card_zoom("Survivor ID Card (Tap to Zoom)", tex_id_card)
 	if out_path.is_empty():
 		return
 	await get_tree().process_frame
