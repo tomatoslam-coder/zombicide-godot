@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== ZOMBICIDE GODOT STEP 8 ROOT-CAUSE VERIFICATION TESTS ===
+[PASS] S8-1: Bundled NotoSansTC-Regular.otf covers 100% of UI CJK glyphs (missing=0)
+[PASS] S8-2: Classic S1 62/62 equip cards (incl. Pan/Pistol), 6/6 ID cards & BP Axe card exist on disk
+[PASS] S8-3: Out-of-range attack rejected with AP unchanged (3); confirmed legal attack deducts 1 AP (2)
+[PASS] S8-4: 6-survivor mid-turn switching preserves independent AP & sequential End reaches ZOMBIE_PHASE after 6th
+  [MULTI-ROOM AUDIT] rooms=9 | spawnEvents=9 | deckDelta=9
+[PASS] S8-5: Multi-room building door spawns EVERY connected room (rooms=9, deckDelta=9)
+[PASS] S8-6: Player-language translator leaks 0 internal codes & preserves all 12/12 events (no slice(0,8) truncation)
+
+=== STEP 8 SUMMARY: 6 PASSED / 0 FAILED ===

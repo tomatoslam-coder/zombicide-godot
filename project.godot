@@ -25,7 +25,11 @@ window/size/viewport_width=1180
 window/size/viewport_height=820
 window/stretch/mode="disabled"
 window/stretch/aspect="ignore"
-window/handheld/orientation=0
+window/handheld/orientation=4
+
+[gui]
+
+theme/custom_font="res://assets/fonts/NotoSansTC-Regular.otf"
 
 [input_devices]
 

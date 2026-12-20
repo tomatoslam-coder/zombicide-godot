@@ -1,0 +1,13 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== ZOMBICIDE GODOT STEP 6 PASS-AND-PLAY TESTS ===
+[PASS] S6-1: Arbitrary 2P split (2+2, 3+1, 4+2 OK; 4+0 rejected), handsPublic=true, kidModeEnabled=false
+[PASS] S6-2: Mis-tap & ownership lock (NOT_YOUR_SURVIVOR, HANDOFF_GATE_LOCKED, SHARED_PHASE_ACTIVE with owner)
+[PASS] S6-3: Full 2P half-match handoff cycle (P1 -> Gate -> P2 -> Shared -> T2 Gate -> P1) + multi-cue P1/P2
+[PASS] S6-4: 3-point atomic save & cold reload (pre-handoff, gate-open, mid-shared-spawn; no skip/redraw/1P revert)
+[PASS] S6-5: Undo boundary (same-turn OK; gate-open & cross-handoff strictly blocked)
+[PASS] S6-6: Trade confirmation explicitly names giver [P1], receiver [P2], item, and confirming player
+[PASS] S6-7: Legacy Step 0-5 1P save migrates cleanly to SOLO with notice & zero breakage
+[PASS] S6-8: 100% offline purity (0 network/online APIs in Step 6 scripts) & KidMode OFF
+
+=== STEP 6 SUMMARY: 8 PASSED / 0 FAILED ===

@@ -1,18 +1,16 @@
 extends Control
-## Tactical Board Renderer (Step 7: Pure view of MatchEngine state + MovementGraph).
-## - ZERO fake local survivor positions: draws every survivor at its OWN s["zoneId"].
-## - Clean map by default (_show_zones = false); zone borders only shown during movement/debug.
-## - Auto-fill camera (no giant black bars on vertical maps), touch pan/pinch + (+/- / Fit).
-## - Dynamic CLOSED/OPEN door indicators, real zombies from state["zombies"], noise badges.
+## Tactical Board Renderer (Step 8: Bundled CJK Theme Font, Clamped Pan, Focal-Point Pinch,
+## World-Scaled Standees & Tokens, Nearest-Center Hit-Test + Overlap Disambiguation).
 
 signal zone_tapped(zone_id: String)
 signal survivor_tapped(survivor_index: int)
+signal survivor_ambiguous_tapped(indices: Array)
 signal door_tapped(edge_idx: int)
 
 const TILE_PX := 360.0
-const MIN_ZOOM := 0.55
-const MAX_ZOOM := 2.80
-const DRAG_THRESHOLD_PX := 14.0
+const MIN_ZOOM := 0.85
+const MAX_ZOOM := 3.20
+const DRAG_THRESHOLD_PX := 16.0
 
 var pack_id: String = "fan_bp"
 var mission: Dictionary = {}
@@ -21,6 +19,7 @@ var match_state: Dictionary = {}
 var reachable_zones: Dictionary = {} # zone_id -> {"apCost": int, "path": Array[String]}
 var pending_dest_zone: String = ""
 var highlight_doors: Array[Dictionary] = []
+var attack_target_zones: Array[String] = []
 
 var _tile_textures: Dictionary = {}
 var _tile_zones: Dictionary = {}
@@ -29,16 +28,17 @@ var _survivor_tex_by_id: Dictionary = {}
 var _zombie_tex_by_type: Dictionary = {}
 var _board_cols: int = 1
 var _board_rows: int = 1
-var _show_zones: bool = false # Clean map by default (Section F.1)!
+var _show_zones: bool = false
 
 var _pan_offset: Vector2 = Vector2.ZERO
 var _zoom: float = 1.0
-var _fill_mode: bool = true # Auto-fill screen on load (no tiny strip with huge black bars)
+var _fill_mode: bool = true
 var _dragging: bool = false
+var _using_touch: bool = false
 var _press_pos: Vector2 = Vector2.ZERO
 var _touches: Dictionary = {}
 var _last_pinch_dist: float = 0.0
-var _survivor_hitboxes: Array[Dictionary] = [] # [{"idx": int, "rect": Rect2}]
+var _survivor_hitboxes: Array[Dictionary] = [] # [{"idx": int, "rect": Rect2, "center": Vector2}]
 var _door_hitboxes: Array[Dictionary] = [] # [{"edgeIdx": int, "rect": Rect2}]
 
 
@@ -54,6 +54,7 @@ func load_mission(p_pack_id: String, p_mission: Dictionary, p_graph: MovementGra
 	reachable_zones.clear()
 	pending_dest_zone = ""
 	highlight_doors.clear()
+	attack_target_zones.clear()
 	_pan_offset = Vector2.ZERO
 	_zoom = 1.0
 	_fill_mode = true
@@ -123,14 +124,37 @@ func set_door_highlights(p_doors: Array) -> void:
 	queue_redraw()
 
 
+func set_attack_target_zones(p_zones: Array) -> void:
+	attack_target_zones.clear()
+	for z in p_zones:
+		attack_target_zones.append(str(z))
+	queue_redraw()
+
+
 func set_show_debug_zones(enabled: bool) -> void:
 	_show_zones = enabled
 	queue_redraw()
 
 
-func zoom_by(factor: float) -> void:
+## Focal-point zoom: keeps the world point under `focal_screen_pos` stationary while zooming!
+func zoom_at(factor: float, focal_screen_pos: Vector2) -> void:
+	var old_tf := _compute_board_transform()
+	var old_sc: float = old_tf["scale"]
+	var old_orig: Vector2 = old_tf["origin"]
+	var world_pt := (focal_screen_pos - old_orig) / maxf(0.0001, TILE_PX * old_sc)
+
 	_zoom = clampf(_zoom * factor, MIN_ZOOM, MAX_ZOOM)
+	var new_tf_zero := _compute_board_transform_raw(Vector2.ZERO)
+	var new_sc: float = new_tf_zero["scale"]
+	var new_orig_zero: Vector2 = new_tf_zero["origin"]
+	var new_screen_zero := new_orig_zero + world_pt * TILE_PX * new_sc
+	_pan_offset = focal_screen_pos - new_screen_zero
+	_clamp_pan()
 	queue_redraw()
+
+
+func zoom_by(factor: float) -> void:
+	zoom_at(factor, size * 0.5)
 
 
 func reset_camera_fit(use_fill: bool = false) -> void:
@@ -139,6 +163,7 @@ func reset_camera_fit(use_fill: bool = false) -> void:
 	_pan_offset = Vector2.ZERO
 	if _fill_mode:
 		center_on_active_survivor()
+	_clamp_pan()
 	queue_redraw()
 
 
@@ -154,11 +179,42 @@ func center_on_active_survivor() -> void:
 	var orig: Vector2 = tf["origin"]
 	var target_screen: Vector2 = orig + graph.zones[zid]["worldCentroid"] * TILE_PX * sc
 	_pan_offset = (size * 0.5) - target_screen
+	_clamp_pan()
 	queue_redraw()
+
+
+## Prevents the board from EVER flying off screen into black space!
+## Keeps at least 75% of the board inside the viewport (max 25% edge overhang).
+func _clamp_pan() -> void:
+	var tf_zero := _compute_board_transform_raw(Vector2.ZERO)
+	var sc: float = tf_zero["scale"]
+	var orig_zero: Vector2 = tf_zero["origin"]
+	var board_px := Vector2(float(_board_cols) * TILE_PX, float(_board_rows) * TILE_PX) * sc
+	var avail := size
+	if avail.x <= 0.0 or avail.y <= 0.0:
+		return
+
+	var min_orig_x := avail.x * 0.25 - board_px.x
+	var max_orig_x := avail.x * 0.75
+	var min_orig_y := avail.y * 0.25 - board_px.y
+	var max_orig_y := avail.y * 0.75
+
+	if board_px.x <= avail.x:
+		min_orig_x = -avail.x * 0.15
+		max_orig_x = avail.x - board_px.x + avail.x * 0.15
+	if board_px.y <= avail.y:
+		min_orig_y = -avail.y * 0.15
+		max_orig_y = avail.y - board_px.y + avail.y * 0.15
+
+	var cur_orig := orig_zero + _pan_offset
+	cur_orig.x = clampf(cur_orig.x, minf(min_orig_x, max_orig_x), maxf(min_orig_x, max_orig_x))
+	cur_orig.y = clampf(cur_orig.y, minf(min_orig_y, max_orig_y), maxf(min_orig_y, max_orig_y))
+	_pan_offset = cur_orig - orig_zero
 
 
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
+		_using_touch = true
 		if event.pressed:
 			_touches[event.index] = event.position
 			if _touches.size() == 1:
@@ -174,22 +230,28 @@ func _gui_input(event: InputEvent) -> void:
 				_handle_tap(event.position)
 			_dragging = false
 			_last_pinch_dist = 0.0
+			if _touches.is_empty():
+				_using_touch = false
 	elif event is InputEventScreenDrag:
+		_using_touch = true
 		_touches[event.index] = event.position
 		if _touches.size() == 2:
 			var pts := _touches.values()
 			var cur_d: float = pts[0].distance_to(pts[1])
+			var mid: Vector2 = (pts[0] + pts[1]) * 0.5
 			if _last_pinch_dist > 10.0 and cur_d > 10.0:
-				_zoom = clampf(_zoom * (cur_d / _last_pinch_dist), MIN_ZOOM, MAX_ZOOM)
+				zoom_at(cur_d / _last_pinch_dist, mid)
 			_last_pinch_dist = cur_d
-			queue_redraw()
 		elif _touches.size() == 1:
 			_pan_offset += event.relative
+			_clamp_pan()
 			queue_redraw()
 	elif event is InputEventMagnifyGesture:
-		_zoom = clampf(_zoom * event.factor, MIN_ZOOM, MAX_ZOOM)
-		queue_redraw()
+		zoom_at(event.factor, event.position)
 	elif event is InputEventMouseButton:
+		# Avoid double-triggering emulated mouse clicks while real touch is active
+		if _using_touch:
+			return
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			if event.pressed:
 				_dragging = true
@@ -199,11 +261,12 @@ func _gui_input(event: InputEvent) -> void:
 				if event.position.distance_to(_press_pos) < DRAG_THRESHOLD_PX:
 					_handle_tap(event.position)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_UP and event.pressed:
-			zoom_by(1.12)
+			zoom_at(1.14, event.position)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN and event.pressed:
-			zoom_by(0.89)
-	elif event is InputEventMouseMotion and _dragging:
+			zoom_at(0.88, event.position)
+	elif event is InputEventMouseMotion and _dragging and not _using_touch:
 		_pan_offset += event.relative
+		_clamp_pan()
 		queue_redraw()
 
 
@@ -217,13 +280,26 @@ func _handle_tap(screen_pos: Vector2) -> void:
 			door_tapped.emit(int(dh["edgeIdx"]))
 			return
 
-	# 2. Check individual survivor standee hitboxes (unless in active movement selection for a reachable zone)
+	# 2. Nearest-center survivor hit-test (with overlap disambiguation if >= 2 standees are stacked tightly!)
 	if reachable_zones.is_empty():
+		var hits: Array[Dictionary] = []
 		for sh in _survivor_hitboxes:
 			var r: Rect2 = sh["rect"]
 			if r.has_point(screen_pos):
-				survivor_tapped.emit(int(sh["idx"]))
-				return
+				var d: float = screen_pos.distance_to(sh["center"])
+				hits.append({"idx": int(sh["idx"]), "dist": d})
+		if not hits.is_empty():
+			hits.sort_custom(func(a, b): return float(a["dist"]) < float(b["dist"]))
+			var best_dist: float = float(hits[0]["dist"])
+			var close_indices: Array[int] = [int(hits[0]["idx"])]
+			for hi in range(1, hits.size()):
+				if float(hits[hi]["dist"]) - best_dist <= 16.0:
+					close_indices.append(int(hits[hi]["idx"]))
+			if close_indices.size() > 1:
+				survivor_ambiguous_tapped.emit(close_indices)
+			else:
+				survivor_tapped.emit(close_indices[0])
+			return
 
 	# 3. Exact canonical polygon hit-test (with holes!)
 	var tf := _compute_board_transform()
@@ -250,8 +326,6 @@ func _compute_board_transform_raw(pan: Vector2) -> Dictionary:
 	var fit_w := (avail.x - 8.0) / board_w
 	var fit_h := (avail.y - 8.0) / board_h
 	var base_scale := minf(fit_w, fit_h)
-	# Auto-fill: if map aspect ratio differs sharply from screen (e.g. 1x2 vertical Tutorial on horizontal phone),
-	# scale up so the map fills the screen cleanly instead of shrinking into a tiny thin strip!
 	if _fill_mode:
 		var ratio_diff := maxf(fit_w / maxf(0.001, fit_h), fit_h / maxf(0.001, fit_w))
 		if ratio_diff > 1.35:
@@ -274,6 +348,7 @@ func _draw() -> void:
 	if mission.is_empty() or graph == null:
 		return
 
+	var ui_font: Font = get_theme_default_font()
 	_survivor_hitboxes.clear()
 	_door_hitboxes.clear()
 
@@ -282,7 +357,7 @@ func _draw() -> void:
 	var orig: Vector2 = tf["origin"]
 	var tile_map_layout: Dictionary = {}
 
-	# 1. Draw clean map tiles (ZERO baked cyan/orange zone borders!)
+	# 1. Draw clean map tiles
 	for entry in mission.get("tileLayout", []):
 		var tcode := str(entry.get("tile", ""))
 		var col := int(entry.get("col", 0))
@@ -300,16 +375,17 @@ func _draw() -> void:
 			draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 		else:
 			draw_rect(Rect2(tile_top_left, tile_draw_size), Color(0.28, 0.10, 0.14, 1.0), true)
-			draw_string(ThemeDB.fallback_font, tile_top_left + Vector2(12, 28), "MISSING TILE: " + tcode, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(1, 0.85, 0.4))
+			draw_string(ui_font, tile_top_left + Vector2(12, 28), "缺圖: " + tcode, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color(1, 0.85, 0.4))
 
-	# 2. Draw ONLY reachable zone highlights (or debug borders if user manually toggled _show_zones ON)
+	# 2. Draw reachable zones / attack target highlights / optional debug borders
 	for zid in graph.zones:
 		var z: Dictionary = graph.zones[zid]
 		var poly_rot: PackedVector2Array = z["polygonRot"]
 		if poly_rot.size() < 3:
 			continue
 		var is_reach := reachable_zones.has(zid)
-		if (not is_reach) and (not _show_zones):
+		var is_atk_t := attack_target_zones.has(str(zid))
+		if (not is_reach) and (not is_atk_t) and (not _show_zones):
 			continue
 		var tile_tl := orig + Vector2(float(z["col"]) * TILE_PX, float(z["row"]) * TILE_PX) * sc
 		var tile_sz := Vector2(TILE_PX * sc, TILE_PX * sc)
@@ -317,7 +393,12 @@ func _draw() -> void:
 		for p in poly_rot:
 			screen_pts.append(tile_tl + p * tile_sz)
 
-		if is_reach:
+		if is_atk_t:
+			draw_colored_polygon(screen_pts, Color(0.95, 0.22, 0.22, 0.30))
+			var closed_a := screen_pts.duplicate()
+			closed_a.append(screen_pts[0])
+			draw_polyline(closed_a, Color(1.0, 0.35, 0.30, 0.95), 3.0, true)
+		elif is_reach:
 			var is_pending: bool = (str(zid) == pending_dest_zone)
 			var fill_col := Color(0.20, 0.88, 0.45, 0.40) if is_pending else Color(0.18, 0.78, 0.55, 0.25)
 			var border_col := Color(0.98, 0.92, 0.25, 0.95) if is_pending else Color(0.25, 0.95, 0.60, 0.92)
@@ -330,15 +411,8 @@ func _draw() -> void:
 			closed.append(screen_pts[0])
 			var col_line := Color(0.25, 0.85, 1.0, 0.45) if z["type"] == "STREET" else Color(1.0, 0.62, 0.25, 0.45)
 			draw_polyline(closed, col_line, 1.4, true)
-			for hole in z["holesRot"]:
-				if hole.size() >= 3:
-					var hpts := PackedVector2Array()
-					for hp in hole:
-						hpts.append(tile_tl + hp * tile_sz)
-					hpts.append(hpts[0])
-					draw_polyline(hpts, Color(1.0, 0.25, 0.65, 0.85), 1.8, true)
 
-	# 3. Draw selected movement path preview line
+	# 3. Movement path preview
 	if not pending_dest_zone.is_empty() and reachable_zones.has(pending_dest_zone):
 		var path_ids: Array = reachable_zones[pending_dest_zone]["path"]
 		if path_ids.size() >= 2:
@@ -350,23 +424,23 @@ func _draw() -> void:
 			for pt in path_pts:
 				draw_circle(pt, 6.0, Color(1.0, 0.92, 0.22, 1.0))
 
-	# 4. Draw readable AP cost badges on all reachable zones (>= 14px!)
+	# 4. AP cost badges on reachable zones
 	for zid in reachable_zones:
 		var z: Dictionary = graph.zones[zid]
 		var c_screen := _world_to_screen(z["worldCentroid"], tf)
 		var ap_cost: int = reachable_zones[zid]["apCost"]
-		var badge_rect := Rect2(c_screen - Vector2(28, 13), Vector2(56, 26))
+		var badge_rect := Rect2(c_screen - Vector2(30, 14), Vector2(60, 28))
 		var bg := Color(0.95, 0.78, 0.15, 0.96) if zid == pending_dest_zone else Color(0.07, 0.46, 0.28, 0.94)
 		var fg := Color(0.04, 0.06, 0.09, 1.0) if zid == pending_dest_zone else Color(0.98, 1.0, 0.98, 1.0)
 		draw_rect(badge_rect, bg, true)
-		draw_rect(badge_rect, Color(1, 1, 1, 0.85), false, 1.5)
-		draw_string(ThemeDB.fallback_font, c_screen + Vector2(-18, 6), "%d AP" % ap_cost, HORIZONTAL_ALIGNMENT_LEFT, -1, 14, fg)
+		draw_rect(badge_rect, Color(1, 1, 1, 0.85), false, 1.6)
+		draw_string(ui_font, c_screen + Vector2(-18, 6), "%d AP" % ap_cost, HORIZONTAL_ALIGNMENT_LEFT, -1, 15, fg)
 
-	# 5. Draw non-door setup tokens (objectives, spawns, exits, start)
+	# 5. Setup tokens (world-scaled with map!)
 	for tok in mission.get("setupTokens", []):
 		var tok_type := str(tok.get("type", "other")).to_lower()
 		if tok_type == "door" or tok_type == "zombie":
-			continue # Doors rendered dynamically from graph edges; zombies rendered from MatchEngine state!
+			continue
 		var tcode := str(tok.get("tile", ""))
 		if not tile_map_layout.has(tcode):
 			continue
@@ -380,23 +454,23 @@ func _draw() -> void:
 
 		var tok_color := str(tok.get("color", "")).to_lower()
 		var tex := _resolve_token_texture(tok_type, tok_color)
-		var icon_sz := clampf(32.0 * sc, 24.0, 44.0)
+		var icon_sz := clampf(38.0 * sc, 24.0, 92.0)
 		var rect := Rect2(world_pt - Vector2(icon_sz, icon_sz) * 0.5, Vector2(icon_sz, icon_sz))
 		if tex != null:
 			draw_texture_rect(tex, rect, false)
 		else:
 			draw_rect(rect, Color(0.85, 0.35, 0.2, 0.92), true)
 			draw_rect(rect, Color.WHITE, false, 1.5)
-			draw_string(ThemeDB.fallback_font, world_pt + Vector2(-12, 5), tok_type.left(3).to_upper(), HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color.WHITE)
+			draw_string(ui_font, world_pt + Vector2(-12, 5), tok_type.left(3).to_upper(), HORIZONTAL_ALIGNMENT_LEFT, -1, 13, Color.WHITE)
 
 		var is_uncertain := bool(tok.get("uncertain", false))
 		var is_null_zone: bool = tok.get("zoneId", null) == null
 		if is_uncertain or is_null_zone:
 			var badge_col := Color(1.0, 0.78, 0.15, 0.95) if not is_null_zone else Color(1.0, 0.35, 0.35, 0.95)
-			draw_arc(world_pt, icon_sz * 0.62, 0.0, TAU, 18, badge_col, 2.2, true)
-			draw_string(ThemeDB.fallback_font, world_pt + Vector2(icon_sz * 0.32, -icon_sz * 0.32), "NULL" if is_null_zone else "?", HORIZONTAL_ALIGNMENT_LEFT, -1, 12, badge_col)
+			draw_arc(world_pt, icon_sz * 0.60, 0.0, TAU, 18, badge_col, 2.2, true)
+			draw_string(ui_font, world_pt + Vector2(icon_sz * 0.32, -icon_sz * 0.32), "NULL" if is_null_zone else "?", HORIZONTAL_ALIGNMENT_LEFT, -1, 12, badge_col)
 
-	# 6. Draw dynamic DOOR edges from MovementGraph (CLOSED vs OPEN + clickable highlights!)
+	# 6. Dynamic DOOR edges (world-scaled!)
 	var hl_door_set: Dictionary = {}
 	for hd in highlight_doors:
 		hl_door_set[int(hd["edgeIdx"])] = true
@@ -408,40 +482,40 @@ func _draw() -> void:
 			continue
 		var dpos := _world_to_screen(e["midpointWorld"], tf)
 		var is_hl: bool = hl_door_set.has(i)
-		var dsz := clampf(30.0 * sc, 24.0, 42.0)
+		var dsz := clampf(36.0 * sc, 26.0, 84.0)
 		var drect := Rect2(dpos - Vector2(dsz, dsz) * 0.5, Vector2(dsz, dsz))
 		if conn == "DOOR_CLOSED":
 			var bg := Color(0.95, 0.72, 0.12, 0.96) if is_hl else Color(0.82, 0.26, 0.14, 0.94)
 			draw_rect(drect, bg, true)
-			draw_rect(drect, Color(1, 1, 1, 0.95), false, 2.4 if is_hl else 1.5)
-			draw_string(ThemeDB.fallback_font, dpos + Vector2(-14, 5), "DOOR", HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color(0.05, 0.07, 0.10, 1.0) if is_hl else Color.WHITE)
+			draw_rect(drect, Color(1, 1, 1, 0.95), false, 2.6 if is_hl else 1.6)
+			draw_string(ui_font, dpos + Vector2(-10, 5), "門", HORIZONTAL_ALIGNMENT_LEFT, -1, 15, Color(0.05, 0.07, 0.10, 1.0) if is_hl else Color.WHITE)
 			if is_hl:
-				_door_hitboxes.append({"edgeIdx": i, "rect": drect.grow(8.0)})
+				_door_hitboxes.append({"edgeIdx": i, "rect": drect.grow(10.0)})
 		else:
 			draw_rect(drect, Color(0.14, 0.68, 0.36, 0.88), true)
 			draw_rect(drect, Color(0.85, 1.0, 0.88, 0.95), false, 1.8)
-			draw_string(ThemeDB.fallback_font, dpos + Vector2(-14, 5), "OPEN", HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color.WHITE)
+			draw_string(ui_font, dpos + Vector2(-12, 5), "已開", HORIZONTAL_ALIGNMENT_LEFT, -1, 13, Color.WHITE)
 
-	# 7. Draw REAL noise badges from MatchEngine state["noiseTokens"]
+	# 7. Real noise badges
 	var noise_tokens: Dictionary = match_state.get("noiseTokens", {})
 	for zid in noise_tokens:
 		var cnt: int = int(noise_tokens[zid])
 		if cnt <= 0 or not graph.zones.has(zid):
 			continue
-		var npos := _world_to_screen(graph.zones[zid]["worldCentroid"], tf) + Vector2(-36, -34)
-		var nrect := Rect2(npos, Vector2(72, 22))
+		var npos := _world_to_screen(graph.zones[zid]["worldCentroid"], tf) + Vector2(-38, -40)
+		var nrect := Rect2(npos, Vector2(78, 24))
 		draw_rect(nrect, Color(0.95, 0.45, 0.10, 0.95), true)
-		draw_rect(nrect, Color.WHITE, false, 1.4)
-		draw_string(ThemeDB.fallback_font, npos + Vector2(6, 16), "NOISE +%d" % cnt, HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color.WHITE)
+		draw_rect(nrect, Color.WHITE, false, 1.5)
+		draw_string(ui_font, npos + Vector2(8, 17), "噪音 +%d" % cnt, HORIZONTAL_ALIGNMENT_LEFT, -1, 13, Color.WHITE)
 
-	# 8. Draw REAL survivors from MatchEngine state["survivors"] — EACH at its OWN zoneId!
+	# 8. World-scaled survivors from MatchEngine state (grow proportionally with zoom!)
 	var survs: Array = match_state.get("survivors", [])
 	var active_idx: int = int(match_state.get("activeSurvivorIndex", 0))
 	var is_2p: bool = (str(match_state.get("mode", "SOLO")) == "PASS_AND_PLAY")
 	var active_pid: String = str(match_state.get("activePlayerId", "p1"))
-	var standee_h := clampf(54.0 * sc, 40.0, 72.0)
+	var standee_h := clampf(68.0 * sc, 42.0, 152.0)
 
-	var zone_groups: Dictionary = {} # zone_id -> Array[int] (survivor indices)
+	var zone_groups: Dictionary = {}
 	for i in range(survs.size()):
 		var s: Dictionary = survs[i]
 		if bool(s.get("eliminated", false)):
@@ -452,12 +526,12 @@ func _draw() -> void:
 		zone_groups[zid].append(i)
 
 	var grid_offsets: Array[Vector2] = [
-		Vector2(-standee_h * 0.52, -standee_h * 0.26),
-		Vector2(standee_h * 0.52, -standee_h * 0.26),
-		Vector2(-standee_h * 0.52, standee_h * 0.36),
-		Vector2(standee_h * 0.52, standee_h * 0.36),
-		Vector2(0.0, -standee_h * 0.54),
-		Vector2(0.0, standee_h * 0.58),
+		Vector2(-standee_h * 0.56, -standee_h * 0.28),
+		Vector2(standee_h * 0.56, -standee_h * 0.28),
+		Vector2(-standee_h * 0.56, standee_h * 0.40),
+		Vector2(standee_h * 0.56, standee_h * 0.40),
+		Vector2(0.0, -standee_h * 0.62),
+		Vector2(0.0, standee_h * 0.66),
 	]
 
 	for zid in zone_groups:
@@ -492,31 +566,30 @@ func _draw() -> void:
 			else:
 				hit_rect = Rect2(pos - Vector2(18, 24), Vector2(36, 48))
 				draw_rect(hit_rect, owner_col, true)
-			_survivor_hitboxes.append({"idx": s_idx, "rect": hit_rect.grow(6.0)})
+			_survivor_hitboxes.append({"idx": s_idx, "rect": hit_rect.grow(4.0), "center": hit_rect.get_center()})
 
-			# Crisp readable badge below standee (ACT / P1 / P2 / Name)
 			var tag := ""
 			if is_2p:
 				var p_b := "P1" if owner_id == "p1" else "P2"
 				tag = (p_b + " ACT") if is_act else p_b
 			else:
-				tag = "ACT" if is_act else str(s.get("name", "")).left(4)
-			var bw := maxf(34.0, float(tag.length()) * 8.5 + 10.0)
-			var tag_rect := Rect2(pos + Vector2(-bw * 0.5, 6), Vector2(bw, 17))
+				tag = "ACT" if is_act else str(s.get("name", "")).left(5)
+			var bw := maxf(38.0, float(tag.length()) * 9.0 + 10.0)
+			var tag_rect := Rect2(pos + Vector2(-bw * 0.5, 6), Vector2(bw, 19))
 			var tag_bg := Color(0.98, 0.84, 0.20, 0.96) if (is_act and not is_2p) else (owner_col if is_2p else Color(0.10, 0.15, 0.24, 0.92))
 			var tag_fg := Color(0.04, 0.06, 0.09, 1.0) if (is_act or is_2p) else Color.WHITE
 			draw_rect(tag_rect, tag_bg, true)
 			draw_rect(tag_rect, Color(1, 0.92, 0.35, 1) if is_act else Color(0.4, 0.5, 0.65, 0.8), false, 1.4)
-			draw_string(ThemeDB.fallback_font, tag_rect.position + Vector2(5, 13), tag, HORIZONTAL_ALIGNMENT_LEFT, -1, 12, tag_fg)
+			draw_string(ui_font, tag_rect.position + Vector2(5, 15), tag, HORIZONTAL_ALIGNMENT_LEFT, -1, 13, tag_fg)
 
 		if group.size() > 1:
-			var cnt_rect := Rect2(base_pos + Vector2(standee_h * 0.65, -standee_h * 0.68), Vector2(34, 20))
+			var cnt_rect := Rect2(base_pos + Vector2(standee_h * 0.65, -standee_h * 0.68), Vector2(36, 22))
 			draw_rect(cnt_rect, Color(0.10, 0.22, 0.38, 0.94), true)
 			draw_rect(cnt_rect, Color(0.65, 0.85, 1.0, 0.9), false, 1.4)
-			draw_string(ThemeDB.fallback_font, cnt_rect.position + Vector2(6, 15), "x%d" % group.size(), HORIZONTAL_ALIGNMENT_LEFT, -1, 13, Color.WHITE)
+			draw_string(ui_font, cnt_rect.position + Vector2(6, 16), "x%d" % group.size(), HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color.WHITE)
 
-	# 9. Draw REAL alive zombies from MatchEngine state["zombies"]
-	var z_by_zone: Dictionary = {} # zone_id -> Array[Dictionary]
+	# 9. World-scaled real zombies from MatchEngine state
+	var z_by_zone: Dictionary = {}
 	for z in match_state.get("zombies", []):
 		if bool(z.get("dead", false)):
 			continue
@@ -537,10 +610,10 @@ func _draw() -> void:
 			var zh := standee_h * 0.88
 			var zsz := Vector2(zh * aspect, zh)
 			draw_texture_rect(ztex, Rect2(zpos - Vector2(zsz.x * 0.5, zsz.y * 0.85), zsz), false)
-		var z_rect := Rect2(zpos + Vector2(-22, 4), Vector2(44, 18))
+		var z_rect := Rect2(zpos + Vector2(-24, 4), Vector2(48, 20))
 		draw_rect(z_rect, Color(0.75, 0.12, 0.16, 0.95), true)
-		draw_rect(z_rect, Color.WHITE, false, 1.3)
-		draw_string(ThemeDB.fallback_font, z_rect.position + Vector2(5, 14), "Z x%d" % zlist.size(), HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color.WHITE)
+		draw_rect(z_rect, Color.WHITE, false, 1.4)
+		draw_string(ui_font, z_rect.position + Vector2(5, 15), "喪屍x%d" % zlist.size(), HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color.WHITE)
 
 
 func _resolve_token_texture(tok_type: String, tok_color: String) -> Texture2D:

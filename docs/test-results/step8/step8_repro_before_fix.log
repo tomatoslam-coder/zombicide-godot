@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== STEP 8 RED-FIRST REPRODUCTION (BEFORE FIX) ===
+[FAIL-RED] R8-A1: No bundled CJK font in project.godot and/or BoardCanvas uses ThemeDB.fallback_font (Web Chinese = tofu!)
+[FAIL-RED] R8-A2: Missing PortraitGuardOverlay (portrait mobile Web shrinks unplayably)
+[FAIL-RED] R8-B: StatusOverlay hardcoded 760x340 & slots are text-only buttons (no card art shown!)
+[FAIL-RED] R8-C: Attack executes immediately on tap with no legal range/LOS filter or confirm step
+[FAIL-RED] R8-D: BoardCanvas has unclamped _pan_offset & first-match standee hit-test
+[FAIL-RED] R8-E: Survivor Strip has single ambiguous button (hard to switch to 2nd survivor)
+[FAIL-RED] R8-FG: Search has no card reveal, OpenDoor overwrites card_tex to last card, Zombie Phase prints raw WAIT (NO_OPEN_PATH_OR_TRAPPED) & slices(0,8)
+=== STEP 8 REPRO SUMMARY: 0 PASS / 7 FAIL-RED ===

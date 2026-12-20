@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== Zombicide Godot 4.7.2 Step 3 Zombie AI & Spawn Test Suite ===
+PASS: S3-1. Base survivor noise (1/survivor) + temporary gunshot noise cleared each round
+PASS: S3-2. Wall blocks LOS (real fan_bp 9R) -> zombie cannot see through wall & chases noise
+PASS: S3-3. Gunshot noise lures zombie away from quiet survivor (out of LOS)
+PASS: S3-4. Tie-breaking splits evenly & pauses for player choice on remainder (NEVER guesses)
+PASS: S3-5. Waterhole Ledge trap & Bank detour (real fan_gh 12R): zombie enters Ledge, cannot exit Ledge
+PASS: S3-6. Sealed building: zombies NEVER clip through walls
+PASS: S3-7. Zombie types (Runner 2 AP, Fatty/Abomination toughness, Necromancer flee, unimplemented specials flagged)
+PASS: S3-8. Zombie attack wounds, Abomination ignoreArmor, survivor elimination & defeat (no silent revive)
+PASS: S3-9. Spawn Phase (real BP 54-card deck): deterministic seed, Double Spawn, Extra Activation & Horde pool
+PASS: S3-10. Mid-Spawn-Phase atomic save & cold restart NEVER redraws already-drawn spawn card
+--------------------------------------------------
+STEP 3 RESULT: 10 passed, 0 failed

@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== STEP 8 RED-FIRST REPRODUCTION (BEFORE FIX) ===
+[PASS] R8-A1: Bundled CJK font configured globally & BoardCanvas uses theme font
+[PASS] R8-A2: PortraitGuardOverlay present for portrait Web prompt
+[PASS] R8-B: Responsive full-sheet Dashboard & Organize slots render real card thumbnails
+[PASS] R8-C: 3-step Attack flow with range/LOS filtering and explicit Confirm button
+[PASS] R8-D: Camera pan clamped, focal-point pinch zoom & nearest-center standee hit-test
+[PASS] R8-E: Explicit Activate + Status buttons per survivor in Survivor Strip
+[PASS] R8-FG: Unified Card Reveal & Player-Language Event Translator (zero raw internal codes)
+=== STEP 8 REPRO SUMMARY: 7 PASS / 0 FAIL-RED ===

@@ -1,8 +1,7 @@
 extends Control
-## Tactical Board Controller (Step 7: 100% wired to MatchEngine as SINGLE SOURCE OF TRUTH).
-## - ZERO fake UI survivor positions, ZERO pre-loaded Bag of Rice, ZERO undrawn Spawn Card!
-## - Full playable turn loop: Opening Gear -> Move / Attack / Search / Noise / Open Door / Organize / End
-##   -> Zombie Phase -> Spawn Phase -> Next Round, in both 1P Solo and 2P Pass-and-Play!
+## Tactical Board Controller (Step 8: Bundled CJK Font, Portrait Guard, Unified Card Reveal,
+## Card-Art Dashboard & Organize Slots, 3-Step Filtered Attack, Explicit Activate/Status Buttons,
+## and Player-Language Zombie/Spawn Translator with zero raw internal codes).
 
 @onready var board_canvas: Control = $BoardCanvas
 @onready var safe_margin: MarginContainer = $SafeMargin
@@ -29,52 +28,56 @@ extends Control
 @onready var btn_end: Button = $SafeMargin/HudVBox/ActionBarPanel/ActionBar/BtnEnd
 
 @onready var status_overlay: ColorRect = $StatusOverlay
-@onready var lbl_status_title: Label = $StatusOverlay/Center/Panel/VBox/Header/LblTitle
-@onready var btn_status_org: Button = $StatusOverlay/Center/Panel/VBox/Header/BtnOpenOrg
-@onready var btn_status_close: Button = $StatusOverlay/Center/Panel/VBox/Header/BtnClose
-@onready var btn_id_zoom: Button = $StatusOverlay/Center/Panel/VBox/BodyHBox/BtnIdZoom
-@onready var tex_id_card: TextureRect = $StatusOverlay/Center/Panel/VBox/BodyHBox/BtnIdZoom/TexIdCard
-@onready var lbl_status_stats: Label = $StatusOverlay/Center/Panel/VBox/BodyHBox/RightVBox/LblStats
-@onready var slots_grid: GridContainer = $StatusOverlay/Center/Panel/VBox/BodyHBox/RightVBox/SlotsGrid
-@onready var lbl_status_skills: Label = $StatusOverlay/Center/Panel/VBox/BodyHBox/RightVBox/LblSkills
+@onready var lbl_status_title: Label = $StatusOverlay/Panel/VBox/Header/LblTitle
+@onready var btn_status_org: Button = $StatusOverlay/Panel/VBox/Header/BtnOpenOrg
+@onready var btn_status_close: Button = $StatusOverlay/Panel/VBox/Header/BtnClose
+@onready var btn_id_zoom: Button = $StatusOverlay/Panel/VBox/BodyHBox/BtnIdZoom
+@onready var tex_id_card: TextureRect = $StatusOverlay/Panel/VBox/BodyHBox/BtnIdZoom/TexIdCard
+@onready var lbl_status_stats: Label = $StatusOverlay/Panel/VBox/BodyHBox/RightVBox/LblStats
+@onready var slots_grid: GridContainer = $StatusOverlay/Panel/VBox/BodyHBox/RightVBox/SlotsScroll/SlotsGrid
+@onready var lbl_status_skills: Label = $StatusOverlay/Panel/VBox/BodyHBox/RightVBox/LblSkills
 
 @onready var organize_overlay: ColorRect = $OrganizeOverlay
-@onready var btn_org_close: Button = $OrganizeOverlay/Center/Panel/VBox/Header/BtnClose
-@onready var lbl_org_info: Label = $OrganizeOverlay/Center/Panel/VBox/LblInfo
-@onready var org_list: VBoxContainer = $OrganizeOverlay/Center/Panel/VBox/OrgList
+@onready var btn_org_close: Button = $OrganizeOverlay/Panel/VBox/Header/BtnClose
+@onready var lbl_org_info: Label = $OrganizeOverlay/Panel/VBox/LblInfo
+@onready var org_list: VBoxContainer = $OrganizeOverlay/Panel/VBox/Scroll/OrgList
 
 @onready var attack_overlay: ColorRect = $AttackOverlay
-@onready var btn_atk_close: Button = $AttackOverlay/Center/Panel/VBox/Header/BtnClose
-@onready var lbl_atk_result: Label = $AttackOverlay/Center/Panel/VBox/LblResult
-@onready var atk_list: VBoxContainer = $AttackOverlay/Center/Panel/VBox/AttackList
+@onready var btn_atk_close: Button = $AttackOverlay/Panel/VBox/Header/BtnClose
+@onready var lbl_atk_result: Label = $AttackOverlay/Panel/VBox/LblResult
+@onready var atk_list: VBoxContainer = $AttackOverlay/Panel/VBox/Scroll/AttackList
+@onready var btn_cancel_atk: Button = $AttackOverlay/Panel/VBox/ConfirmRow/BtnCancelAtk
+@onready var btn_confirm_atk: Button = $AttackOverlay/Panel/VBox/ConfirmRow/BtnConfirmAtk
 
-@onready var phase_overlay: ColorRect = $PhaseOverlay
-@onready var lbl_phase_title: Label = $PhaseOverlay/Center/Panel/VBox/LblTitle
-@onready var tex_spawn_card: TextureRect = $PhaseOverlay/Center/Panel/VBox/BodyHBox/TexSpawnCard
-@onready var lbl_phase_log: Label = $PhaseOverlay/Center/Panel/VBox/BodyHBox/LblLog
-@onready var btn_phase_next: Button = $PhaseOverlay/Center/Panel/VBox/BtnNext
+@onready var reveal_overlay: ColorRect = $CardRevealOverlay
+@onready var lbl_reveal_title: Label = $CardRevealOverlay/Panel/VBox/LblTitle
+@onready var lbl_reveal_summary: Label = $CardRevealOverlay/Panel/VBox/LblSummary
+@onready var reveal_cards_vbox: VBoxContainer = $CardRevealOverlay/Panel/VBox/Scroll/CardsVBox
+@onready var btn_reveal_next: Button = $CardRevealOverlay/Panel/VBox/BtnNext
 
 @onready var info_overlay: ColorRect = $InfoOverlay
-@onready var btn_info_close: Button = $InfoOverlay/Center/Panel/VBox/Header/BtnClose
-@onready var btn_toggle_zones: Button = $InfoOverlay/Center/Panel/VBox/BtnToggleZones
-@onready var lbl_debug: Label = $InfoOverlay/Center/Panel/VBox/LblDebug
+@onready var btn_info_close: Button = $InfoOverlay/Panel/VBox/Header/BtnClose
+@onready var btn_toggle_zones: Button = $InfoOverlay/Panel/VBox/BtnToggleZones
+@onready var lbl_debug: Label = $InfoOverlay/Panel/VBox/LblDebug
 
 @onready var card_zoom_overlay: ColorRect = $CardZoomOverlay
-@onready var lbl_zoom_title: Label = $CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header/LblZoomTitle
-@onready var btn_close_zoom: Button = $CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header/BtnCloseZoom
-@onready var tex_zoom_card: TextureRect = $CardZoomOverlay/CenterBox/ZoomPanel/VBox/TexZoomCard
+@onready var lbl_zoom_title: Label = $CardZoomOverlay/ZoomPanel/VBox/Header/LblZoomTitle
+@onready var btn_close_zoom: Button = $CardZoomOverlay/ZoomPanel/VBox/Header/BtnCloseZoom
+@onready var tex_zoom_card: TextureRect = $CardZoomOverlay/ZoomPanel/VBox/TexZoomCard
 
 @onready var assign_2p_overlay: ColorRect = $Assign2POverlay
-@onready var assign_rows_vbox: VBoxContainer = $Assign2POverlay/CenterBox/AssignPanel/VBox/RowsVBox
-@onready var lbl_assign_status: Label = $Assign2POverlay/CenterBox/AssignPanel/VBox/LblAssignStatus
-@onready var btn_start_2p: Button = $Assign2POverlay/CenterBox/AssignPanel/VBox/BtnStart2P
+@onready var assign_rows_vbox: VBoxContainer = $Assign2POverlay/AssignPanel/VBox/Scroll/RowsVBox
+@onready var lbl_assign_status: Label = $Assign2POverlay/AssignPanel/VBox/LblAssignStatus
+@onready var btn_start_2p: Button = $Assign2POverlay/AssignPanel/VBox/BtnStart2P
 
 @onready var handoff_overlay: ColorRect = $HandoffGateOverlay
-@onready var gate_panel: PanelContainer = $HandoffGateOverlay/CenterBox/GatePanel
-@onready var lbl_gate_badge: Label = $HandoffGateOverlay/CenterBox/GatePanel/VBox/LblGateBadge
-@onready var lbl_gate_title: Label = $HandoffGateOverlay/CenterBox/GatePanel/VBox/LblGateTitle
-@onready var lbl_gate_sub: Label = $HandoffGateOverlay/CenterBox/GatePanel/VBox/LblGateSub
-@onready var btn_gate_start: Button = $HandoffGateOverlay/CenterBox/GatePanel/VBox/BtnGateStart
+@onready var gate_panel: PanelContainer = $HandoffGateOverlay/GatePanel
+@onready var lbl_gate_badge: Label = $HandoffGateOverlay/GatePanel/VBox/LblGateBadge
+@onready var lbl_gate_title: Label = $HandoffGateOverlay/GatePanel/VBox/LblGateTitle
+@onready var lbl_gate_sub: Label = $HandoffGateOverlay/GatePanel/VBox/LblGateSub
+@onready var btn_gate_start: Button = $HandoffGateOverlay/GatePanel/VBox/BtnGateStart
+
+@onready var portrait_guard: ColorRect = $PortraitGuardOverlay
 
 var _graph: MovementGraph = null
 var _equip_by_id: Dictionary = {}
@@ -88,11 +91,16 @@ var _org_first_slot: String = ""
 var _debug_zones_on: bool = false
 var _fit_toggle: bool = true
 var _assign_draft: Array[String] = []
+var _reveal_next_action: String = "CLOSE" # "CLOSE" | "RUN_SPAWN" | "NEXT_ROUND" | "CONFIRM_END"
+
+# 3-Step Attack State (never deducts AP until confirmed!)
+var _atk_selected_slot: String = ""
+var _atk_selected_zone: String = ""
 
 
 func _ready() -> void:
 	_apply_safe_area()
-	get_viewport().size_changed.connect(_apply_safe_area)
+	get_viewport().size_changed.connect(_on_viewport_resized)
 
 	btn_menu.pressed.connect(func(): get_tree().change_scene_to_file("res://scenes/main_menu.tscn"))
 	btn_zoom_out.pressed.connect(func(): board_canvas.zoom_by(0.82))
@@ -115,10 +123,12 @@ func _ready() -> void:
 
 	btn_status_close.pressed.connect(_close_all_overlays)
 	btn_status_org.pressed.connect(func(): _open_organize_overlay())
-	btn_id_zoom.pressed.connect(func(): _open_card_zoom("Survivor ID Card", tex_id_card.texture))
+	btn_id_zoom.pressed.connect(func(): _open_card_zoom("角色卡 ID Card", tex_id_card.texture))
 	btn_org_close.pressed.connect(_close_all_overlays)
-	btn_atk_close.pressed.connect(_close_all_overlays)
-	btn_phase_next.pressed.connect(_on_phase_overlay_next)
+	btn_atk_close.pressed.connect(_on_cancel_attack)
+	btn_cancel_atk.pressed.connect(_on_cancel_attack)
+	btn_confirm_atk.pressed.connect(_on_confirm_attack)
+	btn_reveal_next.pressed.connect(_on_reveal_next)
 	btn_info_close.pressed.connect(_close_all_overlays)
 	btn_toggle_zones.pressed.connect(_on_toggle_debug_zones)
 	btn_close_zoom.pressed.connect(func(): card_zoom_overlay.visible = false)
@@ -126,13 +136,25 @@ func _ready() -> void:
 	btn_gate_start.pressed.connect(_on_confirm_handoff_start)
 
 	board_canvas.zone_tapped.connect(_on_zone_tapped)
-	board_canvas.survivor_tapped.connect(_on_survivor_tapped)
+	board_canvas.survivor_tapped.connect(_on_board_survivor_tapped)
+	board_canvas.survivor_ambiguous_tapped.connect(_on_survivor_ambiguous_tapped)
 	board_canvas.door_tapped.connect(_on_door_tapped)
 
 	var pack_id := str(GameState.current_state.get("packId", "fan_bp"))
 	var mission_id := str(GameState.current_state.get("missionId", "fan_bp_q1"))
 	_init_or_resume_match(pack_id, mission_id)
+	_update_portrait_guard()
 	_handle_cli_args()
+
+
+func _on_viewport_resized() -> void:
+	_apply_safe_area()
+	_update_portrait_guard()
+
+
+func _update_portrait_guard() -> void:
+	var vp := get_viewport_rect().size
+	portrait_guard.visible = (vp.y > vp.x + 20.0)
 
 
 func _apply_safe_area() -> void:
@@ -164,14 +186,12 @@ func _init_or_resume_match(pack_id: String, mission_id: String) -> void:
 		target = missions[0]
 		mission_id = str(target.get("id", mission_id))
 
-	# Build canonical MovementGraph
 	var tile_zones: Dictionary = {}
 	for entry in target.get("tileLayout", []):
 		var tc := str(entry.get("tile", ""))
 		tile_zones[tc] = DataRegistry.get_tile_zone_data(pack_id, tc)
 	_graph = MovementGraph.build_from_mission(target, tile_zones)
 
-	# Index canonical equipment & spawn cards (NO pre-displaying!)
 	_equip_by_id.clear()
 	for e in DataRegistry.get_pack_equipment(pack_id):
 		_equip_by_id[str(e.get("id", ""))] = e
@@ -195,7 +215,6 @@ func _init_or_resume_match(pack_id: String, mission_id: String) -> void:
 		if GameState.current_state.has("doorStates"):
 			_graph.restore_door_states(GameState.current_state["doorStates"])
 	else:
-		# Create fresh MatchEngine state (SINGLE SOURCE OF TRUTH!)
 		var chars := DataRegistry.get_pack_characters(pack_id)
 		var eq_deck: Array = []
 		for e in DataRegistry.get_pack_equipment(pack_id):
@@ -204,7 +223,7 @@ func _init_or_resume_match(pack_id: String, mission_id: String) -> void:
 				eq_deck.append(str(e.get("id", "")))
 		var seed_val := int(Time.get_unix_time_from_system()) % 1000000
 		if not OS.get_cmdline_user_args().is_empty():
-			seed_val = 20261220 # Deterministic seed for screenshot/automated verification
+			seed_val = 20261220
 		GameState.current_state = MatchEngine.create_new_match(
 			pack_id, [pack_id], target, _graph, chars, eq_deck, spawn_cards, seed_val
 		)
@@ -219,17 +238,16 @@ func _init_or_resume_match(pack_id: String, mission_id: String) -> void:
 		GameState.undo_ring.clear()
 		SaveManager.save_now(GameState.current_state)
 
-	lbl_mission.text = "%s: %s" % [pack_id.to_upper(), str(target.get("name", mission_id))]
+	lbl_mission.text = "%s" % str(target.get("name", mission_id))
 	board_canvas.load_mission(pack_id, target, _graph)
 	board_canvas.bind_match_state(GameState.current_state)
 	board_canvas.call_deferred("center_on_active_survivor")
 
-	# Opening feedback explicitly shows dealt rulebook starting gear (NO Bag of Rice, NO Spawn Card face!)
 	var gear_parts: Array[String] = []
 	for g in GameState.current_state.get("startingEquipmentLog", []):
 		gear_parts.append("%s=%s" % [str(g["survivorName"]), _item_display_name(str(g["itemId"]))])
 	var sp_rem: int = GameState.current_state["spawnState"]["deck"].size()
-	_set_feedback("開局初始裝備: %s | Spawn牌組: %d張 (未抽)" % [", ".join(gear_parts.slice(0, 4)), sp_rem])
+	_set_feedback("開局初始裝備：%s｜屍群牌組：%d 張（未抽）" % [", ".join(gear_parts.slice(0, 4)), sp_rem])
 	_refresh_all_ui()
 
 
@@ -239,6 +257,86 @@ func _item_display_name(item_id: String) -> String:
 	if _equip_by_id.has(item_id):
 		return str(_equip_by_id[item_id].get("name", item_id))
 	return item_id.capitalize()
+
+
+func _item_card_texture(item_id: String) -> Texture2D:
+	if item_id.is_empty() or not _equip_by_id.has(item_id):
+		return null
+	var cp = _equip_by_id[item_id].get("card", null)
+	if cp == null:
+		return null
+	return DataRegistry.load_texture_by_res_path(str(cp))
+
+
+## Unified Card Slot Thumbnail Component (Step 8 Sections B & G — shared by Status Dashboard & Organize Panel!).
+func _build_card_slot_tile(slot_label: String, item_id, on_tap: Callable, is_selected: bool = false) -> PanelContainer:
+	var panel := PanelContainer.new()
+	panel.custom_minimum_size = Vector2(126, 126)
+	panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var st_box := StyleBoxFlat.new()
+	st_box.bg_color = Color(0.14, 0.22, 0.34, 0.96) if is_selected else Color(0.09, 0.13, 0.20, 0.95)
+	st_box.border_color = Color(0.98, 0.86, 0.25, 1.0) if is_selected else Color(0.28, 0.42, 0.62, 0.9)
+	st_box.set_border_width_all(2 if is_selected else 1)
+	st_box.set_corner_radius_all(6)
+	st_box.set_content_margin_all(5)
+	panel.add_theme_stylebox_override("panel", st_box)
+
+	var vbox := VBoxContainer.new()
+	vbox.add_theme_constant_override("separation", 3)
+	panel.add_child(vbox)
+
+	var lbl_top := Label.new()
+	lbl_top.add_theme_font_size_override("font_size", 12)
+	lbl_top.add_theme_color_override("font_color", Color(0.72, 0.86, 0.98, 1))
+	lbl_top.text = slot_label
+	lbl_top.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	vbox.add_child(lbl_top)
+
+	var btn := Button.new()
+	btn.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	btn.custom_minimum_size = Vector2(108, 76)
+	btn.flat = true
+	btn.pressed.connect(on_tap)
+	vbox.add_child(btn)
+
+	if item_id == null or str(item_id).is_empty():
+		var lbl_empty := Label.new()
+		lbl_empty.set_anchors_preset(Control.PRESET_FULL_RECT)
+		lbl_empty.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		lbl_empty.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		lbl_empty.add_theme_font_size_override("font_size", 14)
+		lbl_empty.add_theme_color_override("font_color", Color(0.48, 0.56, 0.68, 1))
+		lbl_empty.text = "空 (Empty)"
+		btn.add_child(lbl_empty)
+	else:
+		var sid := str(item_id)
+		var tex := _item_card_texture(sid)
+		if tex != null:
+			var tr := TextureRect.new()
+			tr.set_anchors_preset(Control.PRESET_FULL_RECT)
+			tr.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+			tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+			tr.texture = tex
+			btn.add_child(tr)
+		else:
+			var lbl_miss := Label.new()
+			lbl_miss.set_anchors_preset(Control.PRESET_FULL_RECT)
+			lbl_miss.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			lbl_miss.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+			lbl_miss.add_theme_font_size_override("font_size", 12)
+			lbl_miss.add_theme_color_override("font_color", Color(1.0, 0.72, 0.25, 1))
+			lbl_miss.text = "缺圖 Placeholder"
+			btn.add_child(lbl_miss)
+
+	var lbl_name := Label.new()
+	lbl_name.add_theme_font_size_override("font_size", 13)
+	lbl_name.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	lbl_name.clip_text = true
+	lbl_name.text = _item_display_name(str(item_id)) if item_id != null else "—"
+	vbox.add_child(lbl_name)
+
+	return panel
 
 
 func _refresh_all_ui() -> void:
@@ -257,22 +355,22 @@ func _refresh_all_ui() -> void:
 		var pcol := Color(0.22, 0.74, 0.97, 1.0) if str(pinfo["id"]) == "p1" else Color(0.96, 0.45, 0.71, 1.0)
 		lbl_phase.add_theme_color_override("font_color", pcol)
 		if phase == "PLAYER":
-			lbl_phase.text = "T%d [%s] %s | %s AP %d/%d | Spawn:%d (棄:%d)" % [
+			lbl_phase.text = "T%d [%s] %s | %s AP %d/%d | 牌組:%d" % [
 				turn_n, pinfo["badge"], pinfo["name"],
-				str(surv.get("name", "")), int(surv.get("ap", 0)), int(surv.get("maxAp", 3)),
-				sp_rem, sp_dis
+				str(surv.get("name", "")), int(surv.get("ap", 0)), int(surv.get("maxAp", 3)), sp_rem
 			]
 		else:
-			lbl_phase.text = "T%d 共用階段:%s | Spawn:%d (棄:%d)" % [turn_n, phase, sp_rem, sp_dis]
+			lbl_phase.text = "T%d 共用階段 | 牌組:%d (棄:%d)" % [turn_n, sp_rem, sp_dis]
 	else:
 		lbl_phase.add_theme_color_override("font_color", Color(0.98, 0.86, 0.28, 1.0))
 		if phase == "PLAYER":
-			lbl_phase.text = "T%d 玩家階段 | %s AP %d/%d | %s XP:%d | Spawn:%d (棄:%d)" % [
+			lbl_phase.text = "T%d %s AP %d/%d | %s XP:%d | 牌組:%d" % [
 				turn_n, str(surv.get("name", "")), int(surv.get("ap", 0)), int(surv.get("maxAp", 3)),
-				MatchEngine.get_team_danger_level(st), int(surv.get("xp", 0)), sp_rem, sp_dis
+				MatchEngine.get_team_danger_level(st), int(surv.get("xp", 0)), sp_rem
 			]
 		else:
-			lbl_phase.text = "T%d %s | Spawn:%d (棄:%d)" % [turn_n, phase, sp_rem, sp_dis]
+			var p_lbl := "喪屍階段" if phase == "ZOMBIE_PHASE" else "生成階段"
+			lbl_phase.text = "T%d %s | 牌組:%d (棄:%d)" % [turn_n, p_lbl, sp_rem, sp_dis]
 
 	_rebuild_survivor_strip()
 	_refresh_action_bar_visuals()
@@ -284,6 +382,7 @@ func _refresh_all_ui() -> void:
 		handoff_overlay.visible = false
 
 
+## Explicit TWO-BUTTON Survivor Strip (Step 8 Section E: separate 啟動 & 狀態 buttons!).
 func _rebuild_survivor_strip() -> void:
 	for ch in survivor_list.get_children():
 		ch.queue_free()
@@ -294,31 +393,58 @@ func _rebuild_survivor_strip() -> void:
 
 	for i in range(survs.size()):
 		var s: Dictionary = survs[i]
-		var btn := Button.new()
-		btn.custom_minimum_size = Vector2(114, 48)
-		btn.add_theme_font_size_override("font_size", 13)
-		btn.alignment = HORIZONTAL_ALIGNMENT_LEFT
 		var is_act := (i == act_idx)
 		var is_done := bool(s.get("actedDone", false))
 		var is_dead := bool(s.get("eliminated", false))
 		var hp_cur := maxi(0, int(s.get("maxHp", 3)) - int(s.get("wounds", 0)))
+
+		var card := PanelContainer.new()
+		var box := StyleBoxFlat.new()
+		box.bg_color = Color(0.14, 0.19, 0.28, 0.96) if is_act else Color(0.08, 0.11, 0.17, 0.92)
+		box.border_color = Color(0.98, 0.86, 0.25, 1.0) if is_act else Color(0.24, 0.34, 0.48, 0.8)
+		box.set_border_width_all(2 if is_act else 1)
+		box.set_corner_radius_all(6)
+		box.set_content_margin_all(5)
+		card.add_theme_stylebox_override("panel", box)
+
+		var vb := VBoxContainer.new()
+		vb.add_theme_constant_override("separation", 3)
+		card.add_child(vb)
+
 		var prefix := ""
 		if is_2p:
 			prefix = "[P1] " if str(s.get("ownerPlayerId", "p1")) == "p1" else "[P2] "
-		var tag := "[DEAD]" if is_dead else ("[DONE]" if is_done else ("[ACT]" if is_act else ""))
-		btn.text = "%s%s %s\nAP %d/%d  HP %d/%d" % [
-			prefix, str(s.get("name", "")).left(7), tag,
-			int(s.get("ap", 0)), int(s.get("maxAp", 3)), hp_cur, int(s.get("maxHp", 3))
-		]
+		var lbl := Label.new()
+		lbl.add_theme_font_size_override("font_size", 14)
+		lbl.text = "%s%s  AP %d/%d" % [prefix, str(s.get("name", "")).left(7), int(s.get("ap", 0)), int(s.get("maxAp", 3))]
 		if is_act:
-			btn.add_theme_color_override("font_color", Color(1.0, 0.90, 0.30, 1.0))
+			lbl.add_theme_color_override("font_color", Color(1.0, 0.90, 0.30, 1))
 		elif is_done or is_dead:
-			btn.add_theme_color_override("font_color", Color(0.55, 0.60, 0.68, 1.0))
-		elif is_2p:
-			var col := Color(0.22, 0.74, 0.97, 1.0) if str(s.get("ownerPlayerId", "p1")) == "p1" else Color(0.96, 0.45, 0.71, 1.0)
-			btn.add_theme_color_override("font_color", col)
-		btn.pressed.connect(_on_survivor_tapped.bind(i))
-		survivor_list.add_child(btn)
+			lbl.add_theme_color_override("font_color", Color(0.55, 0.60, 0.68, 1))
+		vb.add_child(lbl)
+
+		var btn_row := HBoxContainer.new()
+		btn_row.add_theme_constant_override("separation", 4)
+		vb.add_child(btn_row)
+
+		var btn_activate := Button.new()
+		btn_activate.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		btn_activate.custom_minimum_size = Vector2(62, 32)
+		btn_activate.add_theme_font_size_override("font_size", 13)
+		btn_activate.text = "淘汰" if is_dead else ("已完成" if is_done else ("行動中" if is_act else "啟動"))
+		btn_activate.disabled = (is_dead or is_done or is_act)
+		btn_activate.pressed.connect(_on_activate_survivor.bind(i))
+		btn_row.add_child(btn_activate)
+
+		var btn_status := Button.new()
+		btn_status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		btn_status.custom_minimum_size = Vector2(58, 32)
+		btn_status.add_theme_font_size_override("font_size", 13)
+		btn_status.text = "狀態"
+		btn_status.pressed.connect(_open_status_overlay.bind(i))
+		btn_row.add_child(btn_status)
+
+		survivor_list.add_child(card)
 
 
 func _refresh_action_bar_visuals() -> void:
@@ -350,10 +476,11 @@ func _close_all_overlays() -> void:
 	status_overlay.visible = false
 	organize_overlay.visible = false
 	attack_overlay.visible = false
-	phase_overlay.visible = false
+	reveal_overlay.visible = false
 	info_overlay.visible = false
 	card_zoom_overlay.visible = false
 	assign_2p_overlay.visible = false
+	board_canvas.set_attack_target_zones([])
 
 
 func _on_toggle_fit() -> void:
@@ -362,43 +489,71 @@ func _on_toggle_fit() -> void:
 	btn_fit.text = "全圖" if _fit_toggle else "特寫"
 
 
-func _on_survivor_tapped(idx: int) -> void:
+func _on_activate_survivor(idx: int) -> void:
 	var st: Dictionary = GameState.current_state
 	if bool(st.get("handoffGateOpen", false)):
 		return
 	_cancel_pending_action()
-	var act_idx := int(st.get("activeSurvivorIndex", 0))
-	var survs: Array = st.get("survivors", [])
-	if idx < 0 or idx >= survs.size():
-		return
-	var s: Dictionary = survs[idx]
-
-	# Tapping already-active survivor, already-done survivor, or other player's survivor opens Status Panel (0 AP, read-only!)
-	if idx == act_idx or bool(s.get("actedDone", false)) or bool(s.get("eliminated", false)) or str(st.get("phase", "PLAYER")) != "PLAYER":
-		_open_status_overlay(idx)
-		return
-
-	# Try switching active survivor (player chooses activation order!)
 	var sel := MatchEngine.select_active_survivor(st, idx)
 	if sel["ok"]:
+		var s: Dictionary = st["survivors"][idx]
 		SaveManager.save_now(st)
-		_set_feedback("已切換啟動角色：%s (AP %d/%d) — 再㩒一次睇背包同技能" % [str(s["name"]), int(s["ap"]), int(s["maxAp"])])
+		_set_feedback("輪到 %s 行動（剩餘 AP %d/%d）" % [str(s["name"]), int(s["ap"]), int(s["maxAp"])])
 		board_canvas.center_on_active_survivor()
 		_refresh_all_ui()
 	else:
 		_set_feedback(str(sel.get("message", "無法切換角色")))
-		_open_status_overlay(idx)
+
+
+func _on_board_survivor_tapped(idx: int) -> void:
+	_open_status_overlay(idx)
+
+
+func _on_survivor_ambiguous_tapped(indices: Array) -> void:
+	# Overlap disambiguation picker (Step 8 Section D.3 — never guesses!)
+	_close_all_overlays()
+	_reveal_next_action = "CLOSE"
+	lbl_reveal_title.text = "請選擇要查看的角色"
+	lbl_reveal_summary.text = "該位置有多位倖存者重疊，請選擇其中一位查看狀態或切換啟動："
+	for ch in reveal_cards_vbox.get_children():
+		ch.queue_free()
+	var st: Dictionary = GameState.current_state
+	for raw_i in indices:
+		var idx: int = int(raw_i)
+		var s: Dictionary = st["survivors"][idx]
+		var row := HBoxContainer.new()
+		row.add_theme_constant_override("separation", 10)
+		var b_st := Button.new()
+		b_st.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		b_st.custom_minimum_size = Vector2(0, 44)
+		b_st.add_theme_font_size_override("font_size", 16)
+		b_st.text = "睇 %s 狀態（AP %d/%d）" % [str(s["name"]), int(s["ap"]), int(s["maxAp"])]
+		b_st.pressed.connect(func(): _open_status_overlay(idx))
+		row.add_child(b_st)
+		var b_act := Button.new()
+		b_act.custom_minimum_size = Vector2(120, 44)
+		b_act.add_theme_font_size_override("font_size", 15)
+		b_act.text = "切換啟動"
+		b_act.disabled = bool(s.get("actedDone", false))
+		b_act.pressed.connect(func():
+			_close_all_overlays()
+			_on_activate_survivor(idx)
+		)
+		row.add_child(b_act)
+		reveal_cards_vbox.add_child(row)
+	btn_reveal_next.text = "取消"
+	reveal_overlay.visible = true
 
 
 func _on_btn_move() -> void:
 	var st: Dictionary = GameState.current_state
 	var surv := MatchEngine.get_active_survivor(st)
 	if str(st.get("phase", "PLAYER")) != "PLAYER":
-		_set_feedback("現在係 %s，無法移動。" % str(st.get("phase", "")))
+		_set_feedback("現在唔係玩家階段，無法移動。")
 		return
 	var ap := int(surv.get("ap", 0))
 	if ap <= 0:
-		_set_feedback("%s 已無剩餘 AP (0/%d)，請㩒「結束 End」。" % [str(surv["name"]), int(surv["maxAp"])])
+		_set_feedback("%s 已無剩餘 AP（0/%d），請㩒「結束」。" % [str(surv["name"]), int(surv["maxAp"])])
 		return
 	_close_all_overlays()
 	_ui_mode = "MOVE"
@@ -409,7 +564,7 @@ func _on_btn_move() -> void:
 	board_canvas.set_movement_preview(_reachable, "")
 	var z_here := int(z_counts.get(str(surv["zoneId"]), 0))
 	var extra_note := "（同格有 %d 隻喪屍，離格額外 +%d AP）" % [z_here, z_here] if z_here > 0 else ""
-	_set_feedback("移動 %s (AP %d/%d)%s：請點選綠色可達格" % [str(surv["name"]), ap, int(surv["maxAp"]), extra_note])
+	_set_feedback("移動 %s（剩餘 AP %d/%d）%s：請點選綠色可達格" % [str(surv["name"]), ap, int(surv["maxAp"]), extra_note])
 
 
 func _on_zone_tapped(zone_id: String) -> void:
@@ -423,21 +578,21 @@ func _on_zone_tapped(zone_id: String) -> void:
 	var cost: int = int(info["apCost"])
 	board_canvas.set_movement_preview(_reachable, _pending_dest)
 	var surv := MatchEngine.get_active_survivor(GameState.current_state)
-	_set_feedback("預覽移動 %s：%s -> %s（扣 %d AP）" % [str(surv["name"]), str(surv["zoneId"]), zone_id, cost], true, "確認移動 (扣 %d AP)" % cost)
+	_set_feedback("預覽移動 %s（扣 %d AP）" % [str(surv["name"]), cost], true, "確認移動 (扣 %d AP)" % cost)
 
 
 func _on_btn_open_door() -> void:
 	var st: Dictionary = GameState.current_state
 	var surv := MatchEngine.get_active_survivor(st)
 	if str(st.get("phase", "PLAYER")) != "PLAYER":
-		_set_feedback("現在係 %s，無法開門。" % str(st.get("phase", "")))
+		_set_feedback("現在唔係玩家階段，無法開門。")
 		return
 	if int(surv.get("ap", 0)) < 1:
 		_set_feedback("開門需要 1 AP（%s 剩餘 0 AP）。" % str(surv["name"]))
 		return
 	var adj_doors := _graph.get_adjacent_closed_doors(str(surv["zoneId"]))
 	if adj_doors.is_empty():
-		_set_feedback("附近冇未開嘅門（請先移到橙色 DOOR 門邊）。")
+		_set_feedback("附近冇未開嘅門（請先移到橙色「門」標記隔籬）。")
 		return
 	_close_all_overlays()
 	_ui_mode = "DOOR"
@@ -445,23 +600,24 @@ func _on_btn_open_door() -> void:
 	board_canvas.set_door_highlights(adj_doors)
 	if adj_doors.size() == 1:
 		_pending_door_edge = int(adj_doors[0]["edgeIdx"])
-		_set_feedback("準備開啟相鄰門 (Edge %d，扣 1 AP，首次開建築會逐間房 Spawn)" % _pending_door_edge, true, "確認開門 (扣 1 AP)")
+		_set_feedback("準備開啟相鄰門（扣 1 AP，首次開建築會逐間房抽屍群卡）", true, "確認開門 (扣 1 AP)")
 	else:
 		_pending_door_edge = -1
-		_set_feedback("請點選地圖上黃色高亮嘅門開啟 (共 %d 道)" % adj_doors.size())
+		_set_feedback("請點選地圖上黃色高亮嘅門開啟（共 %d 道）" % adj_doors.size())
 
 
 func _on_door_tapped(edge_idx: int) -> void:
 	if _ui_mode != "DOOR":
 		return
 	_pending_door_edge = edge_idx
-	_set_feedback("準備開啟門 Edge %d（扣 1 AP，首次開建築會逐間房 Spawn）" % edge_idx, true, "確認開門 (扣 1 AP)")
+	_set_feedback("準備開啟所選門（扣 1 AP，首次開建築會逐間房抽屍群卡）", true, "確認開門 (扣 1 AP)")
 
 
+## Unified Search Card Reveal (Step 8 Section G.1 — shows big card art + destination slot!).
 func _on_btn_search() -> void:
 	var st: Dictionary = GameState.current_state
 	if str(st.get("phase", "PLAYER")) != "PLAYER":
-		_set_feedback("現在係 %s，無法搜索。" % str(st.get("phase", "")))
+		_set_feedback("現在唔係玩家階段，無法搜索。")
 		return
 	_cancel_pending_action()
 	var res := MatchEngine.action_search(st, _graph, _equip_by_id, GameState.undo_ring)
@@ -470,16 +626,32 @@ func _on_btn_search() -> void:
 		return
 	SaveManager.save_now(st)
 	_refresh_all_ui()
+	var surv := MatchEngine.get_active_survivor(st)
+	var cid := str(res.get("cardId", ""))
 	if bool(res.get("ambush", false)):
-		_show_phase_popup("AAAHH!! 伏擊！", "搜索抽到 Aaahh!! — 立即於當前格生成 1 隻 Walker！（缺卡圖：Placeholder）", null, "知道了")
+		_show_card_reveal(
+			"搜索伏擊：Aaahh!!",
+			UiFeedback.translate_spawn_event({"type": "AAAHH_AMBUSH"}),
+			[{"title": "Aaahh!!（伏擊）", "subtitle": "立即生成 1 隻行屍 Walker", "tex": null}],
+			"知道了",
+			"CLOSE"
+		)
 	else:
-		_set_feedback("搜索成功：%s (-> %s)" % [_item_display_name(str(res["cardId"])), str(res["placedSlot"])])
+		var cname := _item_display_name(cid)
+		var slot_txt := str(res.get("placedSlot", "背包")).to_upper()
+		_show_card_reveal(
+			"搜索獲得裝備：%s" % cname,
+			"%s 成功搜索到「%s」，已自動放入【%s】槽位！（扣 1 AP，剩餘 %d AP）" % [str(surv["name"]), cname, slot_txt, int(surv["ap"])],
+			[{"title": cname, "subtitle": "放入槽位：%s" % slot_txt, "tex": _item_card_texture(cid)}],
+			"收好裝備／繼續",
+			"CLOSE"
+		)
 
 
 func _on_btn_noise() -> void:
 	var st: Dictionary = GameState.current_state
 	if str(st.get("phase", "PLAYER")) != "PLAYER":
-		_set_feedback("現在係 %s，無法製造噪音。" % str(st.get("phase", "")))
+		_set_feedback("現在唔係玩家階段，無法製造噪音。")
 		return
 	_cancel_pending_action()
 	var res := MatchEngine.action_make_noise(st, GameState.undo_ring)
@@ -488,13 +660,13 @@ func _on_btn_noise() -> void:
 		return
 	SaveManager.save_now(st)
 	_refresh_all_ui()
-	_set_feedback("製造噪音成功：%s 噪音總數 = %d（剩餘 AP %d）" % [str(res["zoneId"]), int(res["totalNoise"]), int(res["apLeft"])])
+	_set_feedback("製造噪音成功：當前格噪音總數 = %d（剩餘 AP %d）" % [int(res["totalNoise"]), int(res["apLeft"])])
 
 
 func _on_btn_attack() -> void:
 	var st: Dictionary = GameState.current_state
 	if str(st.get("phase", "PLAYER")) != "PLAYER":
-		_set_feedback("現在係 %s，無法攻擊。" % str(st.get("phase", "")))
+		_set_feedback("現在唔係玩家階段，無法攻擊。")
 		return
 	_cancel_pending_action()
 	_open_attack_overlay()
@@ -503,24 +675,49 @@ func _on_btn_attack() -> void:
 func _on_btn_organize() -> void:
 	var st: Dictionary = GameState.current_state
 	if str(st.get("phase", "PLAYER")) != "PLAYER":
-		_set_feedback("現在係 %s，無法整理裝備。" % str(st.get("phase", "")))
+		_set_feedback("現在唔係玩家階段，無法整理裝備。")
 		return
 	_cancel_pending_action()
 	_open_organize_overlay()
 
 
+## Big End-Turn Confirmation Panel showing remaining AP and WHO IS NEXT (Step 8 Section E.2!).
 func _on_btn_end() -> void:
 	var st: Dictionary = GameState.current_state
 	if str(st.get("phase", "PLAYER")) != "PLAYER":
-		_set_feedback("現在係 %s，請依畫面指示繼續階段。" % str(st.get("phase", "")))
+		_set_feedback("現在唔係玩家階段。")
 		return
 	var surv := MatchEngine.get_active_survivor(st)
 	var ap := int(surv.get("ap", 0))
+	var next_name := _peek_next_survivor_name()
+	var next_msg := "結束後將自動輪到【%s】行動。" % next_name if not next_name.is_empty() else "結束後所有角色完成行動，將進入【喪屍階段】！"
 	if ap > 0:
-		_ui_mode = "CONFIRM_END"
-		_set_feedback("%s 仲有 %d AP 未用，確定結束該角色回合？" % [str(surv["name"]), ap], true, "確認結束 (%s)" % str(surv["name"]))
+		_show_card_reveal(
+			"確認結束 %s 回合？" % str(surv["name"]),
+			"%s 仲有 %d AP 未用完！%s" % [str(surv["name"]), ap, next_msg],
+			[],
+			"確認結束 %s 回合" % str(surv["name"]),
+			"CONFIRM_END"
+		)
 	else:
 		_execute_end_survivor_turn()
+
+
+func _peek_next_survivor_name() -> String:
+	var st: Dictionary = GameState.current_state
+	var act_idx := int(st.get("activeSurvivorIndex", 0))
+	var survs: Array = st.get("survivors", [])
+	var is_2p := (str(st.get("mode", "SOLO")) == "PASS_AND_PLAY")
+	var cur_pid := str(st.get("activePlayerId", "p1"))
+	for i in range(survs.size()):
+		if i == act_idx:
+			continue
+		var s: Dictionary = survs[i]
+		if bool(s.get("eliminated", false)) or bool(s.get("actedDone", false)):
+			continue
+		if (not is_2p) or str(s.get("ownerPlayerId", "p1")) == cur_pid:
+			return str(s["name"])
+	return ""
 
 
 func _confirm_pending_action() -> void:
@@ -530,7 +727,7 @@ func _confirm_pending_action() -> void:
 		_cancel_pending_action()
 		if res["ok"]:
 			SaveManager.save_now(st)
-			_set_feedback("移動完成：%s -> %s（扣 %d AP，剩餘 %d AP）" % [str(res["from"]), str(res["to"]), int(res["apCost"]), int(res["apLeft"])])
+			_set_feedback("移動完成（扣 %d AP，剩餘 %d AP）" % [int(res["apCost"]), int(res["apLeft"])])
 			_refresh_all_ui()
 		else:
 			_set_feedback(str(res.get("message", "移動失敗")))
@@ -543,20 +740,28 @@ func _confirm_pending_action() -> void:
 		SaveManager.save_now(st)
 		_refresh_all_ui()
 		var sp_evs: Array = res.get("spawnEvents", [])
+		var rooms: Array = res.get("spawnRooms", [])
 		if not sp_evs.is_empty():
-			var lines: Array[String] = ["開門成功！觸發建築逐間房 Spawn："]
-			var card_tex: Texture2D = null
-			for ev in sp_evs:
-				lines.append("• 房間 %s：抽中 %s -> %s x%d" % [str(ev.get("zoneId", "")), str(ev.get("cardId", "")), str(ev.get("zombieType", "")), int(ev.get("count", 0))])
-				var sc: Dictionary = _spawn_by_id.get(str(ev.get("cardId", "")), {})
-				if sc.has("image") and sc["image"] != null:
-					card_tex = DataRegistry.load_texture_by_res_path(sc["image"])
-			_show_phase_popup("開門觸發建築 Spawn", "\n".join(lines), card_tex, "繼續玩家階段")
+			var cards_payload: Array[Dictionary] = []
+			for i in range(sp_evs.size()):
+				var ev: Dictionary = sp_evs[i]
+				var cid := str(ev.get("cardId", ""))
+				var sc: Dictionary = _spawn_by_id.get(cid, {})
+				var tex: Texture2D = DataRegistry.load_texture_by_res_path(sc.get("image", null))
+				cards_payload.append({
+					"title": "第 %d 間房（抽卡 #%d）" % [i + 1, i + 1],
+					"subtitle": UiFeedback.translate_spawn_event(ev, "房間 %d" % (i + 1)),
+					"tex": tex,
+				})
+			_show_card_reveal(
+				"開門觸發建築生怪",
+				"今次開咗 %d 間房，共抽咗 %d 張屍群卡！（牌組剩餘 %d 張）" % [rooms.size(), sp_evs.size(), st["spawnState"]["deck"].size()],
+				cards_payload,
+				"知道了／繼續玩家階段",
+				"CLOSE"
+			)
 		else:
-			_set_feedback(str(res.get("message", "開門完成")))
-	elif _ui_mode == "CONFIRM_END":
-		_cancel_pending_action()
-		_execute_end_survivor_turn()
+			_set_feedback(str(res.get("message", "開門完成（此建築先前已開過，不會重複生怪）")))
 
 
 func _cancel_pending_action() -> void:
@@ -572,7 +777,7 @@ func _cancel_pending_action() -> void:
 
 func _execute_end_survivor_turn() -> void:
 	var st: Dictionary = GameState.current_state
-	var res := MatchEngine.action_end_survivor_turn(st, GameState.undo_ring)
+	MatchEngine.action_end_survivor_turn(st, GameState.undo_ring)
 	SaveManager.save_now(st)
 	_refresh_all_ui()
 	var phase := str(st.get("phase", "PLAYER"))
@@ -580,31 +785,28 @@ func _execute_end_survivor_turn() -> void:
 		_run_and_show_zombie_phase()
 	elif not bool(st.get("handoffGateOpen", false)):
 		var nxt := MatchEngine.get_active_survivor(st)
-		_set_feedback("輪到下一個倖存者：%s (AP %d/%d)" % [str(nxt.get("name", "")), int(nxt.get("ap", 0)), int(nxt.get("maxAp", 3))])
+		_set_feedback("輪到【%s】行動（AP %d/%d）" % [str(nxt.get("name", "")), int(nxt.get("ap", 0)), int(nxt.get("maxAp", 3))])
 		board_canvas.center_on_active_survivor()
 
 
+## Zombie Phase Summary-First Scrollable Panel (Step 8 Section G.3-G.4 — 100% Player Language, ZERO truncation!).
 func _run_and_show_zombie_phase() -> void:
 	var st: Dictionary = GameState.current_state
 	var zres := MatchEngine.execute_zombie_phase(st, _graph)
 	SaveManager.save_now(st)
 	_refresh_all_ui()
-	var lines: Array[String] = ["喪屍階段執行完成（共 %d 個行動）：" % int(zres["count"])]
-	if zres["events"].is_empty():
-		lines.append("• 場上目前沒有存活喪屍。")
-	else:
-		for ev in zres["events"].slice(0, 8):
-			var act := str(ev.get("action", ""))
-			if act == "MOVE" or act == "FLEE_MOVE":
-				lines.append("• %s 移動：%s -> %s" % [str(ev["type"]).capitalize(), str(ev["from"]), str(ev["to"])])
-			elif act == "ATTACK":
-				var blk := "（護甲擲出 %d 擋住！）" % int(ev["armorRoll"]) if bool(ev["blockedByArmor"]) else "（受傷，總傷 %d）" % int(ev["wounds"])
-				lines.append("• %s 攻擊 %s %s" % [str(ev["type"]).capitalize(), str(ev["victimName"]), blk])
-			else:
-				lines.append("• %s: %s (%s)" % [str(ev["type"]).capitalize(), act, str(ev.get("reason", ""))])
-	_show_phase_popup("喪屍階段 Zombie Phase", "\n".join(lines), null, "進入生成階段 Run Spawn Phase")
+	var sum := UiFeedback.summarize_zombie_phase(zres.get("events", []))
+	_show_card_reveal(
+		"喪屍階段 Zombie Phase",
+		str(sum["summary"]),
+		[],
+		"進入屍群生成階段",
+		"RUN_SPAWN",
+		sum["lines"]
+	)
 
 
+## Spawn Phase Multi-Card Reveal (Step 8 Section F.4 & G.1 — shows ALL spawn points & card images!).
 func _run_and_show_spawn_phase() -> void:
 	var st: Dictionary = GameState.current_state
 	var sres := MatchEngine.execute_spawn_phase(st, _graph, _spawn_by_id)
@@ -612,50 +814,121 @@ func _run_and_show_spawn_phase() -> void:
 	_refresh_all_ui()
 	var sp_rem: int = st["spawnState"]["deck"].size()
 	var sp_dis: int = st["spawnState"]["discard"].size()
-	var lines: Array[String] = ["Spawn 階段執行完成（剩餘牌組 %d 張 / 棄牌堆 %d 張）：" % [sp_rem, sp_dis]]
-	var card_tex: Texture2D = null
-	for ev in sres.get("events", []):
+	var evs: Array = sres.get("events", [])
+	var cards_payload: Array[Dictionary] = []
+	for i in range(evs.size()):
+		var ev: Dictionary = evs[i]
 		var cid := str(ev.get("cardId", ""))
-		lines.append("• Spawn點 %s：抽中 %s -> %s x%d" % [str(ev.get("zoneId", "")), cid, str(ev.get("zombieType", "")), int(ev.get("count", 0))])
 		var sc: Dictionary = _spawn_by_id.get(cid, {})
-		if sc.has("image") and sc["image"] != null:
-			card_tex = DataRegistry.load_texture_by_res_path(sc["image"])
-	_show_phase_popup("屍群生成階段 Spawn Phase", "\n".join(lines), card_tex, "進入下一回合 Next Round")
+		var tex: Texture2D = DataRegistry.load_texture_by_res_path(sc.get("image", null))
+		cards_payload.append({
+			"title": "重生點 #%d" % (i + 1),
+			"subtitle": UiFeedback.translate_spawn_event(ev, "重生點 #%d" % (i + 1)),
+			"tex": tex,
+		})
+	_show_card_reveal(
+		"屍群生成階段 Spawn Phase",
+		"今次共於 %d 個重生點抽咗 %d 張卡（牌組剩餘 %d 張｜棄牌堆 %d 張）" % [st.get("spawnZones", []).size(), evs.size(), sp_rem, sp_dis],
+		cards_payload,
+		"進入下一回合",
+		"NEXT_ROUND"
+	)
 
 
-func _show_phase_popup(title: String, log_txt: String, card_tex: Texture2D, btn_txt: String) -> void:
+## Unified Card Reveal & Phase Summary Component (supports 1 card, multi-card grid, or full scrollable text list!).
+func _show_card_reveal(
+	title: String,
+	summary_txt: String,
+	cards: Array,
+	btn_txt: String,
+	next_action: String,
+	text_lines: Array = []
+) -> void:
 	_close_all_overlays()
-	lbl_phase_title.text = title
-	lbl_phase_log.text = log_txt
-	btn_phase_next.text = btn_txt
-	if card_tex != null:
-		tex_spawn_card.texture = card_tex
-		tex_spawn_card.visible = true
-	else:
-		tex_spawn_card.texture = null
-		tex_spawn_card.visible = false
-	phase_overlay.visible = true
+	_reveal_next_action = next_action
+	lbl_reveal_title.text = title
+	lbl_reveal_summary.text = summary_txt
+	btn_reveal_next.text = btn_txt
+
+	for ch in reveal_cards_vbox.get_children():
+		ch.queue_free()
+
+	if not cards.is_empty():
+		var grid := GridContainer.new()
+		grid.columns = mini(cards.size(), 3)
+		grid.add_theme_constant_override("h_separation", 10)
+		grid.add_theme_constant_override("v_separation", 10)
+		for c in cards:
+			var card_p := PanelContainer.new()
+			card_p.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			var vb := VBoxContainer.new()
+			vb.add_theme_constant_override("separation", 4)
+			card_p.add_child(vb)
+
+			var lt := Label.new()
+			lt.add_theme_font_size_override("font_size", 15)
+			lt.add_theme_color_override("font_color", Color(0.98, 0.88, 0.35, 1))
+			lt.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			lt.text = str(c.get("title", ""))
+			vb.add_child(lt)
+
+			var tex: Texture2D = c.get("tex", null)
+			if tex != null:
+				var tr := TextureRect.new()
+				tr.custom_minimum_size = Vector2(140, 155)
+				tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+				tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+				tr.texture = tex
+				vb.add_child(tr)
+			else:
+				var lm := Label.new()
+				lm.custom_minimum_size = Vector2(140, 80)
+				lm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+				lm.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+				lm.add_theme_color_override("font_color", Color(1.0, 0.72, 0.25, 1))
+				lm.text = "缺圖 Placeholder"
+				vb.add_child(lm)
+
+			var ls := Label.new()
+			ls.add_theme_font_size_override("font_size", 14)
+			ls.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			ls.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+			ls.text = str(c.get("subtitle", ""))
+			vb.add_child(ls)
+			grid.add_child(card_p)
+		reveal_cards_vbox.add_child(grid)
+
+	for ln in text_lines:
+		var lbl := Label.new()
+		lbl.add_theme_font_size_override("font_size", 15)
+		lbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		lbl.text = str(ln)
+		reveal_cards_vbox.add_child(lbl)
+
+	reveal_overlay.visible = true
 
 
-func _on_phase_overlay_next() -> void:
-	var st: Dictionary = GameState.current_state
-	var phase := str(st.get("phase", "PLAYER"))
-	phase_overlay.visible = false
-	if phase == "SPAWN_PHASE":
-		if "Spawn" in btn_phase_next.text:
-			_run_and_show_spawn_phase()
-		else:
-			MatchEngine.advance_next_round(st, GameState.undo_ring)
-			SaveManager.save_now(st)
-			_refresh_all_ui()
-			_set_feedback("第 %d 回合開始！所有倖存者 AP 已重置，噪音已清除。" % int(st["turn"]))
+func _on_reveal_next() -> void:
+	var act := _reveal_next_action
+	reveal_overlay.visible = false
+	if act == "CONFIRM_END":
+		_execute_end_survivor_turn()
+	elif act == "RUN_SPAWN":
+		_run_and_show_spawn_phase()
+	elif act == "NEXT_ROUND":
+		var st: Dictionary = GameState.current_state
+		MatchEngine.advance_next_round(st, GameState.undo_ring)
+		SaveManager.save_now(st)
+		_refresh_all_ui()
+		var nxt := MatchEngine.get_active_survivor(st)
+		_set_feedback("第 %d 回合開始！所有倖存者 AP 已重置，輪到【%s】行動。" % [int(st["turn"]), str(nxt.get("name", ""))])
 
 
 func _on_undo() -> void:
 	var st: Dictionary = GameState.current_state
 	var chk := PassAndPlay.can_undo(st, GameState.undo_ring)
 	if not chk["ok"]:
-		_set_feedback("無法 Undo：%s（僅限當前玩家今個回合）" % str(chk.get("reason", "")))
+		_set_feedback("無法撤銷（僅限當前玩家今個回合，唔支援跨交接撤銷）。")
 		return
 	var res := MatchEngine.pop_undo(GameState.undo_ring, _graph)
 	if not res["ok"]:
@@ -667,6 +940,7 @@ func _on_undo() -> void:
 	_set_feedback("已撤銷上一步（門狀態、位置與 AP 已同步回復）。")
 
 
+## Full-Sheet Status Dashboard with Real Card Thumbnails in Every Slot (Step 8 Section B!).
 func _open_status_overlay(surv_idx: int) -> void:
 	_close_all_overlays()
 	_inspecting_surv_idx = surv_idx
@@ -679,8 +953,8 @@ func _open_status_overlay(surv_idx: int) -> void:
 		own_tag = " [%s %s]" % [pinfo["badge"], pinfo["name"]]
 	lbl_status_title.text = "角色狀態：%s%s" % [str(s["name"]), own_tag]
 	var hp_cur := maxi(0, int(s.get("maxHp", 3)) - int(s.get("wounds", 0)))
-	lbl_status_stats.text = "AP: %d/%d  |  HP: %d/%d  |  XP: %d (%s)  |  位置: %s" % [
-		int(s["ap"]), int(s["maxAp"]), hp_cur, int(s["maxHp"]), int(s["xp"]), str(s["dangerLevel"]), str(s["zoneId"])
+	lbl_status_stats.text = "AP: %d/%d  ｜  生命: %d/%d  ｜  經驗: %d (%s)" % [
+		int(s["ap"]), int(s["maxAp"]), hp_cur, int(s["maxHp"]), int(s["xp"]), str(s["dangerLevel"])
 	]
 	tex_id_card.texture = DataRegistry.load_texture_by_res_path(s.get("idCard", null))
 
@@ -696,52 +970,53 @@ func _open_status_overlay(surv_idx: int) -> void:
 
 	for sd in slot_defs:
 		var iid = MatchEngine._get_slot(s["slots"], str(sd[1]))
-		var b := Button.new()
-		b.custom_minimum_size = Vector2(124, 54)
-		b.add_theme_font_size_override("font_size", 13)
-		var nm := _item_display_name(str(iid)) if iid != null else "空 (Empty)"
-		b.text = "%s\n%s" % [str(sd[0]), nm]
-		if iid != null and _equip_by_id.has(str(iid)) and _equip_by_id[str(iid)].get("card", null) != null:
-			var card_path = _equip_by_id[str(iid)]["card"]
-			b.pressed.connect(func(): _open_card_zoom(nm, DataRegistry.load_texture_by_res_path(card_path)))
-		slots_grid.add_child(b)
+		var tile := _build_card_slot_tile(str(sd[0]), iid, func():
+			if iid != null:
+				_open_card_zoom(_item_display_name(str(iid)), _item_card_texture(str(iid)))
+		)
+		slots_grid.add_child(tile)
 
 	var sk_lines: Array[String] = []
 	for sk in s.get("skills", []):
 		var status_s := "已解鎖" if bool(sk.get("unlocked", false)) else "未解鎖"
-		var impl_s := "" if bool(sk.get("implemented", false)) else " [implemented: false]"
-		sk_lines.append("%s (%s - %s)%s" % [str(sk["name"]), str(sk["level"]), status_s, impl_s])
-	lbl_status_skills.text = "技能 Skills：" + (", ".join(sk_lines) if not sk_lines.is_empty() else "無")
+		var impl_s := "" if bool(sk.get("implemented", false)) else "（未實作）"
+		sk_lines.append("%s（%s - %s）%s" % [str(sk["name"]), str(sk["level"]), status_s, impl_s])
+	lbl_status_skills.text = "技能：" + ("、".join(sk_lines) if not sk_lines.is_empty() else "無")
 	status_overlay.visible = true
 
 
+## Organize & Trade Overlay with Real Card Art in Every Slot (Step 8 Section B.3!).
 func _open_organize_overlay() -> void:
 	_close_all_overlays()
 	_org_first_slot = ""
+	_rebuild_organize_ui()
+	organize_overlay.visible = true
+
+
+func _rebuild_organize_ui() -> void:
 	var st: Dictionary = GameState.current_state
 	var act_idx := int(st.get("activeSurvivorIndex", 0))
 	var s: Dictionary = st["survivors"][act_idx]
-	lbl_org_info.text = "0 AP 檢視中（%s 剩餘 %d AP）— 點選兩個槽位交換（確認扣 1 AP），或與同格隊友交易（扣 1 AP）。" % [str(s["name"]), int(s["ap"])]
+	if _org_first_slot.is_empty():
+		lbl_org_info.text = "0 AP 檢視中（%s 剩餘 %d AP）— 點選兩個槽位交換（確認扣 1 AP），或與同格隊友交易（扣 1 AP）。" % [str(s["name"]), int(s["ap"])]
 	for ch in org_list.get_children():
 		ch.queue_free()
 
-	var row1 := HBoxContainer.new()
-	row1.add_theme_constant_override("separation", 6)
+	var is_classic := str(st.get("packId", "")).begins_with("cls_")
 	var keys := ["hand1", "hand2", "bag_0", "bag_1", "bag_2"]
-	if not str(st.get("packId", "")).begins_with("cls_"):
-		keys.insert(2, "body")
+	if not is_classic:
+		keys = ["hand1", "hand2", "body", "bag_0", "bag_1", "bag_2", "bag_3", "bag_4"]
+
+	var slots_g := GridContainer.new()
+	slots_g.columns = 4
+	slots_g.add_theme_constant_override("h_separation", 8)
+	slots_g.add_theme_constant_override("v_separation", 8)
 	for k in keys:
 		var iid = MatchEngine._get_slot(s["slots"], k)
-		var btn := Button.new()
-		btn.custom_minimum_size = Vector2(96, 48)
-		btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		btn.add_theme_font_size_override("font_size", 13)
-		btn.text = "%s\n%s" % [k.to_upper(), _item_display_name(str(iid)) if iid != null else "空"]
-		btn.pressed.connect(_on_org_slot_tapped.bind(k))
-		row1.add_child(btn)
-	org_list.add_child(row1)
+		var tile := _build_card_slot_tile(k.to_upper(), iid, _on_org_slot_tapped.bind(k), _org_first_slot == k)
+		slots_g.add_child(tile)
+	org_list.add_child(slots_g)
 
-	# Same-zone trade targets (wrapped in 3-column grid so 6-survivor teams fit cleanly on 844x390!)
 	var mates_grid := GridContainer.new()
 	mates_grid.columns = 3
 	mates_grid.add_theme_constant_override("h_separation", 8)
@@ -752,25 +1027,26 @@ func _open_organize_overlay() -> void:
 			continue
 		if str(survs[i]["zoneId"]) == str(s["zoneId"]):
 			var tbtn := Button.new()
-			tbtn.custom_minimum_size = Vector2(180, 42)
+			tbtn.custom_minimum_size = Vector2(180, 44)
 			tbtn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 			tbtn.add_theme_font_size_override("font_size", 14)
 			var td := PassAndPlay.describe_trade_confirmation(st, act_idx, i, _item_display_name(str(s["slots"]["hand1"])))
-			tbtn.text = "俾 Hand1 予 %s (1 AP)" % str(survs[i]["name"])
+			tbtn.text = "俾 Hand1 予 %s (扣 1 AP)" % str(survs[i]["name"])
 			tbtn.pressed.connect(_on_trade_hand1.bind(i, str(td.get("prompt", ""))))
 			mates_grid.add_child(tbtn)
 	if mates_grid.get_child_count() > 0:
 		org_list.add_child(mates_grid)
-	organize_overlay.visible = true
 
 
 func _on_org_slot_tapped(slot_k: String) -> void:
 	if _org_first_slot.is_empty():
 		_org_first_slot = slot_k
-		lbl_org_info.text = "已選 %s — 再點選第二個槽位完成交換（扣 1 AP）" % slot_k.to_upper()
+		lbl_org_info.text = "已選【%s】— 再點選第二個槽位完成交換（扣 1 AP）" % slot_k.to_upper()
+		_rebuild_organize_ui()
 		return
 	if _org_first_slot == slot_k:
 		_org_first_slot = ""
+		_rebuild_organize_ui()
 		return
 	var st: Dictionary = GameState.current_state
 	var s := MatchEngine.get_active_survivor(st)
@@ -780,10 +1056,12 @@ func _on_org_slot_tapped(slot_k: String) -> void:
 		MatchEngine.pop_undo(GameState.undo_ring, _graph)
 		lbl_org_info.text = "無法交換：%s" % str(res.get("message", res.get("reason", "")))
 		_org_first_slot = ""
+		_rebuild_organize_ui()
 		return
+	_org_first_slot = ""
 	SaveManager.save_now(st)
 	_refresh_all_ui()
-	_open_organize_overlay()
+	_rebuild_organize_ui()
 	lbl_org_info.text = "交換成功！扣 1 AP（剩餘 %d AP）" % int(s["ap"])
 
 
@@ -796,60 +1074,155 @@ func _on_trade_hand1(receiver_idx: int, prompt: String) -> void:
 		return
 	SaveManager.save_now(st)
 	_refresh_all_ui()
-	_open_organize_overlay()
+	_rebuild_organize_ui()
 	lbl_org_info.text = "交易完成：%s" % prompt
 
 
+## 3-Step Attack Overlay (Step 8 Section C: 1. Pick Weapon -> 2. Filtered Legal Targets -> 3. Confirm!).
 func _open_attack_overlay() -> void:
 	_close_all_overlays()
+	_atk_selected_slot = ""
+	_atk_selected_zone = ""
+	btn_confirm_atk.disabled = true
+	_rebuild_attack_ui()
+	attack_overlay.visible = true
+
+
+func _get_legal_attack_targets(weapon: Dictionary, from_zone: String) -> Array[Dictionary]:
+	var out: Array[Dictionary] = []
+	var val := CombatResolver.validate_weapon(weapon)
+	if not val["ok"]:
+		return out
+	var rmin := int(weapon["range_min"])
+	var rmax := int(weapon["range_max"])
+	var sp := ZombieAI.shortest_paths_from(_graph, from_zone, "SURVIVOR")
+	var st: Dictionary = GameState.current_state
+	var z_by_zone: Dictionary = {}
+	for z in st.get("zombies", []):
+		if not bool(z.get("dead", false)):
+			var zid := str(z["zoneId"])
+			if not z_by_zone.has(zid):
+				z_by_zone[zid] = []
+			z_by_zone[zid].append(str(z["type"]))
+
+	for zid in z_by_zone:
+		var dist := 0 if str(zid) == from_zone else int(sp["dist"].get(zid, 999))
+		if dist < rmin or dist > rmax:
+			continue
+		if dist > 0 and not ZombieAI.has_los(_graph, from_zone, str(zid)):
+			continue
+		var allies := 0
+		var active_id := str(MatchEngine.get_active_survivor(st).get("id", ""))
+		for s in st.get("survivors", []):
+			if not bool(s.get("eliminated", false)) and str(s["zoneId"]) == str(zid) and str(s["id"]) != active_id:
+				allies += 1
+		out.append({
+			"zoneId": str(zid),
+			"dist": dist,
+			"zombieCount": z_by_zone[zid].size(),
+			"alliesInZone": allies,
+		})
+	return out
+
+
+func _rebuild_attack_ui() -> void:
 	for ch in atk_list.get_children():
 		ch.queue_free()
 	var st: Dictionary = GameState.current_state
 	var s := MatchEngine.get_active_survivor(st)
-	lbl_atk_result.text = "%s (AP %d/%d) — 選擇手牌武器與射程內有喪屍嘅格" % [str(s["name"]), int(s["ap"]), int(s["maxAp"])]
+	var from_z := str(s["zoneId"])
 
-	var any_btn := false
+	# Step 1: Weapon selector row (with card art + stats)
+	var lbl_s1 := Label.new()
+	lbl_s1.add_theme_font_size_override("font_size", 15)
+	lbl_s1.text = "步驟 1：選擇手牌武器（%s 剩餘 %d AP）" % [str(s["name"]), int(s["ap"])]
+	atk_list.add_child(lbl_s1)
+
+	var wep_row := HBoxContainer.new()
+	wep_row.add_theme_constant_override("separation", 10)
 	for sk in ["hand1", "hand2"]:
 		var wid = s["slots"].get(sk, null)
 		if wid == null:
 			continue
 		var w: Dictionary = _equip_by_id.get(str(wid), {})
-		var wname := _item_display_name(str(wid))
 		var val := CombatResolver.validate_weapon(w)
-		if not val["ok"]:
-			var bad_lbl := Label.new()
-			bad_lbl.add_theme_font_size_override("font_size", 14)
-			bad_lbl.text = "• %s (%s): 不可用 — %s" % [wname, sk.to_upper(), str(val["reason"])]
-			atk_list.add_child(bad_lbl)
-			continue
-		var z_counts := MatchEngine.get_zombie_counts_by_zone(st)
-		for zid in z_counts:
-			var b := Button.new()
-			b.custom_minimum_size = Vector2(0, 44)
-			b.add_theme_font_size_override("font_size", 15)
-			b.text = "用 %s 攻擊 %s（場上 %d 隻喪屍，扣 1 AP）" % [wname, str(zid), int(z_counts[zid])]
-			b.pressed.connect(_on_execute_attack.bind(sk, str(zid)))
-			atk_list.add_child(b)
-			any_btn = true
-	if not any_btn:
-		var lbl := Label.new()
-		lbl.add_theme_font_size_override("font_size", 15)
-		lbl.text = "目前射程／LOS 內沒有可攻擊嘅喪屍目標（或武器缺數值）。"
-		atk_list.add_child(lbl)
-	attack_overlay.visible = true
+		var stat_txt := "骰:%s 命中:%s+ 傷:%s 射程:%s-%s" % [
+			str(w.get("dice", "?")), str(w.get("accuracy", "?")), str(w.get("damage", "?")),
+			str(w.get("range_min", "?")), str(w.get("range_max", "?"))
+		] if val["ok"] else "未結構化／不支援：%s" % str(val["reason"])
+		var tile := _build_card_slot_tile("%s | %s" % [sk.to_upper(), stat_txt], wid, _on_select_attack_weapon.bind(sk), _atk_selected_slot == sk)
+		wep_row.add_child(tile)
+	atk_list.add_child(wep_row)
+
+	# Step 2: Filtered legal targets ONLY
+	var legal_zone_ids: Array[String] = []
+	if not _atk_selected_slot.is_empty():
+		var wid = s["slots"].get(_atk_selected_slot, null)
+		var w: Dictionary = _equip_by_id.get(str(wid), {})
+		var legal := _get_legal_attack_targets(w, from_z)
+		var lbl_s2 := Label.new()
+		lbl_s2.add_theme_font_size_override("font_size", 15)
+		lbl_s2.text = "步驟 2：選擇射程與視線內合法目標（共 %d 格）" % legal.size()
+		atk_list.add_child(lbl_s2)
+		if legal.is_empty():
+			var l_none := Label.new()
+			l_none.add_theme_font_size_override("font_size", 15)
+			l_none.add_theme_color_override("font_color", Color(1.0, 0.55, 0.45, 1))
+			l_none.text = "此武器目前射程／視線內沒有可攻擊嘅喪屍目標。"
+			atk_list.add_child(l_none)
+		else:
+			for lt in legal:
+				var zid := str(lt["zoneId"])
+				legal_zone_ids.append(zid)
+				var ff_warn := "【注意：有 %d 名隊友，有誤傷風險！】" % int(lt["alliesInZone"]) if int(lt["alliesInZone"]) > 0 else ""
+				var tb := Button.new()
+				tb.custom_minimum_size = Vector2(0, 44)
+				tb.add_theme_font_size_override("font_size", 15)
+				var sel_mark := "✓ 已選：" if _atk_selected_zone == zid else ""
+				tb.text = "%s距離 %d 格｜喪屍 x%d %s" % [sel_mark, int(lt["dist"]), int(lt["zombieCount"]), ff_warn]
+				tb.pressed.connect(_on_select_attack_target.bind(zid))
+				atk_list.add_child(tb)
+
+	board_canvas.set_attack_target_zones(legal_zone_ids)
+	btn_confirm_atk.disabled = (_atk_selected_slot.is_empty() or _atk_selected_zone.is_empty())
 
 
-func _on_execute_attack(slot_name: String, target_zone_id: String) -> void:
+func _on_select_attack_weapon(slot_k: String) -> void:
+	_atk_selected_slot = slot_k
+	_atk_selected_zone = ""
+	lbl_atk_result.text = "已選武器【%s】，請選擇下方射程內目標格，再按「確認攻擊」。" % _item_display_name(str(MatchEngine.get_active_survivor(GameState.current_state)["slots"].get(slot_k, "")))
+	_rebuild_attack_ui()
+
+
+func _on_select_attack_target(zone_id: String) -> void:
+	_atk_selected_zone = zone_id
+	lbl_atk_result.text = "準備攻擊目標格！確認後將扣 1 AP 並擲骰。"
+	_rebuild_attack_ui()
+
+
+func _on_cancel_attack() -> void:
+	_atk_selected_slot = ""
+	_atk_selected_zone = ""
+	board_canvas.set_attack_target_zones([])
+	attack_overlay.visible = false
+
+
+func _on_confirm_attack() -> void:
+	if _atk_selected_slot.is_empty() or _atk_selected_zone.is_empty():
+		return
 	var st: Dictionary = GameState.current_state
-	var res := MatchEngine.action_attack(st, _graph, slot_name, target_zone_id, _equip_by_id, GameState.undo_ring)
+	var res := MatchEngine.action_attack(st, _graph, _atk_selected_slot, _atk_selected_zone, _equip_by_id, GameState.undo_ring)
 	if not res["ok"]:
 		lbl_atk_result.text = "攻擊失敗：%s" % str(res.get("message", res.get("reason", "")))
 		return
 	SaveManager.save_now(st)
 	_refresh_all_ui()
-	lbl_atk_result.text = "擲骰結果：%s（需 %d+）| 命中 %d | 擊殺 %d 隻 (+%d XP)" % [
-		str(res["diceRolls"]), int(res["accuracy"]), int(res["hits"]), res["killed"].size(), int(res["xpGained"])
+	_on_cancel_attack()
+	var dice_str := str(res["diceRolls"])
+	var summary := "擲骰結果：%s（需 %d+）｜命中 %d 次｜擊殺 %d 隻喪屍（+%d XP）" % [
+		dice_str, int(res["accuracy"]), int(res["hits"]), res["killed"].size(), int(res["xpGained"])
 	]
+	_show_card_reveal("攻擊擲骰結果", summary, [], "知道了／繼續", "CLOSE")
 
 
 func _open_info_overlay() -> void:
@@ -857,11 +1230,11 @@ func _open_info_overlay() -> void:
 	var win := DisplayServer.window_get_size()
 	var vp := get_viewport_rect().size
 	var st: Dictionary = GameState.current_state
-	btn_toggle_zones.text = "顯示除錯格線 Debug Zone Borders: %s" % ("ON" if _debug_zones_on else "OFF")
+	btn_toggle_zones.text = "顯示除錯格線：%s" % ("開" if _debug_zones_on else "關")
 	var gear_lines: Array[String] = []
 	for g in st.get("startingEquipmentLog", []):
-		gear_lines.append("%s: %s (%s)" % [str(g["survivorName"]), _item_display_name(str(g["itemId"])), str(g["source"])])
-	lbl_debug.text = "Data: %s\nViewport %dx%d == Window %dx%d | Atomic Save OK | KidMode: OFF\n\n開局初始裝備記錄：\n%s" % [
+		gear_lines.append("%s：%s（%s）" % [str(g["survivorName"]), _item_display_name(str(g["itemId"])), str(g["source"])])
+	lbl_debug.text = "數據版本：%s\n畫面解析度：%dx%d（Window %dx%d）｜即時 Atomic 存檔正常｜Kid Mode：關\n\n開局初始裝備：\n%s" % [
 		DataRegistry.get_data_version(), int(vp.x), int(vp.y), win.x, win.y, "\n".join(gear_lines)
 	]
 	info_overlay.visible = true
@@ -870,7 +1243,7 @@ func _open_info_overlay() -> void:
 func _on_toggle_debug_zones() -> void:
 	_debug_zones_on = not _debug_zones_on
 	board_canvas.set_show_debug_zones(_debug_zones_on)
-	btn_toggle_zones.text = "顯示除錯格線 Debug Zone Borders: %s" % ("ON" if _debug_zones_on else "OFF")
+	btn_toggle_zones.text = "顯示除錯格線：%s" % ("開" if _debug_zones_on else "關")
 
 
 func _open_card_zoom(title: String, tex: Texture2D) -> void:
@@ -908,8 +1281,8 @@ func _rebuild_assign_rows() -> void:
 		if is_p1: p1_c += 1
 		else: p2_c += 1
 		var b := Button.new()
-		b.custom_minimum_size = Vector2(210, 38)
-		b.text = "[P1] Player 1 (Switch)" if is_p1 else "[P2] Player 2 (Switch)"
+		b.custom_minimum_size = Vector2(210, 40)
+		b.text = "[P1] Player 1（點按切換）" if is_p1 else "[P2] Player 2（點按切換）"
 		b.add_theme_color_override("font_color", Color(0.22, 0.74, 0.97, 1) if is_p1 else Color(0.96, 0.45, 0.71, 1))
 		b.pressed.connect(func():
 			_assign_draft[i] = "p2" if _assign_draft[i] == "p1" else "p1"
@@ -917,7 +1290,7 @@ func _rebuild_assign_rows() -> void:
 		)
 		row.add_child(b)
 		assign_rows_vbox.add_child(row)
-	lbl_assign_status.text = "[P1] Player 1: %d | [P2] Player 2: %d" % [p1_c, p2_c]
+	lbl_assign_status.text = "[P1] Player 1: %d 位 ｜ [P2] Player 2: %d 位" % [p1_c, p2_c]
 	btn_start_2p.disabled = (p1_c < 1 or p2_c < 1)
 
 
@@ -939,8 +1312,8 @@ func _show_handoff_gate() -> void:
 	var pinfo := PassAndPlay.get_player_info(st, pid)
 	var pcol := Color(0.22, 0.74, 0.97, 1.0) if pid == "p1" else Color(0.96, 0.45, 0.71, 1.0)
 	lbl_gate_badge.add_theme_color_override("font_color", pcol)
-	lbl_gate_title.text = "PASS DEVICE TO: [%s] %s" % [pinfo["badge"], pinfo["name"]]
-	btn_gate_start.text = "TAP TO START [%s] %s TURN" % [pinfo["badge"], str(pinfo["name"]).to_upper()]
+	lbl_gate_title.text = "輪到：[%s] %s" % [pinfo["badge"], pinfo["name"]]
+	btn_gate_start.text = "點一下開始 [%s] %s 回合" % [pinfo["badge"], pinfo["name"]]
 	var style := gate_panel.get_theme_stylebox("panel")
 	if style is StyleBoxFlat:
 		var dup: StyleBoxFlat = style.duplicate()
@@ -961,14 +1334,11 @@ func _handle_cli_args() -> void:
 	var out_path := ""
 	var open_status := false
 	var open_org := false
-	var open_move := false
-	var open_door := false
+	var open_attack := false
+	var open_search_demo := false
 	var open_door_after := false
 	var open_zombie := false
 	var open_spawn := false
-	var open_handoff := ""
-	var fit_full := false
-	var zoom_in := false
 
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--screenshot="):
@@ -977,43 +1347,48 @@ func _handle_cli_args() -> void:
 			open_status = true
 		elif arg == "--open-organize=1":
 			open_org = true
-		elif arg == "--open-move=1":
-			open_move = true
-		elif arg == "--open-door=1":
-			open_door = true
+		elif arg == "--open-attack=1":
+			open_attack = true
+		elif arg == "--open-search-demo=1":
+			open_search_demo = true
 		elif arg == "--open-door-after=1":
 			open_door_after = true
 		elif arg == "--open-zombie=1":
 			open_zombie = true
 		elif arg == "--open-spawn=1":
 			open_spawn = true
-		elif arg.begins_with("--open-handoff="):
-			open_handoff = arg.substr("--open-handoff=".length())
-		elif arg == "--fit-full=1":
-			fit_full = true
-		elif arg == "--zoom-in=1":
-			zoom_in = true
 
 	await get_tree().process_frame
-	if fit_full:
-		board_canvas.reset_camera_fit(false)
-	elif zoom_in:
-		board_canvas.reset_camera_fit(true)
-		board_canvas.zoom_by(1.85)
-		board_canvas.center_on_active_survivor()
+	_update_portrait_guard()
 
 	if open_status:
+		var st: Dictionary = GameState.current_state
+		if str(st.get("packId", "")) == "cls_s1":
+			st["survivors"][0]["slots"]["hand2"] = "pistol"
 		_open_status_overlay(0)
 	elif open_org:
-		_open_organize_overlay()
-	elif open_move:
-		# Place 1 zombie in active survivor's zone to visually demonstrate +1 AP leaving cost!
 		var st: Dictionary = GameState.current_state
-		var sz := str(MatchEngine.get_active_survivor(st)["zoneId"])
-		st["zombies"].append({"id": "z_demo_leave", "type": "walker", "zoneId": sz, "dead": false})
-		_on_btn_move()
-	elif open_door or open_door_after:
-		# Position active survivor next to first closed door with Hammer/Axe to demonstrate Open Door!
+		if str(st.get("packId", "")) == "cls_s1":
+			st["survivors"][0]["slots"]["hand2"] = "pistol"
+		_open_organize_overlay()
+	elif open_search_demo:
+		var st: Dictionary = GameState.current_state
+		# Place Amy in a searchable building room & trigger real Search drawing Pistol!
+		for zid in _graph.zones:
+			if _graph.zones[zid]["type"] == "BUILDING":
+				st["survivors"][0]["zoneId"] = str(zid)
+				break
+		st["zombies"].clear()
+		_on_btn_search()
+	elif open_attack:
+		var st: Dictionary = GameState.current_state
+		var surv := MatchEngine.get_active_survivor(st)
+		surv["slots"]["hand1"] = "axe"
+		st["zombies"].append({"id": "z_demo_atk", "type": "walker", "zoneId": str(surv["zoneId"]), "dead": false})
+		_open_attack_overlay()
+		_on_select_attack_weapon("hand1")
+		_on_select_attack_target(str(surv["zoneId"]))
+	elif open_door_after:
 		var st: Dictionary = GameState.current_state
 		var surv := MatchEngine.get_active_survivor(st)
 		for i in range(_graph.edges.size()):
@@ -1021,27 +1396,21 @@ func _handle_cli_args() -> void:
 			if e["connection"] == "DOOR_CLOSED":
 				var street_ep: String = e["a"] if _graph.zones[e["a"]]["type"] == "STREET" else e["b"]
 				surv["zoneId"] = street_ep
-				if str(st.get("packId", "")).begins_with("fan_"):
-					surv["slots"]["hand1"] = "axe"
-				board_canvas.center_on_active_survivor()
-				_refresh_all_ui()
-				if open_door_after:
-					_ui_mode = "DOOR"
-					_pending_door_edge = i
-					_confirm_pending_action()
-				else:
-					_on_btn_open_door()
+				surv["slots"]["hand1"] = "axe"
+				_ui_mode = "DOOR"
+				_pending_door_edge = i
+				_confirm_pending_action()
 				break
 	elif open_zombie:
+		var st: Dictionary = GameState.current_state
+		# Add 1 trapped zombie behind closed door + 1 moving walker to demonstrate human-readable Zombie Phase summary!
+		for zid in _graph.zones:
+			if _graph.zones[zid]["type"] == "BUILDING":
+				st["zombies"].append({"id": "z_trapped_demo", "type": "walker", "zoneId": str(zid), "dead": false})
+				break
 		_run_and_show_zombie_phase()
 	elif open_spawn:
 		_run_and_show_spawn_phase()
-	elif not open_handoff.is_empty():
-		var st: Dictionary = GameState.current_state
-		st["mode"] = "PASS_AND_PLAY"
-		st["activePlayerId"] = open_handoff
-		st["handoffGateOpen"] = true
-		_refresh_all_ui()
 
 	if out_path.is_empty():
 		return

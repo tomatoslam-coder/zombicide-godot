@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+=== ZOMBICIDE GODOT STEP 7 COMPREHENSIVE TEST SUITE ===
+[PASS] S7-1: P0 fix — moving Amy leaves B/C/D zone & AP untouched; player-chosen activation order & no double-activation
+[PASS] S7-2: Leaving zombie zone costs +1 AP/zombie (2 AP); entering zombie zone terminates movement
+[PASS] S7-3: Rulebook starting gear (S1 Tut=Pan, 0 Bag of Rice; BP=finite weapons, 0 Apples; BP Q1=6 survivors)
+[PASS] S7-4: Fresh match has ZERO pre-drawn spawn card (lastDrawnSpawnCard=null, drawPile=54, discard=0)
+[PASS] S7-5: Open Door checks weapon, opens door, spawns per-room once (anti-duplicate flag), and Undo re-closes door
+[PASS] S7-6: Combat fixes (FF full damage=2, S1 survivors-first stacking, BP tied Fatty/Abom choice, Melee free alloc)
+[PASS] S7-7: Rectilinear LOS (straight=true, diagonal/corner=false) & visible survivor beats out-of-LOS noise
+[PASS] S7-8: Search reshuffles empty deck, BODY rejects non-armor, two-way Trade swaps items
+[PASS] S7-9: Default defeat requires ALL survivors dead; Blue->Red jump queues BOTH Orange & Red skills without overwrite
+[PASS] S7-10: Full Turn 1 -> Turn 2 integration (Move, Noise, End all, Zombie Phase, Spawn Phase, Reset, Atomic Save reload)
+
+=== STEP 7 SUMMARY: 10 PASSED / 0 FAILED ===

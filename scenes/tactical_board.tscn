@@ -4,12 +4,12 @@
 [ext_resource type="Script" path="res://scripts/ui/board_canvas.gd" id="2"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar"]
-bg_color = Color(0.05, 0.08, 0.13, 0.88)
+bg_color = Color(0.05, 0.08, 0.13, 0.90)
 border_width_left = 1
 border_width_top = 1
 border_width_right = 1
 border_width_bottom = 1
-border_color = Color(0.22, 0.34, 0.50, 0.85)
+border_color = Color(0.24, 0.36, 0.54, 0.88)
 corner_radius_top_left = 6
 corner_radius_top_right = 6
 corner_radius_bottom_right = 6
@@ -20,23 +20,23 @@ content_margin_right = 6.0
 content_margin_bottom = 4.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_modal"]
-bg_color = Color(0.07, 0.10, 0.16, 0.98)
+bg_color = Color(0.06, 0.09, 0.15, 0.98)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.28, 0.45, 0.68, 1)
+border_color = Color(0.30, 0.48, 0.72, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
 corner_radius_bottom_left = 10
-content_margin_left = 16.0
-content_margin_top = 14.0
-content_margin_right = 16.0
-content_margin_bottom = 14.0
+content_margin_left = 14.0
+content_margin_top = 12.0
+content_margin_right = 14.0
+content_margin_bottom = 12.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_zoom"]
-bg_color = Color(0.06, 0.09, 0.14, 0.99)
+bg_color = Color(0.05, 0.08, 0.13, 0.99)
 border_width_left = 2
 border_width_top = 2
 border_width_right = 2
@@ -62,10 +62,10 @@ corner_radius_top_left = 12
 corner_radius_top_right = 12
 corner_radius_bottom_right = 12
 corner_radius_bottom_left = 12
-content_margin_left = 26.0
-content_margin_top = 22.0
-content_margin_right = 26.0
-content_margin_bottom = 22.0
+content_margin_left = 22.0
+content_margin_top = 18.0
+content_margin_right = 22.0
+content_margin_bottom = 18.0
 
 [node name="TacticalBoard" type="Control"]
 layout_mode = 3
@@ -101,7 +101,7 @@ mouse_filter = 2
 theme_override_constants/separation = 4
 
 [node name="TopPanel" type="PanelContainer" parent="SafeMargin/HudVBox"]
-custom_minimum_size = Vector2(0, 38)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
 
@@ -110,13 +110,13 @@ layout_mode = 2
 theme_override_constants/separation = 6
 
 [node name="BtnMenu" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
-custom_minimum_size = Vector2(56, 32)
+custom_minimum_size = Vector2(56, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
-text = "Menu"
+text = "選單"
 
 [node name="LblMission" type="Label" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
-custom_minimum_size = Vector2(120, 0)
+custom_minimum_size = Vector2(115, 0)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
 text = "S1 Tutorial"
@@ -126,43 +126,43 @@ clip_text = true
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.98, 0.86, 0.28, 1)
-theme_override_font_sizes/font_size = 14
-text = "T1 PLAYER | Amy AP 3/3 | Spawn: 42"
+theme_override_font_sizes/font_size = 15
+text = "T1 玩家階段 | Amy AP 3/3 | 牌組:42"
 clip_text = true
 
 [node name="BtnZoomOut" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
-custom_minimum_size = Vector2(36, 32)
+custom_minimum_size = Vector2(36, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
 text = "-"
 
 [node name="BtnZoomIn" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
-custom_minimum_size = Vector2(36, 32)
+custom_minimum_size = Vector2(36, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
 text = "+"
 
 [node name="BtnFit" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
-custom_minimum_size = Vector2(46, 32)
+custom_minimum_size = Vector2(48, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
 text = "全圖"
 
 [node name="BtnAssign2P" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
 visible = false
-custom_minimum_size = Vector2(68, 32)
+custom_minimum_size = Vector2(68, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 13
-text = "2P Split"
+text = "2P分配"
 
 [node name="BtnUndo" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
-custom_minimum_size = Vector2(58, 32)
+custom_minimum_size = Vector2(56, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
-text = "Undo"
+text = "撤銷"
 
 [node name="BtnInfo" type="Button" parent="SafeMargin/HudVBox/TopPanel/TopBar"]
-custom_minimum_size = Vector2(52, 32)
+custom_minimum_size = Vector2(52, 34)
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
 text = "設定"
@@ -173,7 +173,7 @@ size_flags_vertical = 3
 mouse_filter = 2
 
 [node name="SurvivorStripPanel" type="PanelContainer" parent="SafeMargin/HudVBox/MidHBox"]
-custom_minimum_size = Vector2(126, 0)
+custom_minimum_size = Vector2(158, 0)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
 
@@ -184,7 +184,7 @@ horizontal_scroll_mode = 0
 [node name="SurvivorList" type="VBoxContainer" parent="SafeMargin/HudVBox/MidHBox/SurvivorStripPanel/Scroll"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_constants/separation = 5
+theme_override_constants/separation = 6
 
 [node name="MapSpacer" type="Control" parent="SafeMargin/HudVBox/MidHBox"]
 layout_mode = 2
@@ -192,7 +192,7 @@ size_flags_horizontal = 3
 mouse_filter = 2
 
 [node name="FeedbackPanel" type="PanelContainer" parent="SafeMargin/HudVBox"]
-custom_minimum_size = Vector2(0, 38)
+custom_minimum_size = Vector2(0, 40)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
 
@@ -203,27 +203,27 @@ theme_override_constants/separation = 8
 [node name="LblFeedback" type="Label" parent="SafeMargin/HudVBox/FeedbackPanel/FeedbackBar"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_colors/font_color = Color(0.88, 0.96, 0.92, 1)
-theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.90, 0.97, 0.93, 1)
+theme_override_font_sizes/font_size = 15
 text = "開局準備就緒"
 clip_text = true
 
 [node name="BtnCancelAction" type="Button" parent="SafeMargin/HudVBox/FeedbackPanel/FeedbackBar"]
 visible = false
-custom_minimum_size = Vector2(84, 34)
+custom_minimum_size = Vector2(84, 36)
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
+theme_override_font_sizes/font_size = 15
 text = "取消"
 
 [node name="BtnConfirmAction" type="Button" parent="SafeMargin/HudVBox/FeedbackPanel/FeedbackBar"]
 visible = false
-custom_minimum_size = Vector2(148, 34)
+custom_minimum_size = Vector2(158, 36)
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
+theme_override_font_sizes/font_size = 15
 text = "確認"
 
 [node name="ActionBarPanel" type="PanelContainer" parent="SafeMargin/HudVBox"]
-custom_minimum_size = Vector2(0, 52)
+custom_minimum_size = Vector2(0, 54)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_bar")
 
@@ -233,53 +233,53 @@ theme_override_constants/separation = 6
 alignment = 1
 
 [node name="BtnMove" type="Button" parent="SafeMargin/HudVBox/ActionBarPanel/ActionBar"]
-custom_minimum_size = Vector2(96, 44)
+custom_minimum_size = Vector2(88, 46)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 14
-text = "移動 Move"
+theme_override_font_sizes/font_size = 15
+text = "移動"
 
 [node name="BtnAttack" type="Button" parent="SafeMargin/HudVBox/ActionBarPanel/ActionBar"]
-custom_minimum_size = Vector2(96, 44)
+custom_minimum_size = Vector2(88, 46)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 14
-text = "攻擊 Attack"
+theme_override_font_sizes/font_size = 15
+text = "攻擊"
 
 [node name="BtnSearch" type="Button" parent="SafeMargin/HudVBox/ActionBarPanel/ActionBar"]
-custom_minimum_size = Vector2(96, 44)
+custom_minimum_size = Vector2(88, 46)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 14
-text = "搜索 Search"
+theme_override_font_sizes/font_size = 15
+text = "搜索"
 
 [node name="BtnNoise" type="Button" parent="SafeMargin/HudVBox/ActionBarPanel/ActionBar"]
-custom_minimum_size = Vector2(96, 44)
+custom_minimum_size = Vector2(88, 46)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 14
-text = "噪音 Noise"
+theme_override_font_sizes/font_size = 15
+text = "噪音"
 
 [node name="BtnOpenDoor" type="Button" parent="SafeMargin/HudVBox/ActionBarPanel/ActionBar"]
-custom_minimum_size = Vector2(96, 44)
+custom_minimum_size = Vector2(88, 46)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 14
-text = "開門 Door"
+theme_override_font_sizes/font_size = 15
+text = "開門"
 
 [node name="BtnOrganize" type="Button" parent="SafeMargin/HudVBox/ActionBarPanel/ActionBar"]
-custom_minimum_size = Vector2(96, 44)
+custom_minimum_size = Vector2(88, 46)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 14
-text = "整理 Gear"
+theme_override_font_sizes/font_size = 15
+text = "整理"
 
 [node name="BtnEnd" type="Button" parent="SafeMargin/HudVBox/ActionBarPanel/ActionBar"]
-custom_minimum_size = Vector2(96, 44)
+custom_minimum_size = Vector2(88, 46)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 14
-text = "結束 End"
+theme_override_font_sizes/font_size = 15
+text = "結束"
 
 [node name="StatusOverlay" type="ColorRect" parent="."]
 visible = false
@@ -289,57 +289,54 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.02, 0.03, 0.06, 0.84)
+color = Color(0.02, 0.03, 0.06, 0.88)
 
-[node name="Center" type="CenterContainer" parent="StatusOverlay"]
+[node name="Panel" type="PanelContainer" parent="StatusOverlay"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Panel" type="PanelContainer" parent="StatusOverlay/Center"]
-custom_minimum_size = Vector2(760, 340)
-layout_mode = 2
+anchor_left = 0.03
+anchor_top = 0.04
+anchor_right = 0.97
+anchor_bottom = 0.96
 theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
 
-[node name="VBox" type="VBoxContainer" parent="StatusOverlay/Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="StatusOverlay/Panel"]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Header" type="HBoxContainer" parent="StatusOverlay/Center/Panel/VBox"]
+[node name="Header" type="HBoxContainer" parent="StatusOverlay/Panel/VBox"]
 layout_mode = 2
+theme_override_constants/separation = 8
 
-[node name="LblTitle" type="Label" parent="StatusOverlay/Center/Panel/VBox/Header"]
+[node name="LblTitle" type="Label" parent="StatusOverlay/Panel/VBox/Header"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 18
-text = "角色狀態 Status"
+theme_override_font_sizes/font_size = 19
+text = "角色狀態"
 
-[node name="BtnOpenOrg" type="Button" parent="StatusOverlay/Center/Panel/VBox/Header"]
-custom_minimum_size = Vector2(130, 36)
+[node name="BtnOpenOrg" type="Button" parent="StatusOverlay/Panel/VBox/Header"]
+custom_minimum_size = Vector2(142, 40)
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
+theme_override_font_sizes/font_size = 15
 text = "整理裝備 (1 AP)"
 
-[node name="BtnClose" type="Button" parent="StatusOverlay/Center/Panel/VBox/Header"]
-custom_minimum_size = Vector2(72, 36)
+[node name="BtnClose" type="Button" parent="StatusOverlay/Panel/VBox/Header"]
+custom_minimum_size = Vector2(80, 40)
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
+theme_override_font_sizes/font_size = 15
 text = "關閉"
 
-[node name="BodyHBox" type="HBoxContainer" parent="StatusOverlay/Center/Panel/VBox"]
+[node name="BodyHBox" type="HBoxContainer" parent="StatusOverlay/Panel/VBox"]
 layout_mode = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 12
 
-[node name="BtnIdZoom" type="Button" parent="StatusOverlay/Center/Panel/VBox/BodyHBox"]
-custom_minimum_size = Vector2(180, 220)
+[node name="BtnIdZoom" type="Button" parent="StatusOverlay/Panel/VBox/BodyHBox"]
+custom_minimum_size = Vector2(190, 0)
 layout_mode = 2
+size_flags_vertical = 3
 flat = true
 
-[node name="TexIdCard" type="TextureRect" parent="StatusOverlay/Center/Panel/VBox/BodyHBox/BtnIdZoom"]
+[node name="TexIdCard" type="TextureRect" parent="StatusOverlay/Panel/VBox/BodyHBox/BtnIdZoom"]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -350,29 +347,34 @@ mouse_filter = 2
 expand_mode = 1
 stretch_mode = 5
 
-[node name="RightVBox" type="VBoxContainer" parent="StatusOverlay/Center/Panel/VBox/BodyHBox"]
+[node name="RightVBox" type="VBoxContainer" parent="StatusOverlay/Panel/VBox/BodyHBox"]
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 3
 theme_override_constants/separation = 6
 
-[node name="LblStats" type="Label" parent="StatusOverlay/Center/Panel/VBox/BodyHBox/RightVBox"]
+[node name="LblStats" type="Label" parent="StatusOverlay/Panel/VBox/BodyHBox/RightVBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.98, 0.88, 0.35, 1)
 theme_override_font_sizes/font_size = 16
 text = "AP: 3/3 | HP: 3/3 | XP: 0 (BLUE)"
 
-[node name="SlotsGrid" type="GridContainer" parent="StatusOverlay/Center/Panel/VBox/BodyHBox/RightVBox"]
+[node name="SlotsScroll" type="ScrollContainer" parent="StatusOverlay/Panel/VBox/BodyHBox/RightVBox"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/h_separation = 6
-theme_override_constants/v_separation = 6
+
+[node name="SlotsGrid" type="GridContainer" parent="StatusOverlay/Panel/VBox/BodyHBox/RightVBox/SlotsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
 columns = 4
 
-[node name="LblSkills" type="Label" parent="StatusOverlay/Center/Panel/VBox/BodyHBox/RightVBox"]
+[node name="LblSkills" type="Label" parent="StatusOverlay/Panel/VBox/BodyHBox/RightVBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.76, 0.88, 0.98, 1)
-theme_override_font_sizes/font_size = 13
-text = "技能 Skills:"
+theme_override_font_sizes/font_size = 14
+text = "技能："
 autowrap_mode = 3
 
 [node name="OrganizeOverlay" type="ColorRect" parent="."]
@@ -383,50 +385,49 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.02, 0.03, 0.06, 0.86)
+color = Color(0.02, 0.03, 0.06, 0.88)
 
-[node name="Center" type="CenterContainer" parent="OrganizeOverlay"]
+[node name="Panel" type="PanelContainer" parent="OrganizeOverlay"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Panel" type="PanelContainer" parent="OrganizeOverlay/Center"]
-custom_minimum_size = Vector2(720, 330)
-layout_mode = 2
+anchor_left = 0.03
+anchor_top = 0.04
+anchor_right = 0.97
+anchor_bottom = 0.96
 theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
 
-[node name="VBox" type="VBoxContainer" parent="OrganizeOverlay/Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="OrganizeOverlay/Panel"]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Header" type="HBoxContainer" parent="OrganizeOverlay/Center/Panel/VBox"]
+[node name="Header" type="HBoxContainer" parent="OrganizeOverlay/Panel/VBox"]
 layout_mode = 2
 
-[node name="LblTitle" type="Label" parent="OrganizeOverlay/Center/Panel/VBox/Header"]
+[node name="LblTitle" type="Label" parent="OrganizeOverlay/Panel/VBox/Header"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 17
-text = "整理／交易 Organize & Trade (0 AP 檢視 / 1 AP 確認換裝或交易)"
+theme_override_font_sizes/font_size = 18
+text = "整理／交易裝備（0 AP 檢視 ／ 1 AP 確認換裝或交易）"
 
-[node name="BtnClose" type="Button" parent="OrganizeOverlay/Center/Panel/VBox/Header"]
-custom_minimum_size = Vector2(72, 36)
+[node name="BtnClose" type="Button" parent="OrganizeOverlay/Panel/VBox/Header"]
+custom_minimum_size = Vector2(80, 40)
 layout_mode = 2
-theme_override_font_sizes/font_size = 14
+theme_override_font_sizes/font_size = 15
 text = "關閉"
 
-[node name="LblInfo" type="Label" parent="OrganizeOverlay/Center/Panel/VBox"]
+[node name="LblInfo" type="Label" parent="OrganizeOverlay/Panel/VBox"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.75, 0.90, 0.98, 1)
-theme_override_font_sizes/font_size = 14
-text = "點選兩個槽位交換 (扣 1 AP)，或點選同格隊友交易 (扣 1 AP)。檢視唔扣 AP。"
+theme_override_colors/font_color = Color(0.78, 0.92, 1.0, 1)
+theme_override_font_sizes/font_size = 15
+text = "點選兩個槽位交換（扣 1 AP），或與同格隊友交易（扣 1 AP）。"
 
-[node name="OrgList" type="VBoxContainer" parent="OrganizeOverlay/Center/Panel/VBox"]
+[node name="Scroll" type="ScrollContainer" parent="OrganizeOverlay/Panel/VBox"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/separation = 6
+
+[node name="OrgList" type="VBoxContainer" parent="OrganizeOverlay/Panel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
 
 [node name="AttackOverlay" type="ColorRect" parent="."]
 visible = false
@@ -436,109 +437,118 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.02, 0.03, 0.06, 0.86)
+color = Color(0.02, 0.03, 0.06, 0.88)
 
-[node name="Center" type="CenterContainer" parent="AttackOverlay"]
+[node name="Panel" type="PanelContainer" parent="AttackOverlay"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Panel" type="PanelContainer" parent="AttackOverlay/Center"]
-custom_minimum_size = Vector2(680, 320)
-layout_mode = 2
+anchor_left = 0.04
+anchor_top = 0.05
+anchor_right = 0.96
+anchor_bottom = 0.95
 theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
 
-[node name="VBox" type="VBoxContainer" parent="AttackOverlay/Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="AttackOverlay/Panel"]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Header" type="HBoxContainer" parent="AttackOverlay/Center/Panel/VBox"]
+[node name="Header" type="HBoxContainer" parent="AttackOverlay/Panel/VBox"]
 layout_mode = 2
 
-[node name="LblTitle" type="Label" parent="AttackOverlay/Center/Panel/VBox/Header"]
+[node name="LblTitle" type="Label" parent="AttackOverlay/Panel/VBox/Header"]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "攻擊流程（1. 揀武器 → 2. 揀射程/視線內目標 → 3. 確認）"
+
+[node name="BtnClose" type="Button" parent="AttackOverlay/Panel/VBox/Header"]
+custom_minimum_size = Vector2(80, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "取消"
+
+[node name="LblResult" type="Label" parent="AttackOverlay/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.88, 0.30, 1)
 theme_override_font_sizes/font_size = 17
-text = "攻擊 Attack (1 AP)"
-
-[node name="BtnClose" type="Button" parent="AttackOverlay/Center/Panel/VBox/Header"]
-custom_minimum_size = Vector2(72, 36)
-layout_mode = 2
-theme_override_font_sizes/font_size = 14
-text = "關閉"
-
-[node name="LblResult" type="Label" parent="AttackOverlay/Center/Panel/VBox"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.98, 0.86, 0.30, 1)
-theme_override_font_sizes/font_size = 16
-text = "選擇武器與射程內目標格"
+text = "請先選擇手牌武器"
 autowrap_mode = 3
 
-[node name="AttackList" type="VBoxContainer" parent="AttackOverlay/Center/Panel/VBox"]
+[node name="Scroll" type="ScrollContainer" parent="AttackOverlay/Panel/VBox"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/separation = 6
 
-[node name="PhaseOverlay" type="ColorRect" parent="."]
-visible = false
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.02, 0.03, 0.06, 0.88)
-
-[node name="Center" type="CenterContainer" parent="PhaseOverlay"]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Panel" type="PanelContainer" parent="PhaseOverlay/Center"]
-custom_minimum_size = Vector2(660, 330)
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
-
-[node name="VBox" type="VBoxContainer" parent="PhaseOverlay/Center/Panel"]
-layout_mode = 2
-theme_override_constants/separation = 10
-
-[node name="LblTitle" type="Label" parent="PhaseOverlay/Center/Panel/VBox"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.98, 0.84, 0.25, 1)
-theme_override_font_sizes/font_size = 20
-text = "階段執行 Phase"
-
-[node name="BodyHBox" type="HBoxContainer" parent="PhaseOverlay/Center/Panel/VBox"]
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/separation = 12
-
-[node name="TexSpawnCard" type="TextureRect" parent="PhaseOverlay/Center/Panel/VBox/BodyHBox"]
-visible = false
-custom_minimum_size = Vector2(180, 210)
-layout_mode = 2
-expand_mode = 1
-stretch_mode = 5
-
-[node name="LblLog" type="Label" parent="PhaseOverlay/Center/Panel/VBox/BodyHBox"]
+[node name="AttackList" type="VBoxContainer" parent="AttackOverlay/Panel/VBox/Scroll"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 15
+theme_override_constants/separation = 8
+
+[node name="ConfirmRow" type="HBoxContainer" parent="AttackOverlay/Panel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="BtnCancelAtk" type="Button" parent="AttackOverlay/Panel/VBox/ConfirmRow"]
+custom_minimum_size = Vector2(120, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "取消"
+
+[node name="BtnConfirmAtk" type="Button" parent="AttackOverlay/Panel/VBox/ConfirmRow"]
+custom_minimum_size = Vector2(210, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+disabled = true
+text = "確認攻擊 (扣 1 AP)"
+
+[node name="CardRevealOverlay" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.02, 0.03, 0.06, 0.90)
+
+[node name="Panel" type="PanelContainer" parent="CardRevealOverlay"]
+layout_mode = 1
+anchor_left = 0.04
+anchor_top = 0.05
+anchor_right = 0.96
+anchor_bottom = 0.95
+theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
+
+[node name="VBox" type="VBoxContainer" parent="CardRevealOverlay/Panel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LblTitle" type="Label" parent="CardRevealOverlay/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.86, 0.28, 1)
+theme_override_font_sizes/font_size = 20
+text = "卡牌與階段結果"
+
+[node name="LblSummary" type="Label" parent="CardRevealOverlay/Panel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.92, 0.98, 0.95, 1)
+theme_override_font_sizes/font_size = 16
 text = "..."
 autowrap_mode = 3
 
-[node name="BtnNext" type="Button" parent="PhaseOverlay/Center/Panel/VBox"]
+[node name="Scroll" type="ScrollContainer" parent="CardRevealOverlay/Panel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CardsVBox" type="VBoxContainer" parent="CardRevealOverlay/Panel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="BtnNext" type="Button" parent="CardRevealOverlay/Panel/VBox"]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
-text = "繼續 Continue"
+text = "知道了／繼續"
 
 [node name="InfoOverlay" type="ColorRect" parent="."]
 visible = false
@@ -548,52 +558,47 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.02, 0.03, 0.06, 0.86)
+color = Color(0.02, 0.03, 0.06, 0.88)
 
-[node name="Center" type="CenterContainer" parent="InfoOverlay"]
+[node name="Panel" type="PanelContainer" parent="InfoOverlay"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="Panel" type="PanelContainer" parent="InfoOverlay/Center"]
-custom_minimum_size = Vector2(620, 310)
-layout_mode = 2
+anchor_left = 0.08
+anchor_top = 0.08
+anchor_right = 0.92
+anchor_bottom = 0.92
 theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
 
-[node name="VBox" type="VBoxContainer" parent="InfoOverlay/Center/Panel"]
+[node name="VBox" type="VBoxContainer" parent="InfoOverlay/Panel"]
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Header" type="HBoxContainer" parent="InfoOverlay/Center/Panel/VBox"]
+[node name="Header" type="HBoxContainer" parent="InfoOverlay/Panel/VBox"]
 layout_mode = 2
 
-[node name="LblTitle" type="Label" parent="InfoOverlay/Center/Panel/VBox/Header"]
+[node name="LblTitle" type="Label" parent="InfoOverlay/Panel/VBox/Header"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_font_sizes/font_size = 18
-text = "設定與系統資訊 Settings & Info"
+text = "設定與系統資訊"
 
-[node name="BtnClose" type="Button" parent="InfoOverlay/Center/Panel/VBox/Header"]
-custom_minimum_size = Vector2(72, 36)
-layout_mode = 2
-theme_override_font_sizes/font_size = 14
-text = "關閉"
-
-[node name="BtnToggleZones" type="Button" parent="InfoOverlay/Center/Panel/VBox"]
-custom_minimum_size = Vector2(0, 42)
+[node name="BtnClose" type="Button" parent="InfoOverlay/Panel/VBox/Header"]
+custom_minimum_size = Vector2(80, 40)
 layout_mode = 2
 theme_override_font_sizes/font_size = 15
-text = "顯示除錯格線 Debug Zone Borders: OFF"
+text = "關閉"
 
-[node name="LblDebug" type="Label" parent="InfoOverlay/Center/Panel/VBox"]
+[node name="BtnToggleZones" type="Button" parent="InfoOverlay/Panel/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "顯示除錯格線: 關"
+
+[node name="LblDebug" type="Label" parent="InfoOverlay/Panel/VBox"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_colors/font_color = Color(0.72, 0.84, 0.96, 1)
-theme_override_font_sizes/font_size = 14
-text = "Data Version | Viewport | Atomic Save | Starting Gear"
+theme_override_colors/font_color = Color(0.76, 0.88, 0.98, 1)
+theme_override_font_sizes/font_size = 15
+text = "..."
 autowrap_mode = 3
 
 [node name="CardZoomOverlay" type="ColorRect" parent="."]
@@ -604,41 +609,36 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.02, 0.03, 0.05, 0.88)
+color = Color(0.02, 0.03, 0.05, 0.90)
 
-[node name="CenterBox" type="CenterContainer" parent="CardZoomOverlay"]
+[node name="ZoomPanel" type="PanelContainer" parent="CardZoomOverlay"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="ZoomPanel" type="PanelContainer" parent="CardZoomOverlay/CenterBox"]
-custom_minimum_size = Vector2(320, 350)
-layout_mode = 2
+anchor_left = 0.16
+anchor_top = 0.05
+anchor_right = 0.84
+anchor_bottom = 0.95
 theme_override_styles/panel = SubResource("StyleBoxFlat_zoom")
 
-[node name="VBox" type="VBoxContainer" parent="CardZoomOverlay/CenterBox/ZoomPanel"]
+[node name="VBox" type="VBoxContainer" parent="CardZoomOverlay/ZoomPanel"]
 layout_mode = 2
 theme_override_constants/separation = 8
 
-[node name="Header" type="HBoxContainer" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox"]
+[node name="Header" type="HBoxContainer" parent="CardZoomOverlay/ZoomPanel/VBox"]
 layout_mode = 2
 
-[node name="LblZoomTitle" type="Label" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header"]
+[node name="LblZoomTitle" type="Label" parent="CardZoomOverlay/ZoomPanel/VBox/Header"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_font_sizes/font_size = 15
-text = "Card Preview"
+theme_override_font_sizes/font_size = 17
+text = "卡牌預覽"
 
-[node name="BtnCloseZoom" type="Button" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox/Header"]
-custom_minimum_size = Vector2(68, 32)
+[node name="BtnCloseZoom" type="Button" parent="CardZoomOverlay/ZoomPanel/VBox/Header"]
+custom_minimum_size = Vector2(80, 38)
 layout_mode = 2
-text = "Close"
+theme_override_font_sizes/font_size = 15
+text = "關閉"
 
-[node name="TexZoomCard" type="TextureRect" parent="CardZoomOverlay/CenterBox/ZoomPanel/VBox"]
-custom_minimum_size = Vector2(280, 280)
+[node name="TexZoomCard" type="TextureRect" parent="CardZoomOverlay/ZoomPanel/VBox"]
 layout_mode = 2
 size_flags_vertical = 3
 expand_mode = 1
@@ -652,52 +652,51 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.02, 0.03, 0.06, 0.90)
+color = Color(0.02, 0.03, 0.06, 0.92)
 
-[node name="CenterBox" type="CenterContainer" parent="Assign2POverlay"]
+[node name="AssignPanel" type="PanelContainer" parent="Assign2POverlay"]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="AssignPanel" type="PanelContainer" parent="Assign2POverlay/CenterBox"]
-custom_minimum_size = Vector2(560, 360)
-layout_mode = 2
+anchor_left = 0.10
+anchor_top = 0.06
+anchor_right = 0.90
+anchor_bottom = 0.94
 theme_override_styles/panel = SubResource("StyleBoxFlat_modal")
 
-[node name="VBox" type="VBoxContainer" parent="Assign2POverlay/CenterBox/AssignPanel"]
+[node name="VBox" type="VBoxContainer" parent="Assign2POverlay/AssignPanel"]
 layout_mode = 2
-theme_override_constants/separation = 10
+theme_override_constants/separation = 8
 
-[node name="LblAssignTitle" type="Label" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+[node name="LblAssignTitle" type="Label" parent="Assign2POverlay/AssignPanel/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 20
-text = "2P PASS-AND-PLAY — ASSIGN SURVIVORS"
+theme_override_font_sizes/font_size = 19
+text = "二人同機角色分配（任意人數，每人最少 1 位）"
 
-[node name="LblAssignSub" type="Label" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+[node name="LblAssignSub" type="Label" parent="Assign2POverlay/AssignPanel/VBox"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.68, 0.80, 0.92, 1)
-theme_override_font_sizes/font_size = 13
-text = "Arbitrary split (min 1 per player) | Hands: Public (Co-op) | Kid Mode: OFF"
+theme_override_colors/font_color = Color(0.72, 0.84, 0.96, 1)
+theme_override_font_sizes/font_size = 14
+text = "手牌公開（合作模式）｜Kid Mode：關"
 
-[node name="RowsVBox" type="VBoxContainer" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+[node name="Scroll" type="ScrollContainer" parent="Assign2POverlay/AssignPanel/VBox"]
 layout_mode = 2
 size_flags_vertical = 3
+
+[node name="RowsVBox" type="VBoxContainer" parent="Assign2POverlay/AssignPanel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
 theme_override_constants/separation = 6
 
-[node name="LblAssignStatus" type="Label" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+[node name="LblAssignStatus" type="Label" parent="Assign2POverlay/AssignPanel/VBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.35, 0.92, 0.62, 1)
-theme_override_font_sizes/font_size = 14
-text = "[P1] Player 1: 2 | [P2] Player 2: 2 — Ready"
+theme_override_font_sizes/font_size = 15
+text = "[P1] Player 1: 2 | [P2] Player 2: 2"
 
-[node name="BtnStart2P" type="Button" parent="Assign2POverlay/CenterBox/AssignPanel/VBox"]
+[node name="BtnStart2P" type="Button" parent="Assign2POverlay/AssignPanel/VBox"]
 custom_minimum_size = Vector2(0, 48)
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
-text = "Start 2P Match (Save Assignment)"
+text = "確認分配並開始遊戲"
 
 [node name="HandoffGateOverlay" type="ColorRect" parent="."]
 visible = false
@@ -709,47 +708,78 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.02, 0.04, 0.08, 0.96)
 
-[node name="CenterBox" type="CenterContainer" parent="HandoffGateOverlay"]
+[node name="GatePanel" type="PanelContainer" parent="HandoffGateOverlay"]
+layout_mode = 1
+anchor_left = 0.12
+anchor_top = 0.14
+anchor_right = 0.88
+anchor_bottom = 0.86
+theme_override_styles/panel = SubResource("StyleBoxFlat_handoff")
+
+[node name="VBox" type="VBoxContainer" parent="HandoffGateOverlay/GatePanel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="LblGateBadge" type="Label" parent="HandoffGateOverlay/GatePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.45, 0.71, 1)
+theme_override_font_sizes/font_size = 18
+text = "交接閘門 — 地圖與行動掣已鎖住"
+horizontal_alignment = 1
+
+[node name="LblGateTitle" type="Label" parent="HandoffGateOverlay/GatePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 28
+text = "輪到：[P2] Player 2"
+horizontal_alignment = 1
+
+[node name="LblGateSub" type="Label" parent="HandoffGateOverlay/GatePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.86, 0.95, 1)
+theme_override_font_sizes/font_size = 15
+text = "遞機期間已鎖定操作防誤觸。\n撤銷僅限當前玩家今個回合（唔支援跨交接撤銷）。"
+horizontal_alignment = 1
+
+[node name="BtnGateStart" type="Button" parent="HandoffGateOverlay/GatePanel/VBox"]
+custom_minimum_size = Vector2(0, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "點一下開始 [P2] 回合"
+
+[node name="PortraitGuardOverlay" type="ColorRect" parent="."]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(0.03, 0.05, 0.09, 0.98)
 
-[node name="GatePanel" type="PanelContainer" parent="HandoffGateOverlay/CenterBox"]
-custom_minimum_size = Vector2(600, 320)
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_handoff")
-
-[node name="VBox" type="VBoxContainer" parent="HandoffGateOverlay/CenterBox/GatePanel"]
-layout_mode = 2
-theme_override_constants/separation = 14
+[node name="VBox" type="VBoxContainer" parent="PortraitGuardOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
 alignment = 1
 
-[node name="LblGateBadge" type="Label" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
+[node name="LblRotateTitle" type="Label" parent="PortraitGuardOverlay/VBox"]
 layout_mode = 2
-theme_override_colors/font_color = Color(0.96, 0.45, 0.71, 1)
+theme_override_colors/font_color = Color(0.98, 0.86, 0.28, 1)
+theme_override_font_sizes/font_size = 28
+text = "請將手機轉為橫屏遊玩"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="LblRotateSub" type="Label" parent="PortraitGuardOverlay/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.90, 0.98, 1)
 theme_override_font_sizes/font_size = 18
-text = "HANDOFF GATE — BOARD & ACTIONS LOCKED"
+text = "Please Rotate Device to Landscape\n橫屏先可以睇清地圖、卡圖同操作按鈕"
 horizontal_alignment = 1
-
-[node name="LblGateTitle" type="Label" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
-layout_mode = 2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_font_sizes/font_size = 30
-text = "PASS DEVICE TO: [P2] Player 2"
-horizontal_alignment = 1
-
-[node name="LblGateSub" type="Label" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
-layout_mode = 2
-theme_override_colors/font_color = Color(0.75, 0.84, 0.94, 1)
-theme_override_font_sizes/font_size = 14
-text = "Map & buttons are locked to prevent accidental taps while passing the iPad.\nUndo boundary: current player's current turn only (no cross-handoff undo)."
-horizontal_alignment = 1
-
-[node name="BtnGateStart" type="Button" parent="HandoffGateOverlay/CenterBox/GatePanel/VBox"]
-custom_minimum_size = Vector2(0, 56)
-layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "TAP TO START [P2] PLAYER 2 TURN"
+autowrap_mode = 3
