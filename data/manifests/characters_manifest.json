@@ -1,0 +1,4461 @@
+{
+  "canonicalDriveDate": "2026-12-19",
+  "characters": {
+    "cls_adam": {
+      "dashboard": null,
+      "id": "cls_adam",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Adam",
+      "packId": "modern_s3_an",
+      "series": "cls",
+      "set": "S3 Angry Neighbors",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_melee"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "webbing"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "hoard"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "adam",
+      "standee": null
+    },
+    "cls_amy": {
+      "dashboard": null,
+      "id": "cls_amy",
+      "idCard": "res://assets/packs/cls_s1/id_cards/cls_amy.webp",
+      "missingAssets": [],
+      "name": "Amy",
+      "packId": "cls_s1",
+      "series": "cls",
+      "set": "S1 Zombicide",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_move_action"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_to_dice_roll_combat",
+          "medic"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "amy",
+      "standee": "res://assets/packs/cls_s1/sprites/survivors/cls_amy.webp"
+    },
+    "cls_bear": {
+      "dashboard": null,
+      "id": "cls_bear",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Bear",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "shove"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_die_combat",
+          "lifesaver"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "bear",
+      "standee": null
+    },
+    "cls_belle": {
+      "dashboard": null,
+      "id": "cls_belle",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Belle",
+      "packId": "modern_s2_po",
+      "series": "cls",
+      "set": "S2 Prison Outbreak",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_move_action"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_move_action",
+          "ambidextrous"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "belle",
+      "standee": null
+    },
+    "cls_cathy": {
+      "dashboard": null,
+      "id": "cls_cathy",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Cathy",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "sprint"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "jump"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_combat",
+          "bloodlust_combat",
+          "lifesaver"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "cathy",
+      "standee": null
+    },
+    "cls_dan": {
+      "dashboard": null,
+      "id": "cls_dan",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Dan",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "lifesaver",
+          "fast_roping"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "jump"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_free_combat_action",
+          "tactician"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "dan",
+      "standee": null
+    },
+    "cls_derek": {
+      "dashboard": null,
+      "id": "cls_derek",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Derek",
+      "packId": "modern_s2_tcm",
+      "series": "cls",
+      "set": "S2 Toxic City Mall",
+      "skillIds": {
+        "blue": [
+          "plus_1_max_range"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "toxic_immunity"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "plus_1_to_dice_roll_combat",
+          "slippery"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "derek",
+      "standee": null
+    },
+    "cls_doug": {
+      "dashboard": null,
+      "id": "cls_doug",
+      "idCard": "res://assets/packs/cls_s1/id_cards/cls_doug.webp",
+      "missingAssets": [],
+      "name": "Doug",
+      "packId": "cls_s1",
+      "series": "cls",
+      "set": "S1 Zombicide",
+      "skillIds": {
+        "blue": [
+          "matching_set"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_combat",
+          "ambidextrous",
+          "slippery"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "doug",
+      "standee": "res://assets/packs/cls_s1/sprites/survivors/cls_doug.webp"
+    },
+    "cls_elsa": {
+      "dashboard": null,
+      "id": "cls_elsa",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Elsa",
+      "packId": "modern_s2_tcm",
+      "series": "cls",
+      "set": "S2 Toxic City Mall",
+      "skillIds": {
+        "blue": [
+          "break_in"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "slippery"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action",
+          "two_zones_per_move"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "elsa",
+      "standee": null
+    },
+    "cls_grindlock": {
+      "dashboard": null,
+      "id": "cls_grindlock",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Grindlock",
+      "packId": "modern_s2_po",
+      "series": "cls",
+      "set": "S2 Prison Outbreak",
+      "skillIds": {
+        "blue": [
+          "taunt"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "slippery"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "is_that_all_youve_got",
+          "roll_6_plus_1_die_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "grindlock",
+      "standee": null
+    },
+    "cls_james": {
+      "dashboard": null,
+      "id": "cls_james",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "James",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "plus_1_max_range",
+          "fast_roping"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "sniper"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "reaper_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "james",
+      "standee": null
+    },
+    "cls_jane": {
+      "dashboard": null,
+      "id": "cls_jane",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jane",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_ranged"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "lucky"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action",
+          "gunslinger"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jane",
+      "standee": null
+    },
+    "cls_jeff": {
+      "dashboard": null,
+      "id": "cls_jeff",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jeff",
+      "packId": "modern_s3_an",
+      "series": "cls",
+      "set": "S3 Angry Neighbors",
+      "skillIds": {
+        "blue": [
+          "sniper"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "plus_1_max_range"
+        ],
+        "red": [
+          "plus_1_free_ranged_action",
+          "reaper_combat",
+          "tactician"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jeff",
+      "standee": null
+    },
+    "cls_joe": {
+      "dashboard": null,
+      "id": "cls_joe",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Joe",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "scavenger"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "reaper_combat"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "ambidextrous"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "joe",
+      "standee": null
+    },
+    "cls_josh": {
+      "dashboard": null,
+      "id": "cls_josh",
+      "idCard": "res://assets/packs/cls_s1/id_cards/cls_josh.webp",
+      "missingAssets": [],
+      "name": "Josh",
+      "packId": "cls_s1",
+      "series": "cls",
+      "set": "S1 Zombicide",
+      "skillIds": {
+        "blue": [
+          "slippery"
+        ],
+        "orange": [
+          "plus_1_die_melee",
+          "one_reroll_per_turn"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "plus_1_to_dice_roll_combat",
+          "lucky"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "josh",
+      "standee": "res://assets/packs/cls_s1/sprites/survivors/cls_josh.webp"
+    },
+    "cls_joshua": {
+      "dashboard": null,
+      "id": "cls_joshua",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Joshua",
+      "packId": "modern_s2_po",
+      "series": "cls",
+      "set": "S2 Prison Outbreak",
+      "skillIds": {
+        "blue": [
+          "lifesaver"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_ranged",
+          "born_leader"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "joshua",
+      "standee": null
+    },
+    "cls_julien": {
+      "dashboard": null,
+      "id": "cls_julien",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Julien",
+      "packId": "modern_s3_an",
+      "series": "cls",
+      "set": "S3 Angry Neighbors",
+      "skillIds": {
+        "blue": [
+          "steady_hand"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_ranged",
+          "hit_and_run"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "point_blank"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "julien",
+      "standee": null
+    },
+    "cls_kim": {
+      "dashboard": null,
+      "id": "cls_kim",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Kim",
+      "packId": "modern_s2_po",
+      "series": "cls",
+      "set": "S2 Prison Outbreak",
+      "skillIds": {
+        "blue": [
+          "lucky"
+        ],
+        "orange": [
+          "roll_6_plus_1_die_ranged",
+          "webbing"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "roll_6_plus_1_die_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "kim",
+      "standee": null
+    },
+    "cls_laurie": {
+      "dashboard": null,
+      "id": "cls_laurie",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Laurie",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "free_reload"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "webbing"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "laurie",
+      "standee": null
+    },
+    "cls_louise": {
+      "dashboard": null,
+      "id": "cls_louise",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Louise",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "search_plus_1_card",
+          "fast_roping"
+        ],
+        "orange": [
+          "plus_1_damage_combat",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "sniper"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "louise",
+      "standee": null
+    },
+    "cls_maddie": {
+      "dashboard": null,
+      "id": "cls_maddie",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Maddie",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "bloodlust_melee"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_melee",
+          "taunt"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "hit_and_run",
+          "roll_6_plus_1_die_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "maddie",
+      "standee": null
+    },
+    "cls_ned": {
+      "dashboard": null,
+      "id": "cls_ned",
+      "idCard": "res://assets/packs/cls_s1/id_cards/cls_ned.webp",
+      "missingAssets": [],
+      "name": "Ned",
+      "packId": "cls_s1",
+      "series": "cls",
+      "set": "S1 Zombicide",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_search_action"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_to_dice_roll_combat",
+          "tough"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ned",
+      "standee": "res://assets/packs/cls_s1/sprites/survivors/cls_ned.webp"
+    },
+    "cls_neema": {
+      "dashboard": null,
+      "id": "cls_neema",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Neema",
+      "packId": "modern_s2_tcm",
+      "series": "cls",
+      "set": "S2 Toxic City Mall",
+      "skillIds": {
+        "blue": [
+          "born_leader"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "is_that_all_youve_got"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_free_ranged_action",
+          "tough"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "neema",
+      "standee": null
+    },
+    "cls_parker": {
+      "dashboard": null,
+      "id": "cls_parker",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Parker",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "medic",
+          "helicopter_pilot"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "free_reload"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_max_range",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "parker",
+      "standee": null
+    },
+    "cls_phil": {
+      "dashboard": null,
+      "id": "cls_phil",
+      "idCard": "res://assets/packs/cls_s1/id_cards/cls_phil.webp",
+      "missingAssets": [],
+      "name": "Phil",
+      "packId": "cls_s1",
+      "series": "cls",
+      "set": "S1 Zombicide",
+      "skillIds": {
+        "blue": [
+          "starts_with_pistol"
+        ],
+        "orange": [
+          "plus_1_free_search_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "born_leader",
+          "sniper"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "phil",
+      "standee": "res://assets/packs/cls_s1/sprites/survivors/cls_phil.webp"
+    },
+    "cls_raoul": {
+      "dashboard": null,
+      "id": "cls_raoul",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Raoul",
+      "packId": "modern_s2_tcm",
+      "series": "cls",
+      "set": "S2 Toxic City Mall",
+      "skillIds": {
+        "blue": [
+          "webbing"
+        ],
+        "orange": [
+          "hoard",
+          "medic"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_free_ranged_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "raoul",
+      "standee": null
+    },
+    "cls_shannon": {
+      "dashboard": null,
+      "id": "cls_shannon",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Shannon",
+      "packId": "modern_s2_po",
+      "series": "cls",
+      "set": "S2 Prison Outbreak",
+      "skillIds": {
+        "blue": [
+          "point_blank"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "lucky"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "slippery"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "shannon",
+      "standee": null
+    },
+    "cls_terry": {
+      "dashboard": null,
+      "id": "cls_terry",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Terry",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_team_action",
+          "helicopter_pilot"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "distributor"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "is_that_all_youve_got",
+          "steady_hand"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "terry",
+      "standee": null
+    },
+    "cls_tiff": {
+      "dashboard": null,
+      "id": "cls_tiff",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Tiff",
+      "packId": "modern_s3_an",
+      "series": "cls",
+      "set": "S3 Angry Neighbors",
+      "skillIds": {
+        "blue": [
+          "starts_with_sub_mg"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "sniper"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_ranged_action",
+          "gunslinger"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "tiff",
+      "standee": null
+    },
+    "cls_travis": {
+      "dashboard": null,
+      "id": "cls_travis",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Travis",
+      "packId": "modern_s3_rm",
+      "series": "cls",
+      "set": "S3 Rue Morgue",
+      "skillIds": {
+        "blue": [
+          "reaper_combat",
+          "helicopter_pilot"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_ranged",
+          "hit_and_run"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "point_blank"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "travis",
+      "standee": null
+    },
+    "cls_wanda": {
+      "dashboard": null,
+      "id": "cls_wanda",
+      "idCard": "res://assets/packs/cls_s1/id_cards/cls_wanda.webp",
+      "missingAssets": [],
+      "name": "Wanda",
+      "packId": "cls_s1",
+      "series": "cls",
+      "set": "S1 Zombicide",
+      "skillIds": {
+        "blue": [
+          "two_zones_per_move"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_melee",
+          "slippery"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_move_action",
+          "plus_1_zone_per_move"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "wanda",
+      "standee": "res://assets/packs/cls_s1/sprites/survivors/cls_wanda.webp"
+    },
+    "cls_watts": {
+      "dashboard": null,
+      "id": "cls_watts",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Watts",
+      "packId": "modern_s2_po",
+      "series": "cls",
+      "set": "S2 Prison Outbreak",
+      "skillIds": {
+        "blue": [
+          "starts_with_baseball_bat"
+        ],
+        "orange": [
+          "plus_1_die_melee",
+          "shove"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "two_zones_per_move"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "watts",
+      "standee": null
+    },
+    "fan_ann": {
+      "dashboard": null,
+      "id": "fan_ann",
+      "idCard": "res://assets/packs/fan_bp/id_cards/fan_ann.webp",
+      "missingAssets": [],
+      "name": "Ann",
+      "packId": "fan_bp",
+      "series": "fan",
+      "set": "Black Plague",
+      "skillIds": {
+        "blue": [
+          "bloodlust_melee"
+        ],
+        "orange": [
+          "plus_1_free_magic_action",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "roll_6_plus_1_die_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ann",
+      "standee": "res://assets/packs/fan_bp/sprites/survivors/fan_ann.webp"
+    },
+    "fan_ariane": {
+      "dashboard": null,
+      "id": "fan_ariane",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Ariane",
+      "packId": "bp_wulfsburg",
+      "series": "fan",
+      "set": "Wulfsburg",
+      "skillIds": {
+        "blue": [
+          "jump"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_to_dice_roll_ranged",
+          "spellcaster"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ariane",
+      "standee": null
+    },
+    "fan_arnaud": {
+      "dashboard": null,
+      "id": "fan_arnaud",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Arnaud",
+      "packId": "bp_hero_box",
+      "series": "fan",
+      "set": "Hero Box",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_search_action"
+        ],
+        "orange": [
+          "plus_1_die_melee",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "iron_hide",
+          "reaper_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "arnaud",
+      "standee": null
+    },
+    "fan_asim": {
+      "dashboard": null,
+      "id": "fan_asim",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Asim",
+      "packId": "gh_core",
+      "series": "fan",
+      "set": "Green Horde",
+      "skillIds": {
+        "blue": [
+          "taunt"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_melee",
+          "bloodlust_melee",
+          "reaper_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "asim",
+      "standee": null
+    },
+    "fan_baldric": {
+      "dashboard": null,
+      "id": "fan_baldric",
+      "idCard": "res://assets/packs/fan_bp/id_cards/fan_baldric.webp",
+      "missingAssets": [],
+      "name": "Baldric",
+      "packId": "fan_bp",
+      "series": "fan",
+      "set": "Black Plague",
+      "skillIds": {
+        "blue": [
+          "spellcaster"
+        ],
+        "orange": [
+          "plus_1_free_magic_action",
+          "spellbook"
+        ],
+        "red": [
+          "plus_1_die_magic",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "baldric",
+      "standee": "res://assets/packs/fan_bp/sprites/survivors/fan_baldric.webp"
+    },
+    "fan_berin": {
+      "dashboard": null,
+      "id": "fan_berin",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Berin",
+      "packId": "gh_core",
+      "series": "fan",
+      "set": "Green Horde",
+      "skillIds": {
+        "blue": [
+          "shove"
+        ],
+        "orange": [
+          "plus_1_die_melee",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_free_combat_action",
+          "bloodlust_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "berin",
+      "standee": null
+    },
+    "fan_clovis": {
+      "dashboard": null,
+      "id": "fan_clovis",
+      "idCard": "res://assets/packs/fan_bp/id_cards/fan_clovis.webp",
+      "missingAssets": [],
+      "name": "Clovis",
+      "packId": "fan_bp",
+      "series": "fan",
+      "set": "Black Plague",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_melee"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "swordmaster"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "clovis",
+      "standee": "res://assets/packs/fan_bp/sprites/survivors/fan_clovis.webp"
+    },
+    "fan_doran": {
+      "dashboard": null,
+      "id": "fan_doran",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Doran",
+      "packId": "gh_friends_foes",
+      "series": "fan",
+      "set": "Friends and Foes",
+      "skillIds": {
+        "blue": [
+          "plus_1_to_dice_roll_magic"
+        ],
+        "orange": [
+          "plus_1_die_magic",
+          "spellbook"
+        ],
+        "red": [
+          "plus_1_die_magic",
+          "roll_6_plus_1_die_magic",
+          "spellcaster"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "doran",
+      "standee": null
+    },
+    "fan_dragomir": {
+      "dashboard": null,
+      "id": "fan_dragomir",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Dragomir",
+      "packId": "wd_core",
+      "series": "fan",
+      "set": "White Death",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_ranged",
+          "guards_plus_1_max_range"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "range_2_plus_1_damage_ranged"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_ranged",
+          "escalation_ranged",
+          "iron_hide"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "dragomir",
+      "standee": null
+    },
+    "fan_fengbao": {
+      "dashboard": null,
+      "id": "fan_fengbao",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Fengbao",
+      "packId": "wd_eternal_empire",
+      "series": "fan",
+      "set": "Eternal Empire",
+      "skillIds": {
+        "blue": [
+          "plus_2_dice_combat",
+          "guards_damage_2_ranged"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "hit_and_run"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action",
+          "marksman"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "fengbao",
+      "standee": null
+    },
+    "fan_glynda": {
+      "dashboard": null,
+      "id": "fan_glynda",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Glynda",
+      "packId": "bp_hero_box",
+      "series": "fan",
+      "set": "Hero Box",
+      "skillIds": {
+        "blue": [
+          "tough"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "iron_hide"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "glynda",
+      "standee": null
+    },
+    "fan_jenia": {
+      "dashboard": null,
+      "id": "fan_jenia",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jenia",
+      "packId": "wd_core",
+      "series": "fan",
+      "set": "White Death",
+      "skillIds": {
+        "blue": [
+          "search_2_cards",
+          "plus_1_free_guard_action"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action",
+          "born_leader"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jenia",
+      "standee": null
+    },
+    "fan_jianrui": {
+      "dashboard": null,
+      "id": "fan_jianrui",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jianrui",
+      "packId": "wd_eternal_empire",
+      "series": "fan",
+      "set": "Eternal Empire",
+      "skillIds": {
+        "blue": [
+          "damage_2_combat",
+          "plus_1_free_guard_action"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jianrui",
+      "standee": null
+    },
+    "fan_johannes": {
+      "dashboard": null,
+      "id": "fan_johannes",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Johannes",
+      "packId": "gh_core",
+      "series": "fan",
+      "set": "Green Horde",
+      "skillIds": {
+        "blue": [
+          "transmutation"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "red": [
+          "plus_1_free_ranged_action",
+          "plus_1_max_range",
+          "reaper_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "johannes",
+      "standee": null
+    },
+    "fan_julian": {
+      "dashboard": null,
+      "id": "fan_julian",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Julian",
+      "packId": "bp_hero_box",
+      "series": "fan",
+      "set": "Hero Box",
+      "skillIds": {
+        "blue": [
+          "hold_your_nose"
+        ],
+        "orange": [
+          "plus_1_damage_melee",
+          "hit_and_run"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "jump",
+          "reaper_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "julian",
+      "standee": null
+    },
+    "fan_kabral": {
+      "dashboard": null,
+      "id": "fan_kabral",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Kabral",
+      "packId": "gh_friends_foes",
+      "series": "fan",
+      "set": "Friends and Foes",
+      "skillIds": {
+        "blue": [
+          "shove"
+        ],
+        "orange": [
+          "barbarian",
+          "bloodlust_melee"
+        ],
+        "red": [
+          "plus_1_die_melee",
+          "plus_1_free_melee_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "kabral",
+      "standee": null
+    },
+    "fan_karl": {
+      "dashboard": null,
+      "id": "fan_karl",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Karl",
+      "packId": "bp_wulfsburg",
+      "series": "fan",
+      "set": "Wulfsburg",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_magic"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "spellcaster"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_max_range",
+          "marksman"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "karl",
+      "standee": null
+    },
+    "fan_katelyn": {
+      "dashboard": null,
+      "id": "fan_katelyn",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Katelyn",
+      "packId": "gh_friends_foes",
+      "series": "fan",
+      "set": "Friends and Foes",
+      "skillIds": {
+        "blue": [
+          "brother_in_arms_plus_1_die_combat"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "sprint"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "plus_1_free_combat_action",
+          "roll_6_plus_1_damage"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "katelyn",
+      "standee": null
+    },
+    "fan_lorna": {
+      "dashboard": null,
+      "id": "fan_lorna",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Lorna",
+      "packId": "wd_core",
+      "series": "fan",
+      "set": "White Death",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_move_action",
+          "guards_damage_2_ranged"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "freeze_combat"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "super_strength"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "lorna",
+      "standee": null
+    },
+    "fan_megan": {
+      "dashboard": null,
+      "id": "fan_megan",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Megan",
+      "packId": "gh_core",
+      "series": "fan",
+      "set": "Green Horde",
+      "skillIds": {
+        "blue": [
+          "double_casting"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "spellbook"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_magic",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "megan",
+      "standee": null
+    },
+    "fan_morrigan": {
+      "dashboard": null,
+      "id": "fan_morrigan",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Morrigan",
+      "packId": "bp_wulfsburg",
+      "series": "fan",
+      "set": "Wulfsburg",
+      "skillIds": {
+        "blue": [
+          "reaper_combat"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "spellcaster"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_to_dice_roll_magic",
+          "bloodlust_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "morrigan",
+      "standee": null
+    },
+    "fan_nelly": {
+      "dashboard": null,
+      "id": "fan_nelly",
+      "idCard": "res://assets/packs/fan_bp/id_cards/fan_nelly.webp",
+      "missingAssets": [],
+      "name": "Nelly",
+      "packId": "fan_bp",
+      "series": "fan",
+      "set": "Black Plague",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_move_action"
+        ],
+        "orange": [
+          "bloodlust_melee",
+          "slippery"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "nelly",
+      "standee": "res://assets/packs/fan_bp/sprites/survivors/fan_nelly.webp"
+    },
+    "fan_ogon": {
+      "dashboard": null,
+      "id": "fan_ogon",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Ogon",
+      "packId": "wd_core",
+      "series": "fan",
+      "set": "White Death",
+      "skillIds": {
+        "blue": [
+          "shove",
+          "guards_push"
+        ],
+        "orange": [
+          "bloodlust_melee",
+          "iron_hide"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "combat_reflexes",
+          "reaper_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ogon",
+      "standee": null
+    },
+    "fan_rolf": {
+      "dashboard": null,
+      "id": "fan_rolf",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Rolf",
+      "packId": "gh_core",
+      "series": "fan",
+      "set": "Green Horde",
+      "skillIds": {
+        "blue": [
+          "bloodlust_melee"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "jump"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "battle_rage",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "rolf",
+      "standee": null
+    },
+    "fan_samson": {
+      "dashboard": null,
+      "id": "fan_samson",
+      "idCard": "res://assets/packs/fan_bp/id_cards/fan_samson.webp",
+      "missingAssets": [],
+      "name": "Samson",
+      "packId": "fan_bp",
+      "series": "fan",
+      "set": "Black Plague",
+      "skillIds": {
+        "blue": [
+          "iron_hide"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_free_combat_action",
+          "barbarian"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "samson",
+      "standee": "res://assets/packs/fan_bp/sprites/survivors/fan_samson.webp"
+    },
+    "fan_sarnai": {
+      "dashboard": null,
+      "id": "fan_sarnai",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Sarnaï",
+      "packId": "wd_core",
+      "series": "fan",
+      "set": "White Death",
+      "skillIds": {
+        "blue": [
+          "spellcaster",
+          "guards_slippery"
+        ],
+        "orange": [
+          "plus_1_max_range",
+          "freeze_magic"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "double_casting",
+          "spellbook"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "sarnai",
+      "standee": null
+    },
+    "fan_seli": {
+      "dashboard": null,
+      "id": "fan_seli",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Seli",
+      "packId": "gh_core",
+      "series": "fan",
+      "set": "Green Horde",
+      "skillIds": {
+        "blue": [
+          "jump"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "hit_and_run"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "roll_6_plus_1_die_combat",
+          "zombie_link"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "seli",
+      "standee": null
+    },
+    "fan_shao": {
+      "dashboard": null,
+      "id": "fan_shao",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Shao",
+      "packId": "wd_eternal_empire",
+      "series": "fan",
+      "set": "Eternal Empire",
+      "skillIds": {
+        "blue": [
+          "jump",
+          "guards_evade"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "shove"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_melee_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "shao",
+      "standee": null
+    },
+    "fan_silas": {
+      "dashboard": null,
+      "id": "fan_silas",
+      "idCard": "res://assets/packs/fan_bp/id_cards/fan_silas.webp",
+      "missingAssets": [],
+      "name": "Silas",
+      "packId": "fan_bp",
+      "series": "fan",
+      "set": "Black Plague",
+      "skillIds": {
+        "blue": [
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "point_blank"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action",
+          "iron_rain"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "silas",
+      "standee": "res://assets/packs/fan_bp/sprites/survivors/fan_silas.webp"
+    },
+    "fan_solveig": {
+      "dashboard": null,
+      "id": "fan_solveig",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Solveig",
+      "packId": "gh_friends_foes",
+      "series": "fan",
+      "set": "Friends and Foes",
+      "skillIds": {
+        "blue": [
+          "born_leader"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "brother_in_arms_iron_hide"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee",
+          "bloodlust_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "solveig",
+      "standee": null
+    },
+    "fan_sylvia": {
+      "dashboard": null,
+      "id": "fan_sylvia",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Sylvia",
+      "packId": "bp_hero_box",
+      "series": "fan",
+      "set": "Hero Box",
+      "skillIds": {
+        "blue": [
+          "taunt"
+        ],
+        "orange": [
+          "swordmaster",
+          "reaper_melee"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "sylvia",
+      "standee": null
+    },
+    "fan_theo": {
+      "dashboard": null,
+      "id": "fan_theo",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Theo",
+      "packId": "bp_wulfsburg",
+      "series": "fan",
+      "set": "Wulfsburg",
+      "skillIds": {
+        "blue": [
+          "sprint"
+        ],
+        "orange": [
+          "plus_1_die_melee",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "charge",
+          "marksman"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "theo",
+      "standee": null
+    },
+    "fan_tucker": {
+      "dashboard": null,
+      "id": "fan_tucker",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Tucker",
+      "packId": "bp_hero_box",
+      "series": "fan",
+      "set": "Hero Box",
+      "skillIds": {
+        "blue": [
+          "shove"
+        ],
+        "orange": [
+          "lucky",
+          "spellcaster"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "free_reload"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "tucker",
+      "standee": null
+    },
+    "fan_yasuke": {
+      "dashboard": null,
+      "id": "fan_yasuke",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Yasuke",
+      "packId": "wd_core",
+      "series": "fan",
+      "set": "White Death",
+      "skillIds": {
+        "blue": [
+          "freeze_melee",
+          "guards_damage_2_melee"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "hit_and_run"
+        ],
+        "red": [
+          "bloodlust_melee",
+          "jump",
+          "plus_1_damage_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "yasuke",
+      "standee": null
+    },
+    "fan_yinying": {
+      "dashboard": null,
+      "id": "fan_yinying",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Yinying",
+      "packId": "wd_eternal_empire",
+      "series": "fan",
+      "set": "Eternal Empire",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_melee_action",
+          "guards_damage_2_melee"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_melee",
+          "bloodlust_melee"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "sprint",
+          "super_strength"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "yinying",
+      "standee": null
+    },
+    "fan_zhi_shen": {
+      "dashboard": null,
+      "id": "fan_zhi_shen",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Zhi Shen",
+      "packId": "wd_eternal_empire",
+      "series": "fan",
+      "set": "Eternal Empire",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_magic_action",
+          "guards_plus_1_max_range"
+        ],
+        "orange": [
+          "plus_1_damage_magic",
+          "spellcaster"
+        ],
+        "red": [
+          "plus_1_die_magic",
+          "plus_1_free_enchantment_action",
+          "plus_1_free_magic_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "zhi_shen",
+      "standee": null
+    },
+    "fan_zhi_yang": {
+      "dashboard": null,
+      "id": "fan_zhi_yang",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Zhi Yang",
+      "packId": "wd_eternal_empire",
+      "series": "fan",
+      "set": "Eternal Empire",
+      "skillIds": {
+        "blue": [
+          "plus_1_to_dice_roll_combat",
+          "guards_push"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_free_magic_action",
+          "plus_1_free_melee_action",
+          "plus_1_free_move_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "zhi_yang",
+      "standee": null
+    },
+    "m2e_amy_2": {
+      "dashboard": null,
+      "id": "m2e_amy_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Amy",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_move_action"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "plus_1_free_ranged_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_to_dice_roll_combat",
+          "medic"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "amy_2",
+      "standee": null
+    },
+    "m2e_angelo": {
+      "dashboard": null,
+      "id": "m2e_angelo",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Angelo",
+      "packId": "m2e_washington_zc",
+      "series": "m2e",
+      "set": "Washington ZC",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_all_out_ranged_action"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "bia_plus_1_free_combat_action"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_combat",
+          "bia_plus_1_die_combat",
+          "sniper"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "angelo",
+      "standee": null
+    },
+    "m2e_anton_2": {
+      "dashboard": null,
+      "id": "m2e_anton_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Anton",
+      "packId": "m2e_washington_zc",
+      "series": "m2e",
+      "set": "Washington ZC",
+      "skillIds": {
+        "blue": [
+          "all_out_plus_1_die_ranged"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "all_out_plus_1_damage_ranged"
+        ],
+        "red": [
+          "plus_1_free_all_out_combat_action",
+          "all_out_plus_1_free_combat_action",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "anton_2",
+      "standee": null
+    },
+    "m2e_ashley": {
+      "dashboard": null,
+      "id": "m2e_ashley",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Ashley",
+      "packId": "m2e_washington_zc",
+      "series": "m2e",
+      "set": "Washington ZC",
+      "skillIds": {
+        "blue": [
+          "all_out_plus_1_die_melee"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "shove"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ashley",
+      "standee": null
+    },
+    "m2e_bunny_g": {
+      "dashboard": null,
+      "id": "m2e_bunny_g",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Bunny G",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "lucky"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_melee",
+          "jump"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_free_combat_action",
+          "roll_6_plus_1_die_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "bunny_g",
+      "standee": null
+    },
+    "m2e_crazy_ned": {
+      "dashboard": null,
+      "id": "m2e_crazy_ned",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Crazy Ned",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_search_action"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_to_dice_roll_combat",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "crazy_ned",
+      "standee": null
+    },
+    "m2e_dona_cacilda": {
+      "dashboard": null,
+      "id": "m2e_dona_cacilda",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Dona Cacilda",
+      "packId": "m2e_rio_z_janeiro",
+      "series": "m2e",
+      "set": "Rio Z Janeiro",
+      "skillIds": {
+        "blue": [
+          "blessed"
+        ],
+        "orange": [
+          "reaper_ranged",
+          "plus_1_damage_ranged"
+        ],
+        "red": [
+          "field_medic",
+          "hold_your_nose",
+          "low_profile"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "dona_cacilda",
+      "standee": null
+    },
+    "m2e_doug_2": {
+      "dashboard": null,
+      "id": "m2e_doug_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Doug",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "matching_set"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_combat",
+          "ambidextrous",
+          "slippery"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "doug_2",
+      "standee": null
+    },
+    "m2e_eliete": {
+      "dashboard": null,
+      "id": "m2e_eliete",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Eliete",
+      "packId": "m2e_rio_z_janeiro",
+      "series": "m2e",
+      "set": "Rio Z Janeiro",
+      "skillIds": {
+        "blue": [
+          "capoeira_fighter"
+        ],
+        "orange": [
+          "escalation_melee",
+          "roll_6_plus_1_damage_melee"
+        ],
+        "red": [
+          "roll_6_plus_1_die_combat",
+          "tough",
+          "charge"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "eliete",
+      "standee": null
+    },
+    "m2e_elle": {
+      "dashboard": null,
+      "id": "m2e_elle",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Elle",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "sniper"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "plus_1_free_ranged_action"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "elle",
+      "standee": null
+    },
+    "m2e_fred_2": {
+      "dashboard": null,
+      "id": "m2e_fred_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Fred",
+      "packId": "m2e_pariz",
+      "series": "m2e",
+      "set": "PariZ",
+      "skillIds": {
+        "blue": [
+          "lifesaver"
+        ],
+        "orange": [
+          "combat_reflexes",
+          "field_medic"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee",
+          "escalation_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "fred_2",
+      "standee": null
+    },
+    "m2e_jacquin": {
+      "dashboard": null,
+      "id": "m2e_jacquin",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jacquin",
+      "packId": "m2e_pariz",
+      "series": "m2e",
+      "set": "PariZ",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_all_out_combat_action"
+        ],
+        "orange": [
+          "ignore_1_break",
+          "night_vision"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_move_action",
+          "ambidextrous"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jacquin",
+      "standee": null
+    },
+    "m2e_javier": {
+      "dashboard": null,
+      "id": "m2e_javier",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Javier",
+      "packId": "m2e_fort_hendrix",
+      "series": "m2e",
+      "set": "Fort Hendrix",
+      "skillIds": {
+        "blue": [
+          "all_out_ranged_damage_2"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "double_all_out_dice"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "hit_and_run",
+          "ignore_1_break"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "javier",
+      "standee": null
+    },
+    "m2e_josh_2": {
+      "dashboard": null,
+      "id": "m2e_josh_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Josh",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "slippery"
+        ],
+        "orange": [
+          "plus_1_die_melee",
+          "plus_1_free_combat_action"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "plus_1_to_dice_roll_combat",
+          "lucky"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "josh_2",
+      "standee": null
+    },
+    "m2e_justin": {
+      "dashboard": null,
+      "id": "m2e_justin",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Justin",
+      "packId": "m2e_washington_zc",
+      "series": "m2e",
+      "set": "Washington ZC",
+      "skillIds": {
+        "blue": [
+          "jack_of_all_trades"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "all_out_plus_1_die_combat"
+        ],
+        "red": [
+          "all_out_plus_1_to_dice_roll_combat",
+          "bloodlust_melee",
+          "lucky"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "justin",
+      "standee": null
+    },
+    "m2e_karl_3": {
+      "dashboard": null,
+      "id": "m2e_karl_3",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Karl",
+      "packId": "m2e_fort_hendrix",
+      "series": "m2e",
+      "set": "Fort Hendrix",
+      "skillIds": {
+        "blue": [
+          "sniper"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "all_out_plus_1_die_combat"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "reaper_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "karl_3",
+      "standee": null
+    },
+    "m2e_lili": {
+      "dashboard": null,
+      "id": "m2e_lili",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Lili",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "plus_1_max_range"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "sprint"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action",
+          "plus_1_to_dice_roll_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "lili",
+      "standee": null
+    },
+    "m2e_lou": {
+      "dashboard": null,
+      "id": "m2e_lou",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Lou",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "charge"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "plus_1_free_ranged_action",
+          "medic"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "lou",
+      "standee": null
+    },
+    "m2e_louise_2": {
+      "dashboard": null,
+      "id": "m2e_louise_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Louise",
+      "packId": "m2e_pariz",
+      "series": "m2e",
+      "set": "PariZ",
+      "skillIds": {
+        "blue": [
+          "camaraderie"
+        ],
+        "orange": [
+          "roll_6_plus_1_damage_combat",
+          "taunt"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "full_auto",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "louise_2",
+      "standee": null
+    },
+    "m2e_marian": {
+      "dashboard": null,
+      "id": "m2e_marian",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Marian",
+      "packId": "m2e_fort_hendrix",
+      "series": "m2e",
+      "set": "Fort Hendrix",
+      "skillIds": {
+        "blue": [
+          "field_medic"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "all_out_plus_1_damage_melee"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee",
+          "lifesaver"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "marian",
+      "standee": null
+    },
+    "m2e_marianne": {
+      "dashboard": null,
+      "id": "m2e_marianne",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Marianne",
+      "packId": "m2e_pariz",
+      "series": "m2e",
+      "set": "PariZ",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_melee"
+        ],
+        "orange": [
+          "born_leader",
+          "charge"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "ambidextrous",
+          "bia_plus_1_free_combat_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "marianne",
+      "standee": null
+    },
+    "m2e_mc_jordim": {
+      "dashboard": null,
+      "id": "m2e_mc_jordim",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "MC Jordim",
+      "packId": "m2e_rio_z_janeiro",
+      "series": "m2e",
+      "set": "Rio Z Janeiro",
+      "skillIds": {
+        "blue": [
+          "shine_in_darkness"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "roll_6_plus_1_damage_melee"
+        ],
+        "red": [
+          "lucky",
+          "taunt",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "mc_jordim",
+      "standee": null
+    },
+    "m2e_michelle": {
+      "dashboard": null,
+      "id": "m2e_michelle",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Michelle",
+      "packId": "m2e_fort_hendrix",
+      "series": "m2e",
+      "set": "Fort Hendrix",
+      "skillIds": {
+        "blue": [
+          "spare_parts"
+        ],
+        "orange": [
+          "charge",
+          "double_all_out_dice"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "roll_6_plus_1_damage_combat",
+          "taunt"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "michelle",
+      "standee": null
+    },
+    "m2e_mindy": {
+      "dashboard": null,
+      "id": "m2e_mindy",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Mindy",
+      "packId": "m2e_washington_zc",
+      "series": "m2e",
+      "set": "Washington ZC",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_all_out_melee_action"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "double_all_out_dice"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "all_out_bloodlust_melee",
+          "melee_damage_2"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "mindy",
+      "standee": null
+    },
+    "m2e_nadia": {
+      "dashboard": null,
+      "id": "m2e_nadia",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Nadia",
+      "packId": "m2e_pariz",
+      "series": "m2e",
+      "set": "PariZ",
+      "skillIds": {
+        "blue": [
+          "night_vision"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_ranged",
+          "lucky"
+        ],
+        "red": [
+          "plus_1_damage_ranged",
+          "plus_1_free_all_out_combat_action",
+          "reaper_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "nadia",
+      "standee": null
+    },
+    "m2e_ney": {
+      "dashboard": null,
+      "id": "m2e_ney",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Ney",
+      "packId": "m2e_rio_z_janeiro",
+      "series": "m2e",
+      "set": "Rio Z Janeiro",
+      "skillIds": {
+        "blue": [
+          "sprint"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "shove",
+          "sidestep",
+          "slippery"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ney",
+      "standee": null
+    },
+    "m2e_odin": {
+      "dashboard": null,
+      "id": "m2e_odin",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Odin",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_melee"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_die_melee",
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "odin",
+      "standee": null
+    },
+    "m2e_ostara": {
+      "dashboard": null,
+      "id": "m2e_ostara",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Ostara",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "can_search_more_than_once"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_ranged",
+          "slippery"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ostara",
+      "standee": null
+    },
+    "m2e_riley": {
+      "dashboard": null,
+      "id": "m2e_riley",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Riley",
+      "packId": "m2e_fort_hendrix",
+      "series": "m2e",
+      "set": "Fort Hendrix",
+      "skillIds": {
+        "blue": [
+          "all_out_plus_1_die_melee"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "all_out_plus_1_free_ranged_action"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_max_range",
+          "all_out_plus_1_to_dice_roll_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "riley",
+      "standee": null
+    },
+    "m2e_steven": {
+      "dashboard": null,
+      "id": "m2e_steven",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Steven",
+      "packId": "m2e_rio_z_janeiro",
+      "series": "m2e",
+      "set": "Rio Z Janeiro",
+      "skillIds": {
+        "blue": [
+          "master_planner"
+        ],
+        "orange": [
+          "bloodlust_combat",
+          "roll_6_plus_1_die_combat"
+        ],
+        "red": [
+          "distributor",
+          "lifesaver",
+          "zombie_link"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "steven",
+      "standee": null
+    },
+    "m2e_tess": {
+      "dashboard": null,
+      "id": "m2e_tess",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Tess",
+      "packId": "m2e_washington_zc",
+      "series": "m2e",
+      "set": "Washington ZC",
+      "skillIds": {
+        "blue": [
+          "all_out_bloodlust_melee"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "sprint"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_free_ranged_action",
+          "all_out_plus_1_free_combat_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "tess",
+      "standee": null
+    },
+    "m2e_tiger_sam": {
+      "dashboard": null,
+      "id": "m2e_tiger_sam",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Tiger Sam",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_ranged"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "sniper"
+        ],
+        "red": [
+          "plus_1_damage_ranged",
+          "plus_1_free_combat_action",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "tiger_sam",
+      "standee": null
+    },
+    "m2e_vivi": {
+      "dashboard": null,
+      "id": "m2e_vivi",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Vivi",
+      "packId": "m2e_rio_z_janeiro",
+      "series": "m2e",
+      "set": "Rio Z Janeiro",
+      "skillIds": {
+        "blue": [
+          "good_eye"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_combat",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "hoard",
+          "two_cocktails_better_than_one",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "vivi",
+      "standee": null
+    },
+    "m2e_wanda_2": {
+      "dashboard": null,
+      "id": "m2e_wanda_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Wanda",
+      "packId": "m2e_core",
+      "series": "m2e",
+      "set": "2nd Edition",
+      "skillIds": {
+        "blue": [
+          "sprint"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_melee",
+          "slippery"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_melee_action",
+          "plus_1_free_move_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "wanda_2",
+      "standee": null
+    },
+    "m2e_wayne": {
+      "dashboard": null,
+      "id": "m2e_wayne",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Wayne",
+      "packId": "m2e_fort_hendrix",
+      "series": "m2e",
+      "set": "Fort Hendrix",
+      "skillIds": {
+        "blue": [
+          "shove"
+        ],
+        "orange": [
+          "all_out_plus_1_die_combat",
+          "charge"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "ambidextrous",
+          "taunt"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "wayne",
+      "standee": null
+    },
+    "m2e_yanis": {
+      "dashboard": null,
+      "id": "m2e_yanis",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Yanis",
+      "packId": "m2e_pariz",
+      "series": "m2e",
+      "set": "PariZ",
+      "skillIds": {
+        "blue": [
+          "parrying_blow"
+        ],
+        "orange": [
+          "jump",
+          "reaper_melee"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "ignore_1_break",
+          "slippery"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "yanis",
+      "standee": null
+    },
+    "sci_andrei": {
+      "dashboard": null,
+      "id": "sci_andrei",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Andrei",
+      "packId": "scifi_black_ops",
+      "series": "sci",
+      "set": "Black Ops",
+      "skillIds": {
+        "blue": [
+          "taunt"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "shove"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "hit_and_run",
+          "remote_control_all"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "andrei",
+      "standee": null
+    },
+    "sci_baraka": {
+      "dashboard": null,
+      "id": "sci_baraka",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Baraka",
+      "packId": "scifi_invader",
+      "series": "sci",
+      "set": "Invader",
+      "skillIds": {
+        "blue": [
+          "lucky"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "remote_control_sentry_gun"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "remote_control_bot",
+          "sniper"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "baraka",
+      "standee": null
+    },
+    "sci_cole": {
+      "dashboard": null,
+      "id": "sci_cole",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Cole",
+      "packId": "scifi_invader",
+      "series": "sci",
+      "set": "Invader",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_search_action"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "remote_control_all"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "cole",
+      "standee": null
+    },
+    "sci_drake": {
+      "dashboard": null,
+      "id": "sci_drake",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Drake",
+      "packId": "scifi_dark_side",
+      "series": "sci",
+      "set": "Dark Side",
+      "skillIds": {
+        "blue": [
+          "auto_repair"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "escalation_ranged"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_ranged",
+          "remote_control_sentry_gun",
+          "roll_6_plus_1_die_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "drake",
+      "standee": null
+    },
+    "sci_fiona": {
+      "dashboard": null,
+      "id": "sci_fiona",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Fiona",
+      "packId": "scifi_black_ops",
+      "series": "sci",
+      "set": "Black Ops",
+      "skillIds": {
+        "blue": [
+          "zero_g_run"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "remote_control_bot"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_move_action",
+          "lucky"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "fiona",
+      "standee": null
+    },
+    "sci_jared": {
+      "dashboard": null,
+      "id": "sci_jared",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jared",
+      "packId": "scifi_invader",
+      "series": "sci",
+      "set": "Invader",
+      "skillIds": {
+        "blue": [
+          "shove"
+        ],
+        "orange": [
+          "plus_1_die_melee",
+          "charge"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jared",
+      "standee": null
+    },
+    "sci_jean": {
+      "dashboard": null,
+      "id": "sci_jean",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jean",
+      "packId": "scifi_black_ops",
+      "series": "sci",
+      "set": "Black Ops",
+      "skillIds": {
+        "blue": [
+          "born_leader"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "remote_control_sentry_gun"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat",
+          "charge"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jean",
+      "standee": null
+    },
+    "sci_kyle": {
+      "dashboard": null,
+      "id": "sci_kyle",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Kyle",
+      "packId": "scifi_black_ops",
+      "series": "sci",
+      "set": "Black Ops",
+      "skillIds": {
+        "blue": [
+          "enhanced_senses"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_ranged",
+          "remote_control_sentry_gun"
+        ],
+        "red": [
+          "plus_1_free_ranged_action",
+          "ironclad_worker",
+          "tough"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "kyle",
+      "standee": null
+    },
+    "sci_magnus": {
+      "dashboard": null,
+      "id": "sci_magnus",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Magnus",
+      "packId": "scifi_invader",
+      "series": "sci",
+      "set": "Invader",
+      "skillIds": {
+        "blue": [
+          "starts_with_6_armor_points"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "remote_control_all",
+          "unstoppable"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "magnus",
+      "standee": null
+    },
+    "sci_maria": {
+      "dashboard": null,
+      "id": "sci_maria",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Maria",
+      "packId": "scifi_black_ops",
+      "series": "sci",
+      "set": "Black Ops",
+      "skillIds": {
+        "blue": [
+          "combat_reflexes"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "enhanced_senses"
+        ],
+        "red": [
+          "plus_1_free_ranged_action",
+          "plus_1_to_dice_roll_melee",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "maria",
+      "standee": null
+    },
+    "sci_miles": {
+      "dashboard": null,
+      "id": "sci_miles",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Miles",
+      "packId": "scifi_dark_side",
+      "series": "sci",
+      "set": "Dark Side",
+      "skillIds": {
+        "blue": [
+          "zero_g_run"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "remote_control_bot"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_move_action",
+          "lucky"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "miles",
+      "standee": null
+    },
+    "sci_miranda": {
+      "dashboard": null,
+      "id": "sci_miranda",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Miranda",
+      "packId": "scifi_dark_side",
+      "series": "sci",
+      "set": "Dark Side",
+      "skillIds": {
+        "blue": [
+          "combat_reflexes"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "charge",
+          "remote_control_bot"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "miranda",
+      "standee": null
+    },
+    "sci_mitsuki": {
+      "dashboard": null,
+      "id": "sci_mitsuki",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Mitsuki",
+      "packId": "scifi_invader",
+      "series": "sci",
+      "set": "Invader",
+      "skillIds": {
+        "blue": [
+          "remote_control_bot"
+        ],
+        "orange": [
+          "plus_1_free_machine_action",
+          "plus_1_free_move_action"
+        ],
+        "red": [
+          "plus_1_free_ranged_action",
+          "plus_1_to_dice_roll_ranged",
+          "sprint"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "mitsuki",
+      "standee": null
+    },
+    "sci_radka": {
+      "dashboard": null,
+      "id": "sci_radka",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Radka",
+      "packId": "scifi_dark_side",
+      "series": "sci",
+      "set": "Dark Side",
+      "skillIds": {
+        "blue": [
+          "search_2_cards"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "remote_control_all"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_move_action",
+          "unstoppable"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "radka",
+      "standee": null
+    },
+    "sci_reese": {
+      "dashboard": null,
+      "id": "sci_reese",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Reese",
+      "packId": "scifi_dark_side",
+      "series": "sci",
+      "set": "Dark Side",
+      "skillIds": {
+        "blue": [
+          "point_blank"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "shove"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_ranged",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "reese",
+      "standee": null
+    },
+    "sci_solomon": {
+      "dashboard": null,
+      "id": "sci_solomon",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Solomon",
+      "packId": "scifi_black_ops",
+      "series": "sci",
+      "set": "Black Ops",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_melee"
+        ],
+        "orange": [
+          "bloodlust_melee",
+          "medic"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee",
+          "point_blank"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "solomon",
+      "standee": null
+    },
+    "sci_umkos": {
+      "dashboard": null,
+      "id": "sci_umkos",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Umkos",
+      "packId": "scifi_dark_side",
+      "series": "sci",
+      "set": "Dark Side",
+      "skillIds": {
+        "blue": [
+          "enhanced_senses"
+        ],
+        "orange": [
+          "plus_1_free_combat_action",
+          "remote_control_bot"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_free_ranged_action",
+          "remote_control_sentry_gun"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "umkos",
+      "standee": null
+    },
+    "sci_vivian": {
+      "dashboard": null,
+      "id": "sci_vivian",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Vivian",
+      "packId": "scifi_invader",
+      "series": "sci",
+      "set": "Invader",
+      "skillIds": {
+        "blue": [
+          "taunt"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "remote_control_bot"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_ranged_action",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "vivian",
+      "standee": null
+    },
+    "wes_abbie": {
+      "dashboard": null,
+      "id": "wes_abbie",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Abbie",
+      "packId": "western_running_wild",
+      "series": "wes",
+      "set": "Running Wild",
+      "skillIds": {
+        "blue": [
+          "rider_plus_1_to_dice_roll_melee"
+        ],
+        "orange": [
+          "plus_1_charge_per_turn",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "charge_damage_3"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "abbie",
+      "standee": null
+    },
+    "wes_anthony": {
+      "dashboard": null,
+      "id": "wes_anthony",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Anthony",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_melee"
+        ],
+        "orange": [
+          "plus_1_to_dice_roll_melee",
+          "full_steam_super_strength"
+        ],
+        "red": [
+          "plus_1_die_melee",
+          "plus_1_free_melee_action",
+          "double_steam_dice"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "anthony",
+      "standee": null
+    },
+    "wes_bonnie": {
+      "dashboard": null,
+      "id": "wes_bonnie",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Bonnie",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_rifle"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "double_steam_dice_rifle"
+        ],
+        "red": [
+          "plus_1_to_dice_roll_ranged",
+          "marksman",
+          "steam_derivation"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "bonnie",
+      "standee": null
+    },
+    "wes_carl": {
+      "dashboard": null,
+      "id": "wes_carl",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Carl",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "plus_1_damage_melee"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "reaper_combat"
+        ],
+        "red": [
+          "plus_1_charge_per_turn",
+          "plus_1_to_dice_roll_combat",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "carl",
+      "standee": null
+    },
+    "wes_conception": {
+      "dashboard": null,
+      "id": "wes_conception",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Concepción",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "vr_plus_1_to_dice_roll"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "plus_1_free_vade_retro"
+        ],
+        "red": [
+          "roll_6_plus_1_damage_combat",
+          "roll_6_plus_1_die_combat",
+          "sprint"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "conception",
+      "standee": null
+    },
+    "wes_emilia": {
+      "dashboard": null,
+      "id": "wes_emilia",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Emilia",
+      "packId": "western_running_wild",
+      "series": "wes",
+      "set": "Running Wild",
+      "skillIds": {
+        "blue": [
+          "rider_plus_1_max_range"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "class_townsfolk"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "emilia",
+      "standee": null
+    },
+    "wes_hanna": {
+      "dashboard": null,
+      "id": "wes_hanna",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Hanna",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "marksman"
+        ],
+        "orange": [
+          "plus_1_damage_rifle",
+          "plus_1_free_ranged_action"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "hanna",
+      "standee": null
+    },
+    "wes_henry": {
+      "dashboard": null,
+      "id": "wes_henry",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Henry",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "plus_1_charge_per_turn"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "red": [
+          "ironclad_abomination",
+          "roll_6_plus_1_die_melee",
+          "sprint"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "henry",
+      "standee": null
+    },
+    "wes_jean_2": {
+      "dashboard": null,
+      "id": "wes_jean_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jean",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "roll_6_plus_1_damage_melee"
+        ],
+        "orange": [
+          "class_brawler",
+          "full_steam_plus_1_to_dice_roll_melee"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_free_move_action",
+          "full_steam_plus_1_damage_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jean_2",
+      "standee": null
+    },
+    "wes_jeb": {
+      "dashboard": null,
+      "id": "wes_jeb",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jeb",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "point_blank"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "class_brawler"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_free_move_action",
+          "shove"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jeb",
+      "standee": null
+    },
+    "wes_jimmy": {
+      "dashboard": null,
+      "id": "wes_jimmy",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Jimmy",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "plus_1_max_range"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "class_gunslinger"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_ranged",
+          "class_brawler"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "jimmy",
+      "standee": null
+    },
+    "wes_kassey": {
+      "dashboard": null,
+      "id": "wes_kassey",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Kassey",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "charge_plus_1_zone"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "plus_1_to_dice_roll_charge"
+        ],
+        "red": [
+          "plus_1_charge_per_turn",
+          "plus_1_die_combat",
+          "plus_1_free_combat_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "kassey",
+      "standee": null
+    },
+    "wes_lee": {
+      "dashboard": null,
+      "id": "wes_lee",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Lee",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_fanning"
+        ],
+        "orange": [
+          "double_steam_dice",
+          "lucky"
+        ],
+        "red": [
+          "plus_1_free_move_action",
+          "plus_1_free_ranged_action",
+          "full_steam_plus_1_damage_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "lee",
+      "standee": null
+    },
+    "wes_leonard": {
+      "dashboard": null,
+      "id": "wes_leonard",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Leonard",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "inventor"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "plus_1_free_refill"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "double_steam_dice",
+          "hit_and_run"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "leonard",
+      "standee": null
+    },
+    "wes_marilyn": {
+      "dashboard": null,
+      "id": "wes_marilyn",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Marilyn",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_refill"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "double_steam_dice"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_to_dice_roll_ranged",
+          "full_steam_plus_1_free_combat_action"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "marilyn",
+      "standee": null
+    },
+    "wes_may": {
+      "dashboard": null,
+      "id": "wes_may",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "May",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "hit_and_run"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "plus_1_free_melee_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "jump"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "may",
+      "standee": null
+    },
+    "wes_meg": {
+      "dashboard": null,
+      "id": "wes_meg",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Meg",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "plus_1_free_reload"
+        ],
+        "orange": [
+          "plus_1_die_ranged",
+          "class_townsfolk"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_ranged_action",
+          "plus_1_max_range"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "meg",
+      "standee": null
+    },
+    "wes_mitchell": {
+      "dashboard": null,
+      "id": "wes_mitchell",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Mitchell",
+      "packId": "western_running_wild",
+      "series": "wes",
+      "set": "Running Wild",
+      "skillIds": {
+        "blue": [
+          "rider_plus_1_free_pistol_action"
+        ],
+        "orange": [
+          "plus_1_die_combat",
+          "fanning_plus_1_free_reload"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "plus_1_max_range",
+          "fanning_plus_1_damage"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "mitchell",
+      "standee": null
+    },
+    "wes_molly": {
+      "dashboard": null,
+      "id": "wes_molly",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Molly",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "plus_1_die_pistol"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "plus_1_max_range"
+        ],
+        "red": [
+          "plus_1_die_pistol",
+          "lucky",
+          "roll_6_plus_1_damage_ranged"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "molly",
+      "standee": null
+    },
+    "wes_nikolas": {
+      "dashboard": null,
+      "id": "wes_nikolas",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Nikolas",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "full_steam_plus_1_die_combat"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "plus_1_steam_reroll"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_free_ranged_action",
+          "full_steam_plus_1_to_dice_roll_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "nikolas",
+      "standee": null
+    },
+    "wes_nora": {
+      "dashboard": null,
+      "id": "wes_nora",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Nora",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "sprint"
+        ],
+        "orange": [
+          "plus_1_die_rifle",
+          "plus_1_steam_reroll"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "full_steam_roll_6_plus_1_die_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "nora",
+      "standee": null
+    },
+    "wes_ollie": {
+      "dashboard": null,
+      "id": "wes_ollie",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Ollie",
+      "packId": "western_running_wild",
+      "series": "wes",
+      "set": "Running Wild",
+      "skillIds": {
+        "blue": [
+          "rider_plus_1_free_rifle_action"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "marksman"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "plus_1_free_reload",
+          "lucky"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "ollie",
+      "standee": null
+    },
+    "wes_pablito": {
+      "dashboard": null,
+      "id": "wes_pablito",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Pablito",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "dual_expert"
+        ],
+        "orange": [
+          "plus_1_damage_pistol",
+          "plus_1_die_pistol"
+        ],
+        "red": [
+          "plus_1_free_ranged_action",
+          "explosives_expert",
+          "quick_draw"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "pablito",
+      "standee": null
+    },
+    "wes_richard_2": {
+      "dashboard": null,
+      "id": "wes_richard_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Richard",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "full_steam_plus_1_free_charge"
+        ],
+        "orange": [
+          "plus_1_free_move_action",
+          "roll_6_plus_1_damage_melee"
+        ],
+        "red": [
+          "plus_1_free_melee_action",
+          "plus_1_steam_reroll",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "richard_2",
+      "standee": null
+    },
+    "wes_roberto": {
+      "dashboard": null,
+      "id": "wes_roberto",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Roberto",
+      "packId": "western_running_wild",
+      "series": "wes",
+      "set": "Running Wild",
+      "skillIds": {
+        "blue": [
+          "rider_plus_1_free_melee_action"
+        ],
+        "orange": [
+          "plus_1_free_melee_action",
+          "class_faithful"
+        ],
+        "red": [
+          "plus_1_damage_melee",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_melee"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "roberto",
+      "standee": null
+    },
+    "wes_thadeus": {
+      "dashboard": null,
+      "id": "wes_thadeus",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Thadeus",
+      "packId": "western_gears_guns",
+      "series": "wes",
+      "set": "Gears and Guns",
+      "skillIds": {
+        "blue": [
+          "roll_6_plus_1_damage_ranged"
+        ],
+        "orange": [
+          "plus_1_free_reload",
+          "plus_1_steam_reroll"
+        ],
+        "red": [
+          "plus_1_die_ranged",
+          "full_steam_plus_1_max_range",
+          "full_steam_lucky"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "thadeus",
+      "standee": null
+    },
+    "wes_thomas_2": {
+      "dashboard": null,
+      "id": "wes_thomas_2",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Thomas",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "vr_plus_1_damage_combat"
+        ],
+        "orange": [
+          "marksman",
+          "vr_plus_1_free_combat_action"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "plus_1_to_dice_roll_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "thomas_2",
+      "standee": null
+    },
+    "wes_trixie": {
+      "dashboard": null,
+      "id": "wes_trixie",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Trixie",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "jump"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "class_gunslinger"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "class_brawler"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "trixie",
+      "standee": null
+    },
+    "wes_turner": {
+      "dashboard": null,
+      "id": "wes_turner",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Turner",
+      "packId": "western_uoa",
+      "series": "wes",
+      "set": "Undead or Alive",
+      "skillIds": {
+        "blue": [
+          "fanning_reroll"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "fanning_plus_1_to_dice_roll"
+        ],
+        "red": [
+          "plus_1_free_combat_action",
+          "fanning_plus_1_damage",
+          "marksman"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "turner",
+      "standee": null
+    },
+    "wes_tyler": {
+      "dashboard": null,
+      "id": "wes_tyler",
+      "idCard": null,
+      "missingAssets": [],
+      "name": "Tyler",
+      "packId": "western_running_wild",
+      "series": "wes",
+      "set": "Running Wild",
+      "skillIds": {
+        "blue": [
+          "rider_plus_1_damage_ranged"
+        ],
+        "orange": [
+          "plus_1_free_ranged_action",
+          "marksman"
+        ],
+        "red": [
+          "plus_1_die_combat",
+          "plus_1_free_combat_action",
+          "reaper_combat"
+        ],
+        "yellow": [
+          "plus_1_action"
+        ]
+      },
+      "slug": "tyler",
+      "standee": null
+    }
+  },
+  "totalCharacters": 153
+}

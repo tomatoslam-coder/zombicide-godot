@@ -1,0 +1,3986 @@
+{
+  "missions": [
+    {
+      "difficulty": "Easy",
+      "id": "fan_bp_q0",
+      "minutes": 45,
+      "name": "Tutorial: Danse Macabre",
+      "number": 0,
+      "objectives": [
+        "Get every Survivor to the exit zone and escape from there at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.6,
+            0.12
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "9R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.14
+          ],
+          "note": "Fatty silhouette",
+          "tile": "9R",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.08
+          ],
+          "color": "green",
+          "note": "inactive until green Objective taken",
+          "tile": "4V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "4V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.63,
+            0.14
+          ],
+          "color": "green",
+          "note": "centre near zone boundary",
+          "tile": "4V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "4V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.17
+          ],
+          "note": "",
+          "tile": "4V",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4V_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.37
+          ],
+          "color": "blue",
+          "note": "centre near zone boundary",
+          "tile": "9R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "9R_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.52
+          ],
+          "note": "Walker silhouette",
+          "tile": "9R",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "9R_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.5
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "9R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.5
+          ],
+          "color": "red",
+          "note": "5 XP; green Objective shuffled among red Objectives",
+          "tile": "4V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "4V_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.5
+          ],
+          "color": "red",
+          "note": "5 XP; green Objective shuffled among red Objectives",
+          "tile": "4V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "4V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.62
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "9R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.77
+          ],
+          "color": "red",
+          "note": "open door; centre outside all zone polygons for this tile",
+          "tile": "9R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.85
+          ],
+          "color": "blue",
+          "note": "5 XP",
+          "tile": "9R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "9R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.88
+          ],
+          "note": "",
+          "tile": "9R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "9R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.83
+          ],
+          "note": "Runner silhouette",
+          "tile": "9R",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "9R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.83
+          ],
+          "color": "yellow",
+          "note": "vault door; centre outside all zone polygons for this tile",
+          "tile": "4V",
+          "type": "vault",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.62,
+            0.82
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "4V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "4V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.87,
+            0.83
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "4V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4V_z_b2"
+        }
+      ],
+      "specialRules": [
+        "Set Necromancer cards aside; shuffle the green Objective face down among the red ones; place a Walker, a Fatty and a Runner in the marked zones.",
+        "Abominations count as Fatties when Zombie cards are read.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "The blue door needs the blue Objective taken first, and the green door needs the green Objective taken first.",
+        "The green Spawn Zone stays inactive until the green Objective is taken."
+      ],
+      "survivors": "4+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "9R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "4V"
+        }
+      ],
+      "tilesNeeded": [
+        "9R",
+        "4V"
+      ],
+      "uncertain": [
+        "Tile 9R rotation 0 matched tile art only weakly (low template correlation, though best of four rotations and consistent with the printed art); treat its zone mapping as less certain.",
+        "7 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Easy",
+      "id": "fan_bp_q1",
+      "minutes": 60,
+      "name": "Big Game Hunting",
+      "number": 1,
+      "objectives": [
+        "In any order: kill at least one Abomination and one Necromancer, and take every Objective."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.12,
+            0.12
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "2R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "2R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.26,
+            0.25
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "2R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.42
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "2R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.27
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.06
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.99,
+            0.18
+          ],
+          "color": "red",
+          "note": "on tile seam; centre outside all zone polygons for this tile",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.76,
+            0.25
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "8V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "8V_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.88,
+            0.12
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "8V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B5",
+          "zoneId": "8V_z_b5"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.82
+          ],
+          "note": "",
+          "tile": "2R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.82
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.18,
+            0.82
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "8V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "8V_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.84,
+            0.03
+          ],
+          "color": "red",
+          "note": "on tile seam; centre near zone boundary",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "9V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.03
+          ],
+          "color": "red",
+          "note": "on tile seam; centre near zone boundary",
+          "tile": "1V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "1V_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.03
+          ],
+          "color": "red",
+          "note": "on tile seam; centre near zone boundary",
+          "tile": "1V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "1V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.94,
+            0.16
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "1V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "1V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.27
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.27
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "1V",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "1V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.13,
+            0.55
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "9V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9V_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.76
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "9V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9V_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.71
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.54,
+            0.71
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "9V_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.67
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "9V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.9
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "9V_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.67
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "1V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.74,
+            0.67
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "1V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue Objective face down among the red ones; put a random Vault artifact in each Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "Taking the blue Objective immediately spawns a Necromancer in that zone, or an Abomination if a Necromancer is already in play; if both are already in play, nothing spawns."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "2R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "8V"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "9V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "1V"
+        }
+      ],
+      "tilesNeeded": [
+        "2R",
+        "8V",
+        "9V",
+        "1V"
+      ],
+      "uncertain": [
+        "7 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Easy",
+      "id": "fan_bp_q2",
+      "minutes": 60,
+      "name": "The Black Book",
+      "number": 2,
+      "objectives": [
+        "In any order: take the Objective in the central building on tile 8R, take both Vault artifacts, and get at least one Survivor to the Red Danger Level."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.51,
+            0.07
+          ],
+          "color": "green",
+          "note": "inactive until green Objective taken",
+          "tile": "8R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "8R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.22
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "8R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "8R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.13,
+            0.17
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "5R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.07
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "5R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "5R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.17
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "5R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.83
+          ],
+          "note": "",
+          "tile": "8R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.83
+          ],
+          "color": "red",
+          "note": "5 XP; central building on tile 8R (Black Book)",
+          "tile": "8R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "8R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.83
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "5R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.13
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "4V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4V_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.13
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "4V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4V_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.18,
+            0.37
+          ],
+          "color": "green",
+          "note": "centre near zone boundary",
+          "tile": "4V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "4V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.47
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "4V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "4V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.37
+          ],
+          "color": "blue",
+          "note": "centre near zone boundary",
+          "tile": "7V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "7V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.47
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "7V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "7V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.83
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "4V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.87
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "4V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.54,
+            0.87
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "4V",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "4V_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.83
+          ],
+          "color": "red",
+          "note": "5 XP; centre outside all zone polygons for this tile",
+          "tile": "7V",
+          "type": "objective",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.63,
+            0.83
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "7V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "7V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.83
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "7V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "7V_z_b2"
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue and green Objectives face down among the red ones; put a random Vault artifact in each Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "The green Spawn Zone stays inactive until the green Objective is taken.",
+        "The blue and green doors each need the matching Objective taken before they can be opened."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "8R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "5R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "4V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "7V"
+        }
+      ],
+      "tilesNeeded": [
+        "8R",
+        "5R",
+        "4V",
+        "7V"
+      ],
+      "uncertain": [
+        "6 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "fan_bp_q3",
+      "minutes": 90,
+      "name": "The Shepherds",
+      "number": 3,
+      "objectives": [
+        "Take every Objective to rescue the townsfolk."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.17,
+            0.165
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "3V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "3V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.075
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "3V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "3V_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.3
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "3V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "3V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.165
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "1R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "1R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.495
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "1R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "1R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.705
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "3V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "3V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.705
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "1R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "1R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.975
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "3V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "3V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.185
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "4V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4V_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.18,
+            0.17
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "2R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.21,
+            0.395
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "2R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.12,
+            0.455
+          ],
+          "note": "",
+          "tile": "4V",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "4V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.485
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "2R_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.605
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "4V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "4V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.845
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "4V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.815
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "2R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.845
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.31,
+            0.845
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.175
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.175
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "9V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.31,
+            0.205
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "9V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.715
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.925
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "5R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "5R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.835
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "5R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.835
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.31,
+            0.835
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.69,
+            0.835
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "9V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9V_z_b2"
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue and green Objectives face down among the red ones; put a random Vault artifact in each Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "The blue and green Objectives are infected people: after gaining the XP, immediately resolve a Zombie spawn in that Objective's zone."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "3V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "1R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "4V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "2R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "5R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 2,
+          "tile": "9V"
+        }
+      ],
+      "tilesNeeded": [
+        "3V",
+        "1R",
+        "4V",
+        "2R",
+        "5R",
+        "9V"
+      ],
+      "uncertain": [
+        "12 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "fan_bp_q4",
+      "minutes": null,
+      "name": "Famine",
+      "number": 4,
+      "objectives": [
+        "In order: first hold 2 Apples, 2 Salted Meat and 2 Water across the team's inventories; then win when all starting Survivors are in the yellow Vault in an End Phase with no Zombies there."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.49,
+            0.075
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "8R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "8R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.135
+          ],
+          "color": "yellow",
+          "note": "yellow vault door; opens with blue key; centre inside multiple zone polygons: 3R_z_b3,3R_z_b4",
+          "tile": "3R",
+          "type": "vault",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "3R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.075
+          ],
+          "color": "red",
+          "note": "centre inside multiple zone polygons: 3R_z_s1,3R_z_b3",
+          "tile": "3R",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "3R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.735
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "8R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "8R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.795
+          ],
+          "color": "red",
+          "note": "5 XP; centre inside multiple zone polygons: 3R_z_b2,3R_z_b3",
+          "tile": "3R",
+          "type": "objective",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "3R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.005
+          ],
+          "color": "red",
+          "note": "on tile seam; centre outside all zone polygons for this tile",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.005
+          ],
+          "color": "red",
+          "note": "on tile seam; centre outside all zone polygons for this tile",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.005
+          ],
+          "color": "red",
+          "note": "on tile seam; centre outside all zone polygons for this tile",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.62,
+            0.885
+          ],
+          "color": "red",
+          "note": "centre inside multiple zone polygons: 3R_z_b3,3R_z_s3",
+          "tile": "3R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "3R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.245
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "6R_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.5
+          ],
+          "note": "",
+          "tile": "6R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "6R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.5
+          ],
+          "color": "yellow",
+          "note": "yellow vault door; opens with blue key",
+          "tile": "6R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "6R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.935
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S8",
+          "zoneId": "6R_z_s8"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.935
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S7",
+          "zoneId": "6R_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.97,
+            0.845
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S7",
+          "zoneId": "6R_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.175
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.505
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "5R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "5R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.445
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "1R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "1R_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.505
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "1R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "1R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.625
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "1R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.65,
+            0.865
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.865
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "1R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "1R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.835
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "1R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "1R_z_b2"
+        }
+      ],
+      "specialRules": [
+        "Played with exactly 6 Survivors; duration varies.",
+        "Shuffle the blue Objective face down among the red ones; put a random Vault artifact in the Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "Neither yellow Vault door can be opened until the blue Objective is taken."
+      ],
+      "survivors": "6",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "8R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "3R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "6R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "2R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "5R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 2,
+          "tile": "1R"
+        }
+      ],
+      "tilesNeeded": [
+        "8R",
+        "3R",
+        "6R",
+        "2R",
+        "5R",
+        "1R"
+      ],
+      "uncertain": [
+        "Printed duration is variable, so minutes is null.",
+        "10 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "fan_bp_q5",
+      "minutes": 120,
+      "name": "The Commandry",
+      "number": 5,
+      "objectives": [
+        "Get every Survivor to the exit zone and escape from there at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.16,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "7R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "7R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.18
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "7R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "7R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "4R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.18
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "4R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "4R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "4R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.375
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "4R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "4R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.51
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "4R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "4R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.035
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "6R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.035
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "6R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.155
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "6R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.305
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "8R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B3",
+          "zoneId": "8R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.5
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "8R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "8R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.21,
+            0.5
+          ],
+          "note": "",
+          "tile": "8R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "8R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.455
+          ],
+          "color": "green",
+          "note": "centre near zone boundary",
+          "tile": "8R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "8R_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.5
+          ],
+          "note": "",
+          "tile": "6R",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "6R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.71,
+            0.5
+          ],
+          "color": "blue",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "6R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.695
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "8R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B4",
+          "zoneId": "8R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.845
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S8",
+          "zoneId": "6R_z_s8"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.935
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S8",
+          "zoneId": "6R_z_s8"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.935
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S7",
+          "zoneId": "6R_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.505
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "5R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "5R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.685
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "9R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.865
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "9R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.835
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "5R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.62,
+            0.865
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "5R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "5R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.77,
+            0.775
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.865
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "5R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5R_z_b4"
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue and green Objectives face down among the red ones; put a random Vault artifact in each Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "The blue and green doors each need the matching Objective taken before they can be opened."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "7R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "4R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "8R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "6R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "9R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 2,
+          "tile": "5R"
+        }
+      ],
+      "tilesNeeded": [
+        "7R",
+        "4R",
+        "8R",
+        "6R",
+        "9R",
+        "5R"
+      ],
+      "uncertain": [
+        "10 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "fan_bp_q6",
+      "minutes": 120,
+      "name": "In Caligine Abditus",
+      "number": 6,
+      "objectives": [
+        "Get every Survivor to the exit zone and escape from there at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.07,
+            0.18
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "2R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.615
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "9V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "9V_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.675
+          ],
+          "color": "yellow",
+          "note": "vault door",
+          "tile": "9V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "9V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.795
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "2R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.58,
+            0.435
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "2R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.795
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.005
+          ],
+          "color": "red",
+          "note": "on tile seam; centre outside all zone polygons for this tile",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.005
+          ],
+          "color": "red",
+          "note": "on tile seam; centre outside all zone polygons for this tile",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.97,
+            0.125
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "6R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.975
+          ],
+          "color": "red",
+          "note": "on tile seam; centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.5
+          ],
+          "note": "",
+          "tile": "6R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "6R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.275
+          ],
+          "color": "yellow",
+          "note": "vault door; centre inside multiple zone polygons: 3R_z_b1,3R_z_b3",
+          "tile": "3R",
+          "type": "vault",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "3R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.545
+          ],
+          "color": "green",
+          "note": "centre inside multiple zone polygons: 3R_z_b1,3R_z_b3",
+          "tile": "3R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "3R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.935
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S8",
+          "zoneId": "6R_z_s8"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.935
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S7",
+          "zoneId": "6R_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.97,
+            0.845
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S7",
+          "zoneId": "6R_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.145
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "8R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "8R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.905
+          ],
+          "color": "blue",
+          "note": "centre inside multiple zone polygons: 3R_z_b2,3R_z_b3",
+          "tile": "3R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "B2",
+          "zoneId": "3R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.145
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "5R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "5R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.07,
+            0.505
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "8R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "8R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.505
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "5R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "5R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.835
+          ],
+          "color": "violet",
+          "note": "vault door",
+          "tile": "8R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "8R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.835
+          ],
+          "note": "",
+          "tile": "5R",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5R_z_b1"
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue and green Objectives face down among the red ones; put two random Vault artifacts in the yellow Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "The blue and green doors each need the matching Objective taken before they can be opened."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "9V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "2R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "6R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "3R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "8R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "5R"
+        }
+      ],
+      "tilesNeeded": [
+        "9V",
+        "2R",
+        "6R",
+        "3R",
+        "8R",
+        "5R"
+      ],
+      "uncertain": [
+        "9 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "fan_bp_q7",
+      "minutes": 150,
+      "name": "Dead Trail",
+      "number": 7,
+      "objectives": [
+        "First, in any order, take every Objective and get both Vault artifacts; then get every Survivor to the exit zone and escape from there at the end of their turn if no Zombies are in it."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.17,
+            0.09
+          ],
+          "note": "",
+          "tile": "3V",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "3V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "3V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "3V_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.07,
+            0.495
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "3V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "3V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.375
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "3V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.435
+          ],
+          "color": "violet",
+          "note": "violet vault door; opens with blue key",
+          "tile": "5V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.615
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "5V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "5V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.69,
+            0.825
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "3V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "3V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.97,
+            0.825
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "3V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "3V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.17
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "6V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "6V_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.17
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "1R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "1R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.035
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "1R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "1R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.305
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "1R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "1R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.695
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "6V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.815
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "6V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.74
+          ],
+          "color": "yellow",
+          "note": "yellow vault door; opens with green key",
+          "tile": "6V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "6V_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.76,
+            0.875
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "6V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "6V_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.695
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "1R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.965
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "6V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.59,
+            0.175
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "4R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "4R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.145
+          ],
+          "note": "",
+          "tile": "2R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.715
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "4R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.805
+          ],
+          "color": "violet",
+          "note": "violet vault door; opens with blue key",
+          "tile": "4R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "4R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.925
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "4R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "4R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.835
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.925
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.835
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "2R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.625
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue and green Objectives face down among the red ones; put a random Vault artifact in each Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "Both violet Vault doors need the blue Objective taken first; the yellow Vault door needs the green Objective taken first."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "3V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "5V"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "6V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "1R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "4R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "2R"
+        }
+      ],
+      "tilesNeeded": [
+        "3V",
+        "5V",
+        "6V",
+        "1R",
+        "4R",
+        "2R"
+      ],
+      "uncertain": [
+        "11 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "fan_bp_q8",
+      "minutes": 120,
+      "name": "The Evil Temple",
+      "number": 8,
+      "objectives": [
+        "Take both Vault weapons and kill the Abomination."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.735,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "8R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "8R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.815,
+            0.06
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.695,
+            0.18
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.935,
+            0.14
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.32
+          ],
+          "color": "violet",
+          "note": "violet vault door; opens with blue key; 2 Vault artifacts",
+          "tile": "1V",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.21,
+            0.34
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "8R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.075,
+            0.48
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "8R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.21,
+            0.58
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "8R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "8R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.12,
+            0.86
+          ],
+          "color": "yellow",
+          "note": "yellow vault door; opens with green key; Dragon Bile + Torch",
+          "tile": "8R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "8R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.835,
+            0.82
+          ],
+          "note": "",
+          "tile": "1V",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "1V_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.815,
+            0.93
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "9V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.115,
+            0.93
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "1V",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "1V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.32,
+            0.12
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "4R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.48,
+            0.58
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "5R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5R_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.83
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "4R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "4R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.025,
+            0.83
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.175,
+            0.91
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "2R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.475,
+            0.83
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "2R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.865,
+            0.58
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "2R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.32
+          ],
+          "note": "Abomination shown in inset vault image, not placed on setup map; position copied from violet vault door",
+          "tile": "1V",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue and green Objectives face down among the red ones.",
+        "Set Dragon Bile and Torch cards aside: one of each goes in the yellow Vault, and two random Vault artifacts go in the violet Vault.",
+        "Each Objective taken gives the Survivor 5 XP.",
+        "The violet Vault door needs the blue Objective taken first; the yellow Vault door needs the green Objective taken first."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "8R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "9V"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "1V"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "5R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "4R"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "2R"
+        }
+      ],
+      "tilesNeeded": [
+        "8R",
+        "9V",
+        "1V",
+        "5R",
+        "4R",
+        "2R"
+      ],
+      "uncertain": [
+        "Abomination is shown in an inset vault image rather than placed on the setup map; its token position is copied from the violet vault door and marked uncertain.",
+        "5 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "fan_bp_q9",
+      "minutes": 150,
+      "name": "The Hellhole",
+      "number": 9,
+      "objectives": [
+        "In order: first get every Spawn Zone on the board into the Hellhole, the marked zone on tile 1V; then create Dragon Fire in the Hellhole."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.165,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "7R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "7R_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.09
+          ],
+          "note": "",
+          "tile": "9R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "9R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.38,
+            0.22
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "9R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.62,
+            0.22
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "9R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.18
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "8V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "8V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.68
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "9R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.68
+          ],
+          "color": "red",
+          "note": "centre outside all zone polygons for this tile",
+          "tile": "8V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.02
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.075,
+            0.2
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.6,
+            0.16
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "2R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.32
+          ],
+          "color": "red",
+          "note": "the Hellhole marked zone overlay on tile 1V",
+          "tile": "1V",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.335,
+            0.36
+          ],
+          "color": "red",
+          "note": "in the Hellhole",
+          "tile": "1V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.725,
+            0.36
+          ],
+          "color": "red",
+          "note": "in the Hellhole",
+          "tile": "1V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.4,
+            0.08
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S4",
+          "zoneId": "6V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.02
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S5",
+          "zoneId": "6V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.2
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "6V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "6V_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.165,
+            0.5
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2R_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.39,
+            0.54
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "2R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.69
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "1V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "1V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.54
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "6V_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.5
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "6V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "6V_z_b4"
+        }
+      ],
+      "specialRules": [
+        "Each Objective taken gives the Survivor 5 XP and lets them take a Dragon Bile card free from the Equipment deck, or from the discard pile if none is in the deck; shuffle the deck afterwards."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "7R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "9R"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "8V"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "2R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "1V"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "6V"
+        }
+      ],
+      "tilesNeeded": [
+        "7R",
+        "9R",
+        "8V",
+        "2R",
+        "1V",
+        "6V"
+      ],
+      "uncertain": [
+        "11 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "fan_bp_q10",
+      "minutes": 180,
+      "name": "Trial by Fire",
+      "number": 10,
+      "objectives": [
+        "Kill the Abomination placed on tile 1V."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.165,
+            0.165
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "8V",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "8V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.505,
+            0.075
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "4V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "4V_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.905,
+            0.375
+          ],
+          "color": "red",
+          "note": "centre inside multiple zone polygons: 3R_z_b3,3R_z_s3",
+          "tile": "3R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "3R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.155,
+            0.035
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "6R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.035,
+            0.155
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S1",
+          "zoneId": "6R_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.845,
+            0.035
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "6R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.965,
+            0.155
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "6R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.155,
+            0.5
+          ],
+          "note": "",
+          "tile": "6R",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "6R_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.335
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "5R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.035,
+            0.845
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S8",
+          "zoneId": "6R_z_s8"
+        },
+        {
+          "approxTileXY": [
+            0.155,
+            0.965
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S8",
+          "zoneId": "6R_z_s8"
+        },
+        {
+          "approxTileXY": [
+            0.845,
+            0.965
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S7",
+          "zoneId": "6R_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.965,
+            0.845
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "6R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S7",
+          "zoneId": "6R_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.175,
+            0.83
+          ],
+          "color": "violet",
+          "note": "violet vault door; all Dragon Bile cards inside",
+          "tile": "5R",
+          "type": "vault",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "5R_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.15,
+            0.055
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.075,
+            0.205
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "2R",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2R_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.39,
+            0.58
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "2R",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S3",
+          "zoneId": "2R_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.415
+          ],
+          "note": "Abomination on tile 1V",
+          "tile": "1V",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "1V_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.58
+          ],
+          "color": "red",
+          "note": "centre near zone boundary",
+          "tile": "9V",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": "S2",
+          "zoneId": "9V_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.165,
+            0.82
+          ],
+          "color": "red",
+          "note": "5 XP",
+          "tile": "2R",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "2R_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.835
+          ],
+          "color": "red",
+          "note": "",
+          "tile": "9V",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "9V_z_s5"
+        }
+      ],
+      "specialRules": [
+        "Shuffle the blue Objective face down among the red ones.",
+        "Set all Dragon Bile cards aside in the violet Vault; place an Abomination in the marked zone.",
+        "The north-eastern building zone intentionally has no door.",
+        "Each Objective taken gives the Survivor 5 XP; the blue Objective also gives a random Vault artifact.",
+        "The violet Vault door cannot be opened until every Objective has been taken."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "8V"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "3R"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "4V"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "7R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "6R"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "5R"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "2R"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 2,
+          "tile": "1V"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 2,
+          "tile": "9V"
+        }
+      ],
+      "tilesNeeded": [
+        "8V",
+        "3R",
+        "4V",
+        "7R",
+        "6R",
+        "5R",
+        "2R",
+        "1V",
+        "9V"
+      ],
+      "uncertain": [
+        "11 setup token(s) marked uncertain (centre near/outside zone boundary, on a tile seam, or inset-only)."
+      ]
+    }
+  ],
+  "series": "Fantasy",
+  "set": "Black Plague",
+  "source": "Zombicide: Black Plague rulebook, Quests printed pp.38-50 (Quest 0 map p.39, Quest 10 map p.50); text src/fan_bp.txt, rendered pages src/pages_bp/p-38.png..p-50.png; zone polygons map_fan_bp_tile_*.json. rotationDeg is clockwise rotation of the canonical zone-JSON tile orientation as printed in the setup map, determined by template-matching tile art; approxTileXY is the token centre within its printed tile (0,0 top-left). Objectives and special rules paraphrased."
+}

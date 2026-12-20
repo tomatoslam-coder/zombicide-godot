@@ -1,0 +1,1140 @@
+{
+  "annotatedTileCount": 93,
+  "canonicalDriveDate": "2026-12-19",
+  "tiles": {
+    "cls_an_10R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_an",
+      "supported": true,
+      "tileCode": "10R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_an_10V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_an",
+      "supported": true,
+      "tileCode": "10V",
+      "uncertain": [],
+      "zoneCount": 6,
+      "zoneJson": null
+    },
+    "cls_an_11R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_an",
+      "supported": true,
+      "tileCode": "11R",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": null
+    },
+    "cls_an_11V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_an",
+      "supported": true,
+      "tileCode": "11V",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": null
+    },
+    "cls_an_12R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_an",
+      "supported": true,
+      "tileCode": "12R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_an_12V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_an",
+      "supported": true,
+      "tileCode": "12V",
+      "uncertain": [],
+      "zoneCount": 5,
+      "zoneJson": null
+    },
+    "cls_s1_1B": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/1B.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "1B",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/cls_s1/tiles/1B.json"
+    },
+    "cls_s1_1C": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/1C.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "1C",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/cls_s1/tiles/1C.json"
+    },
+    "cls_s1_2B": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/2B.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "2B",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/cls_s1/tiles/2B.json"
+    },
+    "cls_s1_2C": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/2C.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "2C",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/cls_s1/tiles/2C.json"
+    },
+    "cls_s1_3B": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/3B.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "3B",
+      "uncertain": [],
+      "zoneCount": 6,
+      "zoneJson": "res://data/packs/cls_s1/tiles/3B.json"
+    },
+    "cls_s1_3C": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/3C.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "3C",
+      "uncertain": [],
+      "zoneCount": 6,
+      "zoneJson": "res://data/packs/cls_s1/tiles/3C.json"
+    },
+    "cls_s1_4B": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/4B.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "4B",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/cls_s1/tiles/4B.json"
+    },
+    "cls_s1_4C": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/4C.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "4C",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/cls_s1/tiles/4C.json"
+    },
+    "cls_s1_4D": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/4D.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "4D",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/cls_s1/tiles/4D.json"
+    },
+    "cls_s1_4E": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/4E.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "4E",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/cls_s1/tiles/4E.json"
+    },
+    "cls_s1_5B": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/5B.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "5B",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/cls_s1/tiles/5B.json"
+    },
+    "cls_s1_5C": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/5C.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "5C",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/cls_s1/tiles/5C.json"
+    },
+    "cls_s1_5D": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/5D.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "5D",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/cls_s1/tiles/5D.json"
+    },
+    "cls_s1_5E": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/5E.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "5E",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/cls_s1/tiles/5E.json"
+    },
+    "cls_s1_5F": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/5F.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "5F",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/cls_s1/tiles/5F.json"
+    },
+    "cls_s1_6B": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/6B.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "6B",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/cls_s1/tiles/6B.json"
+    },
+    "cls_s1_6C": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/6C.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "6C",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/cls_s1/tiles/6C.json"
+    },
+    "cls_s1_7B": {
+      "hasHoles": false,
+      "image": "res://assets/packs/cls_s1/maps/7B.webp",
+      "p1Bundled": true,
+      "packId": "cls_s1",
+      "supported": true,
+      "tileCode": "7B",
+      "uncertain": [
+        "7B_z_s3: polygon has 1 hole(s) (building inside street zone); engine needs holes/multi-polygon support"
+      ],
+      "zoneCount": 6,
+      "zoneJson": "res://data/packs/cls_s1/tiles/7B.json"
+    },
+    "cls_s2_10P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "10P",
+      "uncertain": [],
+      "zoneCount": 10,
+      "zoneJson": null
+    },
+    "cls_s2_11P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "11P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_12P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "12P",
+      "uncertain": [],
+      "zoneCount": 13,
+      "zoneJson": null
+    },
+    "cls_s2_13P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "13P",
+      "uncertain": [],
+      "zoneCount": 13,
+      "zoneJson": null
+    },
+    "cls_s2_14P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "14P",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": null
+    },
+    "cls_s2_15P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "15P",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": null
+    },
+    "cls_s2_16P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "16P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_17P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "17P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_18P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "18P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_1P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "1P",
+      "uncertain": [],
+      "zoneCount": 10,
+      "zoneJson": null
+    },
+    "cls_s2_2P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "2P",
+      "uncertain": [],
+      "zoneCount": 10,
+      "zoneJson": null
+    },
+    "cls_s2_3P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "3P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_4P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "4P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_5P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "5P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_6P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "6P",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "cls_s2_7P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "7P",
+      "uncertain": [],
+      "zoneCount": 10,
+      "zoneJson": null
+    },
+    "cls_s2_8P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "8P",
+      "uncertain": [],
+      "zoneCount": 11,
+      "zoneJson": null
+    },
+    "cls_s2_9P": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s2",
+      "supported": true,
+      "tileCode": "9P",
+      "uncertain": [],
+      "zoneCount": 10,
+      "zoneJson": null
+    },
+    "cls_s3_10R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "cls_s3",
+      "supported": false,
+      "tileCode": "10R",
+      "uncertain": [],
+      "unsupportedReason": "LEGACY_SCHEMA_1_0_NO_POLYGON",
+      "zoneCount": 5,
+      "zoneJson": null
+    },
+    "fan_bp_1R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/1R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "1R",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/fan_bp/tiles/1R.json"
+    },
+    "fan_bp_1V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/1V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "1V",
+      "uncertain": [],
+      "zoneCount": 4,
+      "zoneJson": "res://data/packs/fan_bp/tiles/1V.json"
+    },
+    "fan_bp_2R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/2R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "2R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/fan_bp/tiles/2R.json"
+    },
+    "fan_bp_2V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/2V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "2V",
+      "uncertain": [],
+      "zoneCount": 6,
+      "zoneJson": "res://data/packs/fan_bp/tiles/2V.json"
+    },
+    "fan_bp_3R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/3R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "3R",
+      "uncertain": [
+        "3R_z_b3: polygon has 7 hole(s) (building inside street zone); engine needs holes/multi-polygon support"
+      ],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/fan_bp/tiles/3R.json"
+    },
+    "fan_bp_3V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/3V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "3V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/fan_bp/tiles/3V.json"
+    },
+    "fan_bp_4R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/4R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "4R",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/fan_bp/tiles/4R.json"
+    },
+    "fan_bp_4V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/4V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "4V",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/fan_bp/tiles/4V.json"
+    },
+    "fan_bp_5R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/5R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "5R",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/fan_bp/tiles/5R.json"
+    },
+    "fan_bp_5V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/5V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "5V",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/fan_bp/tiles/5V.json"
+    },
+    "fan_bp_6R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/6R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "6R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/fan_bp/tiles/6R.json"
+    },
+    "fan_bp_6V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/6V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "6V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": "res://data/packs/fan_bp/tiles/6V.json"
+    },
+    "fan_bp_7R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/7R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "7R",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/fan_bp/tiles/7R.json"
+    },
+    "fan_bp_7V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/7V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "7V",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/fan_bp/tiles/7V.json"
+    },
+    "fan_bp_8R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/8R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "8R",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/fan_bp/tiles/8R.json"
+    },
+    "fan_bp_8V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/8V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "8V",
+      "uncertain": [],
+      "zoneCount": 8,
+      "zoneJson": "res://data/packs/fan_bp/tiles/8V.json"
+    },
+    "fan_bp_9R": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/9R.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "9R",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/fan_bp/tiles/9R.json"
+    },
+    "fan_bp_9V": {
+      "hasHoles": false,
+      "image": "res://assets/packs/fan_bp/maps/9V.webp",
+      "p1Bundled": true,
+      "packId": "fan_bp",
+      "supported": true,
+      "tileCode": "9V",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": "res://data/packs/fan_bp/tiles/9V.json"
+    },
+    "fan_ff_21R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "21R",
+      "uncertain": [
+        "21R centre zone frame gap merged into background in extraction; zone polygon inserted from cyan frame rectangle (368,368)-(632,632), verify",
+        "21R_z_b1<->21R_z_w1: MIXED waterhole border (black 557px / white 343px); split into bank+ledge segment links, verify split point",
+        "passage at [0.834, 0.35] touches only ['21R_z_b4']",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 21R_z_b1<->21R_z_w1, 21R_z_w1<->21R_z_b2, 21R_z_b3<->21R_z_w2, 21R_z_b4<->21R_z_w4"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_21V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "21V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_22R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "22R",
+      "uncertain": [
+        "22R_z_w1<->22R_z_w4: MIXED waterhole border (black 394px / white 324px); split into bank+ledge segment links, verify split point",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 22R_z_b1<->22R_z_w2, 22R_z_b2<->22R_z_w1, 22R_z_b2<->22R_z_w3, 22R_z_w3<->22R_z_b3, 22R_z_w4<->22R_z_b4, 22R_z_w5<->22R_z_b3"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_22V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "22V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_23R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "23R",
+      "uncertain": [
+        "23R_z_w1<->23R_z_w2: MIXED waterhole border (black 376px / white 395px); split into bank+ledge segment links, verify split point",
+        "23R_z_w3<->23R_z_b4: waterhole border black/white frame px too few (49/0); bank/ledge uncertain, artwork bank/ledge px 932/0",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 23R_z_w1<->23R_z_b1, 23R_z_b1<->23R_z_w3, 23R_z_b2<->23R_z_w4, 23R_z_w2<->23R_z_b3, 23R_z_w3<->23R_z_b4, 23R_z_b4<->23R_z_w5"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_23V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "23V",
+      "uncertain": [
+        "23V_z_w1<->23V_z_s5: MIXED waterhole border (black 619px / white 1402px); split into bank+ledge segment links, verify split point",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 23V_z_w1<->23V_z_b1"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_24R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "24R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_24V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "24V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_25R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "25R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_ff_25V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_ff",
+      "supported": true,
+      "tileCode": "25V",
+      "uncertain": [
+        "25V_z_w1<->25V_z_w3: MIXED waterhole border (black 550px / white 518px); split into bank+ledge segment links, verify split point",
+        "25V_z_w2<->25V_z_w4: MIXED waterhole border (black 618px / white 458px); split into bank+ledge segment links, verify split point",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 25V_z_w1<->25V_z_b1, 25V_z_b1<->25V_z_w2, 25V_z_w3<->25V_z_b2, 25V_z_b2<->25V_z_w4"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_12R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "12R",
+      "uncertain": [
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 12R_z_b1<->12R_z_w2, 12R_z_b1<->12R_z_w3, 12R_z_w1<->12R_z_b2, 12R_z_w2<->12R_z_b2",
+        "12R_z_w1: polygon has 1 hole(s); engine needs holes/multi-polygon support"
+      ],
+      "zoneCount": 7,
+      "zoneJson": null
+    },
+    "fan_gh_12V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "12V",
+      "uncertain": [],
+      "zoneCount": 7,
+      "zoneJson": null
+    },
+    "fan_gh_13R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "13R",
+      "uncertain": [
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 13R_z_b1<->13R_z_w1, 13R_z_w2<->13R_z_b3"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_13V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "13V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_14R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "14R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_14V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "14V",
+      "uncertain": [
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 14V_z_w2<->14V_z_b1"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_15R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "15R",
+      "uncertain": [
+        "15R_z_b1<->15R_z_w1: MIXED waterhole border (black 547px / white 269px); split into bank+ledge segment links, verify split point",
+        "15R_z_w1<->15R_z_w2: MIXED waterhole border (black 293px / white 323px); split into bank+ledge segment links, verify split point",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 15R_z_b1<->15R_z_w1, 15R_z_w2<->15R_z_b2"
+      ],
+      "zoneCount": 7,
+      "zoneJson": null
+    },
+    "fan_gh_15V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "15V",
+      "uncertain": [
+        "small green clusters filtered as foliage false positives (real passage marks ~200px+), verify none is a small passage mark: [0.336,0.551] size 64"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_16R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "16R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_16V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "16V",
+      "uncertain": [
+        "16V_z_s3<->16V_z_w1: MIXED waterhole border (black 994px / white 472px); split into bank+ledge segment links, verify split point",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 16V_z_b1<->16V_z_w1",
+        "small green clusters filtered as foliage false positives (real passage marks ~200px+), verify none is a small passage mark: [0.389,0.953] size 42, [0.464,0.953] size 94, [0.571,0.953] size 119"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_17R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "17R",
+      "uncertain": [
+        "17R_z_w2<->17R_z_b3: MIXED waterhole border (black 443px / white 240px); split into bank+ledge segment links, verify split point",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 17R_z_b1<->17R_z_w1, 17R_z_b1<->17R_z_w2, 17R_z_w1<->17R_z_b2, 17R_z_w2<->17R_z_b3"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_17V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "17V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_18R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "18R",
+      "uncertain": [
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 18R_z_b1<->18R_z_w1, 18R_z_b1<->18R_z_w2, 18R_z_w1<->18R_z_b2, 18R_z_w2<->18R_z_b3"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_18V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "18V",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_19R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "19R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_19V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "19V",
+      "uncertain": [
+        "small green clusters filtered as foliage false positives (real passage marks ~200px+), verify none is a small passage mark: [0.226,0.012] size 33"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_20R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "20R",
+      "uncertain": [],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_gh_20V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_gh",
+      "supported": true,
+      "tileCode": "20V",
+      "uncertain": [
+        "20V_z_s1<->20V_z_w1: MIXED waterhole border (black 171px / white 209px); split into bank+ledge segment links, verify split point",
+        "20V_z_s2<->20V_z_w3: MIXED waterhole border (black 231px / white 395px); split into bank+ledge segment links, verify split point",
+        "waterhole meets building wall (WALL openableByDoorToken + water border; verify door/water interaction): 20V_z_b1<->20V_z_w2"
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_wb_10R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_wb",
+      "supported": true,
+      "tileCode": "10R",
+      "uncertain": [
+        "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_wb_10V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_wb",
+      "supported": true,
+      "tileCode": "10V",
+      "uncertain": [
+        "passage at [0.798, 0.36] touches only ['10V_z_s3']",
+        "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_wb_11R": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_wb",
+      "supported": true,
+      "tileCode": "11R",
+      "uncertain": [
+        "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    },
+    "fan_wb_11V": {
+      "hasHoles": false,
+      "image": null,
+      "p1Bundled": false,
+      "packId": "fan_wb",
+      "supported": true,
+      "tileCode": "11V",
+      "uncertain": [
+        "Internal rampart segments between zones not separately framed; only tile-edge rampartEdges encoded, verify internal crenellated borders on tile art."
+      ],
+      "zoneCount": 9,
+      "zoneJson": null
+    }
+  },
+  "unsupportedPacks": [
+    {
+      "name": "White Death",
+      "packId": "fan_wd",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Eternal Empire",
+      "packId": "fan_ee",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Toxic City Mall",
+      "packId": "cls_tcm",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Rue Morgue (partial: only 10R annotated)",
+      "packId": "cls_s3",
+      "reason": "PARTIAL_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Angry Neighbors (partial: only 6 tiles annotated)",
+      "packId": "cls_an",
+      "reason": "PARTIAL_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Western: Undead or Alive",
+      "packId": "wes_core",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Sci-Fi: Invader",
+      "packId": "sci_core",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Modern 2nd Edition",
+      "packId": "m2e_core",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    }
+  ]
+}

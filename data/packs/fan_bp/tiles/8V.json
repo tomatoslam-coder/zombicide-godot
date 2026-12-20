@@ -1,0 +1,810 @@
+{
+  "packId": "fan_bp",
+  "schemaVersion": "1.2.0",
+  "tile": {
+    "annotatedImage": "_annotated/8V_BP.jpg",
+    "buildingRooms": [
+      "8V_z_b1",
+      "8V_z_b2",
+      "8V_z_b3",
+      "8V_z_b4",
+      "8V_z_b5",
+      "8V_z_b6",
+      "8V_z_b7"
+    ],
+    "dimensions": {
+      "height": 1000,
+      "width": 1000
+    },
+    "doorOpeningSpawn": {
+      "description": "Green passages separate building zones into distinct rooms. When a door token opens a building, spawn is drawn separately for EACH room (building zone) inside, so room separation determines how many spawn draws occur.",
+      "rule": "per_room"
+    },
+    "features": [],
+    "links": [
+      {
+        "confidence": 0.7,
+        "from": "8V_z_b1",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 753,
+        "to": "8V_z_b2",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.85,
+        "from": "8V_z_b1",
+        "sharedBorderPx": 1104,
+        "to": "8V_z_b4",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "from": "8V_z_b2",
+        "sharedBorderPx": 2548,
+        "to": "8V_z_b4",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.7,
+        "from": "8V_z_b3",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 9018,
+        "to": "8V_z_s1",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.7,
+        "from": "8V_z_b4",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 894,
+        "to": "8V_z_s1",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.85,
+        "from": "8V_z_b4",
+        "sharedBorderPx": 1074,
+        "to": "8V_z_b5",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "from": "8V_z_b4",
+        "sharedBorderPx": 2506,
+        "to": "8V_z_b6",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.7,
+        "from": "8V_z_s1",
+        "openableByDoorToken": true,
+        "sharedBorderPx": 4912,
+        "to": "8V_z_b7",
+        "type": "WALL"
+      },
+      {
+        "confidence": 0.85,
+        "from": "8V_z_b5",
+        "sharedBorderPx": 1441,
+        "to": "8V_z_b6",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "confidence": 0.85,
+        "from": "8V_z_b6",
+        "sharedBorderPx": 5417,
+        "to": "8V_z_b7",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.649,
+          0.176
+        ],
+        "confidence": 0.9,
+        "from": "8V_z_b2",
+        "to": "8V_z_b3",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.143,
+          0.004
+        ],
+        "confidence": 0.8,
+        "edge": "NORTH_EDGE",
+        "from": "8V_z_b1",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.851,
+          0.01
+        ],
+        "confidence": 0.8,
+        "edge": "NORTH_EDGE",
+        "from": "8V_z_b3",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.009,
+          0.146
+        ],
+        "confidence": 0.8,
+        "edge": "WEST_EDGE",
+        "from": "8V_z_b1",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.993,
+          0.15
+        ],
+        "confidence": 0.8,
+        "edge": "EAST_EDGE",
+        "from": "8V_z_b3",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.997,
+          0.846
+        ],
+        "confidence": 0.8,
+        "edge": "EAST_EDGE",
+        "from": "8V_z_b7",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.008,
+          0.854
+        ],
+        "confidence": 0.8,
+        "edge": "WEST_EDGE",
+        "from": "8V_z_b5",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.147,
+          0.99
+        ],
+        "confidence": 0.8,
+        "edge": "SOUTH_EDGE",
+        "from": "8V_z_b5",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      },
+      {
+        "atNorm": [
+          0.851,
+          0.991
+        ],
+        "confidence": 0.8,
+        "edge": "SOUTH_EDGE",
+        "from": "8V_z_b7",
+        "to": "EXTERIOR",
+        "type": "PASSAGE",
+        "viaGreenMark": true
+      }
+    ],
+    "notes": [
+      "Boundaries follow Frankie drawn frames (inside walls); crosswalks split street zones; no room split without passage frame. Green=passage between separate rooms. Orange frame boundary=WALL, openableByDoorToken: mission door token rewrites/opens it. No pre-marked doors. Green passage separation defines rooms: opening a door spawns per room, each building zone draws spawn separately.",
+      "Red frame = very thick wall (Frankie confirmed 2026-12-19): the red-framed area is wall mass, NOT a security corridor/zone. Encoded as type WALL/subtype THICK_WALL, not enterable, no spawn. Links across it are WALL wallThickness=thick, openableByDoorToken=false — door tokens cannot open thick walls. Orange frame boundaries remain openableByDoorToken=true."
+    ],
+    "passages": [
+      {
+        "atNorm": [
+          0.143,
+          0.004
+        ],
+        "connects": [
+          "8V_z_b1"
+        ],
+        "edge": "NORTH_EDGE",
+        "size": 288,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.851,
+          0.01
+        ],
+        "connects": [
+          "8V_z_b3"
+        ],
+        "edge": "NORTH_EDGE",
+        "size": 345,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.009,
+          0.146
+        ],
+        "connects": [
+          "8V_z_b1"
+        ],
+        "edge": "WEST_EDGE",
+        "size": 332,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.993,
+          0.15
+        ],
+        "connects": [
+          "8V_z_b3"
+        ],
+        "edge": "EAST_EDGE",
+        "size": 222,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.649,
+          0.176
+        ],
+        "connects": [
+          "8V_z_b2",
+          "8V_z_b3"
+        ],
+        "edge": null,
+        "size": 286,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.486,
+          0.327
+        ],
+        "connects": [
+          "8V_z_b2",
+          "8V_z_b4"
+        ],
+        "edge": null,
+        "size": 282,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.153,
+          0.511
+        ],
+        "connects": [
+          "8V_z_b1",
+          "8V_z_b4"
+        ],
+        "edge": null,
+        "size": 319,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.539,
+          0.65
+        ],
+        "connects": [
+          "8V_z_b4",
+          "8V_z_b6"
+        ],
+        "edge": null,
+        "size": 151,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.155,
+          0.667
+        ],
+        "connects": [
+          "8V_z_b4",
+          "8V_z_b5"
+        ],
+        "edge": null,
+        "size": 303,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.322,
+          0.72
+        ],
+        "connects": [
+          "8V_z_b5",
+          "8V_z_b6"
+        ],
+        "edge": null,
+        "size": 252,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.997,
+          0.846
+        ],
+        "connects": [
+          "8V_z_b7"
+        ],
+        "edge": "EAST_EDGE",
+        "size": 352,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.661,
+          0.848
+        ],
+        "connects": [
+          "8V_z_b6",
+          "8V_z_b7"
+        ],
+        "edge": null,
+        "size": 309,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.008,
+          0.854
+        ],
+        "connects": [
+          "8V_z_b5"
+        ],
+        "edge": "WEST_EDGE",
+        "size": 325,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.147,
+          0.99
+        ],
+        "connects": [
+          "8V_z_b5"
+        ],
+        "edge": "SOUTH_EDGE",
+        "size": 289,
+        "type": "PASSAGE"
+      },
+      {
+        "atNorm": [
+          0.851,
+          0.991
+        ],
+        "connects": [
+          "8V_z_b7"
+        ],
+        "edge": "SOUTH_EDGE",
+        "size": 293,
+        "type": "PASSAGE"
+      }
+    ],
+    "series": "Fantasy - Black Plague",
+    "sourceImage": "8V_BP.jpg",
+    "tileId": "8V",
+    "zones": [
+      {
+        "bboxNorm": [
+          0.035,
+          0.027,
+          0.317,
+          0.613
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 4861,
+          "red": 77
+        },
+        "centroidNorm": [
+          0.157,
+          0.253
+        ],
+        "code": "B1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_b1",
+        "label": "Building B1",
+        "polygonNorm": [
+          [
+            0.042,
+            0.027
+          ],
+          [
+            0.317,
+            0.03
+          ],
+          [
+            0.315,
+            0.269
+          ],
+          [
+            0.053,
+            0.613
+          ],
+          [
+            0.035,
+            0.613
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.365,
+          0.025,
+          0.616,
+          0.328
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3266,
+          "red": 41
+        },
+        "centroidNorm": [
+          0.5,
+          0.166
+        ],
+        "code": "B2",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_b2",
+        "label": "Building B2",
+        "polygonNorm": [
+          [
+            0.39,
+            0.025
+          ],
+          [
+            0.615,
+            0.031
+          ],
+          [
+            0.616,
+            0.328
+          ],
+          [
+            0.365,
+            0.268
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.685,
+          0.029,
+          0.974,
+          0.329
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3950,
+          "red": 92
+        },
+        "centroidNorm": [
+          0.83,
+          0.179
+        ],
+        "code": "B3",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_b3",
+        "label": "Building B3",
+        "polygonNorm": [
+          [
+            0.686,
+            0.029
+          ],
+          [
+            0.974,
+            0.03
+          ],
+          [
+            0.974,
+            0.329
+          ],
+          [
+            0.685,
+            0.329
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.097,
+          0.316,
+          0.632,
+          0.634
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 4696,
+          "red": 85
+        },
+        "centroidNorm": [
+          0.408,
+          0.499
+        ],
+        "code": "B4",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_b4",
+        "label": "Building B4",
+        "polygonNorm": [
+          [
+            0.335,
+            0.316
+          ],
+          [
+            0.632,
+            0.38
+          ],
+          [
+            0.629,
+            0.624
+          ],
+          [
+            0.097,
+            0.634
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.688,
+          0.359,
+          0.979,
+          0.622
+        ],
+        "borderColorVote": {
+          "cyan": 3316,
+          "darkblue": 238,
+          "orange": 0,
+          "red": 0
+        },
+        "centroidNorm": [
+          0.833,
+          0.49
+        ],
+        "code": "S1",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_s1",
+        "label": "Street S1",
+        "polygonNorm": [
+          [
+            0.688,
+            0.359
+          ],
+          [
+            0.978,
+            0.359
+          ],
+          [
+            0.978,
+            0.621
+          ],
+          [
+            0.688,
+            0.621
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "STREET",
+          "SPAWN_ELIGIBLE",
+          "NOISE_CONDUCTIVE"
+        ],
+        "type": "STREET"
+      },
+      {
+        "bboxNorm": [
+          0.03,
+          0.686,
+          0.322,
+          0.967
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3402,
+          "red": 78
+        },
+        "centroidNorm": [
+          0.17,
+          0.829
+        ],
+        "code": "B5",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_b5",
+        "label": "Building B5",
+        "polygonNorm": [
+          [
+            0.273,
+            0.686
+          ],
+          [
+            0.296,
+            0.686
+          ],
+          [
+            0.322,
+            0.967
+          ],
+          [
+            0.032,
+            0.964
+          ],
+          [
+            0.03,
+            0.691
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.344,
+          0.674,
+          0.641,
+          0.968
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3462,
+          "red": 116
+        },
+        "centroidNorm": [
+          0.503,
+          0.82
+        ],
+        "code": "B6",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_b6",
+        "label": "Building B6",
+        "polygonNorm": [
+          [
+            0.622,
+            0.674
+          ],
+          [
+            0.64,
+            0.674
+          ],
+          [
+            0.641,
+            0.968
+          ],
+          [
+            0.385,
+            0.968
+          ],
+          [
+            0.344,
+            0.684
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      },
+      {
+        "bboxNorm": [
+          0.682,
+          0.665,
+          0.972,
+          0.965
+        ],
+        "borderColorVote": {
+          "cyan": 0,
+          "darkblue": 0,
+          "orange": 3796,
+          "red": 5
+        },
+        "centroidNorm": [
+          0.827,
+          0.815
+        ],
+        "code": "B7",
+        "confidence": 0.9,
+        "features": [],
+        "id": "8V_z_b7",
+        "label": "Building B7",
+        "polygonNorm": [
+          [
+            0.683,
+            0.665
+          ],
+          [
+            0.972,
+            0.666
+          ],
+          [
+            0.972,
+            0.965
+          ],
+          [
+            0.683,
+            0.965
+          ]
+        ],
+        "subtype": null,
+        "tags": [
+          "BUILDING",
+          "SEARCHABLE",
+          "LOS_BLOCKER"
+        ],
+        "type": "BUILDING"
+      }
+    ]
+  },
+  "tileId": "8V",
+  "uncertain": []
+}

@@ -1,0 +1,107 @@
+{
+  "canonicalDriveDate": "2026-12-19",
+  "charactersDashboardNullCount": 153,
+  "equipmentMissingCardArt": [
+    "aaahh"
+  ],
+  "equipmentUnclassifiedIds": [
+    "king_s_mace"
+  ],
+  "knownUnverifiedSeries": {
+    "classic_terrain_rules": "prison / mall / hospital / companion terrain rules not structured",
+    "eternal_empire": "chi_cost / keep_value null; equipment card art missing",
+    "modern_2nd": "8 equipment card art missing; spawn deck unverified; inferred fields preserved",
+    "scifi": "36 equipment card art missing; spawn deck unverified; inferred fields preserved",
+    "western": "13 equipment card art missing; spawn deck unverified; inferred fields preserved",
+    "white_death": "zone JSON missing; equipment card art missing"
+  },
+  "legacySchemaTiles": [
+    "map_cls_s3_tile_10R.json (cls_s3_10R, schemaVersion=1.0.0, no polygonNorm)"
+  ],
+  "missingTileImages": [],
+  "missionsAll33Summary": {
+    "nullZoneTokens": 75,
+    "totalMissions": 33,
+    "totalTokens": 819,
+    "uncertainTokens": 263
+  },
+  "missionsP1Tokens": {
+    "nullZoneTokens": 75,
+    "uncertainTokens": 155
+  },
+  "spawnMissingCardArt": [],
+  "tokensNullCountTotal": 426,
+  "unsupportedMapPacks": [
+    {
+      "name": "White Death",
+      "packId": "fan_wd",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Eternal Empire",
+      "packId": "fan_ee",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Toxic City Mall",
+      "packId": "cls_tcm",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Rue Morgue (partial: only 10R annotated)",
+      "packId": "cls_s3",
+      "reason": "PARTIAL_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Angry Neighbors (partial: only 6 tiles annotated)",
+      "packId": "cls_an",
+      "reason": "PARTIAL_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Western: Undead or Alive",
+      "packId": "wes_core",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Sci-Fi: Invader",
+      "packId": "sci_core",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    },
+    {
+      "name": "Modern 2nd Edition",
+      "packId": "m2e_core",
+      "reason": "NO_ZONE_JSON",
+      "supported": false
+    }
+  ],
+  "zombiesMissingAndUnverifiedCount": 38,
+  "zombiesMissingStandeeCount": 19,
+  "zombiesMissingStandeeIds": [
+    "cls_vip_walker",
+    "cls_zombie_crowz",
+    "cls_zombie_dog",
+    "fan_abominabunny",
+    "fan_chromatiz",
+    "fan_count_temeraire",
+    "fan_fatty_burster",
+    "fan_feral_dragon",
+    "fan_gorgomination",
+    "fan_horde_brother",
+    "fan_murder_of_crowz",
+    "fan_queen_severa",
+    "fan_siege_breaker",
+    "fan_swamp_lurker",
+    "fan_the_magenta_covfefe_of_aargh",
+    "fan_vault_warden",
+    "fan_werezombie",
+    "fan_zombie_giant",
+    "sci_shadow_abomination"
+  ]
+}

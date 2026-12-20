@@ -1,0 +1,3283 @@
+{
+  "missions": [
+    {
+      "difficulty": "Tutorial",
+      "id": "cls_s1_m00",
+      "minutes": 20,
+      "name": "Tutorial",
+      "number": 0,
+      "objectives": [
+        "Take the objective token."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.11,
+            0.07
+          ],
+          "note": "",
+          "tile": "2B",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2B_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.18
+          ],
+          "note": "",
+          "tile": "2B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2B_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.11,
+            0.49
+          ],
+          "note": "1 Walker placed at setup",
+          "tile": "2B",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "2B_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "2B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "2B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.49
+          ],
+          "note": "1 Walker placed at setup",
+          "tile": "1B",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "1B_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.18,
+            0.79
+          ],
+          "note": "",
+          "tile": "1B",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "1B_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.9
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "1B_z_s5"
+        }
+      ],
+      "specialRules": [
+        "Use a reduced zombie deck made only of zombie cards 1-4 and 41.",
+        "Pistol, Fire Axe and Crowbar are not dealt as starting equipment; place them on top of the equipment deck so they are found first when searching. Pans are dealt normally."
+      ],
+      "survivors": "4+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "2B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "1B"
+        }
+      ],
+      "tilesNeeded": [
+        "2B",
+        "1B"
+      ],
+      "uncertain": []
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s1_m01",
+      "minutes": 150,
+      "name": "City Blocks",
+      "number": 1,
+      "objectives": [
+        "Take every objective token.",
+        "Find at least one Canned Food, one Rice and one Water card.",
+        "After that, get at least one survivor to the exit zone; the escaped survivors' equipment must include the three supply cards to win."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0,
+            0.07
+          ],
+          "note": "spawn token on top edge, straddling 2C/1C seam",
+          "tile": "1C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.18
+          ],
+          "note": "",
+          "tile": "2C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2C_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.18
+          ],
+          "note": "",
+          "tile": "1C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "1C_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.71,
+            0.23
+          ],
+          "note": "",
+          "tile": "4B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.52
+          ],
+          "note": "locked door",
+          "tile": "1C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "1C_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.57
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "2C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "4B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.94,
+            0.02
+          ],
+          "note": "spawn token on right edge, straddling 4B/5D seam",
+          "tile": "5D",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.58,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "5D",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "5D_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.52
+          ],
+          "note": "",
+          "tile": "5C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.4,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "5C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "5C_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.39,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.02
+          ],
+          "note": "spawn token on left edge, straddling 5C/6B seam",
+          "tile": "6B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "6B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "6B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.32,
+            0.49
+          ],
+          "note": "",
+          "tile": "6B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "6B_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.27,
+            0.52
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "1B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.54
+          ],
+          "note": "locked door",
+          "tile": "5E",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5E_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.85
+          ],
+          "note": "",
+          "tile": "1B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "1B_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0,
+            0.95
+          ],
+          "note": "spawn token on bottom edge, straddling 5E/1B seam",
+          "tile": "1B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.49,
+            0.52
+          ],
+          "note": "",
+          "tile": "7B",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "7B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.9
+          ],
+          "note": "",
+          "tile": "6B",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "6B_z_s6"
+        }
+      ],
+      "specialRules": [
+        "Each objective token taken awards 5 XP to the survivor who takes it."
+      ],
+      "survivors": "4+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "2C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "1C"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "4B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "5C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "7B"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "5D"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 2,
+          "tile": "6B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 2,
+          "tile": "5E"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "1B"
+        }
+      ],
+      "tilesNeeded": [
+        "2C",
+        "1C",
+        "4B",
+        "5C",
+        "7B",
+        "5D",
+        "6B",
+        "5E",
+        "1B"
+      ],
+      "uncertain": [
+        "spawn on 1C at 0,0.07: spawn token on top edge, straddling 2C/1C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5D at 0.94,0.02: spawn token on right edge, straddling 4B/5D seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 6B at 0.06,0.02: spawn token on left edge, straddling 5C/6B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 1B at 0,0.95: spawn token on bottom edge, straddling 5E/1B seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s1_m02",
+      "minutes": 60,
+      "name": "Y-Zone",
+      "number": 2,
+      "objectives": [
+        "Get every survivor to the exit zone."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.74,
+            0.11
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "1B_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.1
+          ],
+          "note": "",
+          "tile": "1B",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "1B_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "4B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "4E",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4E_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.01
+          ],
+          "note": "spawn token on left edge, straddling 4B/7B seam",
+          "tile": "7B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.94,
+            0.01
+          ],
+          "note": "spawn token on right edge, straddling 1B/6B seam",
+          "tile": "6B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.63,
+            0.28
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.28
+          ],
+          "note": "locked door",
+          "tile": "5D",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "5D_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.51
+          ],
+          "note": "medicine cabinet",
+          "tile": "7B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "7B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.41,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "6B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "6B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.41,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0
+          ],
+          "note": "spawn token on left edge, straddling 7B/3C seam",
+          "tile": "3C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.94,
+            0
+          ],
+          "note": "spawn token on right edge, straddling 6B/2C seam",
+          "tile": "2C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.27
+          ],
+          "note": "locked door",
+          "tile": "3C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "3C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.46,
+            0.27
+          ],
+          "note": "locked door",
+          "tile": "4C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.74,
+            0.45
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "2C_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.89,
+            0.94
+          ],
+          "note": "",
+          "tile": "2C",
+          "type": "exit",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2C_z_s5"
+        }
+      ],
+      "specialRules": [
+        "The objective token is a medicine cabinet; the survivor who takes it immediately discards a Wounded card."
+      ],
+      "survivors": "4+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "4B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "4E"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "1B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "7B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "5D"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "6B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "3C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 2,
+          "tile": "4C"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 2,
+          "tile": "2C"
+        }
+      ],
+      "tilesNeeded": [
+        "4B",
+        "4E",
+        "1B",
+        "7B",
+        "5D",
+        "6B",
+        "3C",
+        "4C",
+        "2C"
+      ],
+      "uncertain": [
+        "spawn on 7B at 0.08,0.01: spawn token on left edge, straddling 4B/7B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 6B at 0.94,0.01: spawn token on right edge, straddling 1B/6B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 3C at 0.08,0: spawn token on left edge, straddling 7B/3C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 2C at 0.94,0: spawn token on right edge, straddling 6B/2C seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s1_m03",
+      "minutes": 90,
+      "name": "The 24hrs Race of Zombicity",
+      "number": 3,
+      "objectives": [
+        "Get at least one survivor to the Red danger level."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.85,
+            0.17
+          ],
+          "note": "",
+          "tile": "2C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2C_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.79,
+            0.22
+          ],
+          "note": "",
+          "tile": "4D",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "4D_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.82,
+            0.6
+          ],
+          "note": "",
+          "tile": "4B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4B_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.46,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "2C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "4D",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4D_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "4B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.11,
+            0.02
+          ],
+          "note": "spawn token on left edge, straddling 2C/5C seam",
+          "tile": "5C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.02
+          ],
+          "note": "spawn token on right edge, straddling 4B/5F seam",
+          "tile": "5F",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.13,
+            0.05
+          ],
+          "note": "police car, straddling 2C/5C seam at left edge",
+          "tile": "5C",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.56,
+            0.08
+          ],
+          "note": "pimpmobile, straddling 4D/6B seam",
+          "tile": "6B",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.52
+          ],
+          "note": "",
+          "tile": "5C",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.53
+          ],
+          "note": "locked door",
+          "tile": "5C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.68,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "6B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "6B_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.66,
+            0.54
+          ],
+          "note": "",
+          "tile": "6B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "6B_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.53
+          ],
+          "note": "locked door",
+          "tile": "5F",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5F_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.07,
+            0.02
+          ],
+          "note": "spawn token on left edge, straddling 5C/1B seam",
+          "tile": "1B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.03
+          ],
+          "note": "spawn token on right edge, straddling 5F/4E seam",
+          "tile": "4E",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.56,
+            0.07
+          ],
+          "note": "police car, straddling 6B/3C seam",
+          "tile": "3C",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.46,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "1B_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "3C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "3C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "4E",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4E_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.83,
+            0.51
+          ],
+          "note": "",
+          "tile": "1B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "1B_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.24,
+            0.89
+          ],
+          "note": "",
+          "tile": "3C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "3C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.8
+          ],
+          "note": "",
+          "tile": "4E",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4E_z_b3"
+        }
+      ],
+      "specialRules": [
+        "Each objective token taken awards 5 XP.",
+        "Cars may be driven.",
+        "The pimpmobile may be searched once only and holds one of its two special weapons, drawn at random.",
+        "Police cars may be searched repeatedly: draw until a weapon is found and discard the rest; an Aaahh! card spawns a Walker and ends the search."
+      ],
+      "survivors": "4+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "2C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "4D"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "4B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "5C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "6B"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "5F"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "1B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "3C"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "4E"
+        }
+      ],
+      "tilesNeeded": [
+        "2C",
+        "4D",
+        "4B",
+        "5C",
+        "6B",
+        "5F",
+        "1B",
+        "3C",
+        "4E"
+      ],
+      "uncertain": [
+        "spawn on 5C at 0.11,0.02: spawn token on left edge, straddling 2C/5C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5F at 0.95,0.02: spawn token on right edge, straddling 4B/5F seam; zoneId left null because the token/zone straddles a tile seam",
+        "car on 5C at 0.13,0.05: police car, straddling 2C/5C seam at left edge; zoneId left null because the token/zone straddles a tile seam",
+        "car on 6B at 0.56,0.08: pimpmobile, straddling 4D/6B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 1B at 0.07,0.02: spawn token on left edge, straddling 5C/1B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 4E at 0.95,0.03: spawn token on right edge, straddling 5F/4E seam; zoneId left null because the token/zone straddles a tile seam",
+        "car on 3C at 0.56,0.07: police car, straddling 6B/3C seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s1_m04",
+      "minutes": 90,
+      "name": "Drive-By Shooting",
+      "number": 4,
+      "objectives": [
+        "Take every objective token.",
+        "Then gather all remaining survivors in one spawn zone and clear that zone of zombies."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.78,
+            0.15
+          ],
+          "note": "",
+          "tile": "3C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "3C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.79,
+            0.25
+          ],
+          "note": "",
+          "tile": "4D",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "4D_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.55,
+            0.18
+          ],
+          "note": "",
+          "tile": "2C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "2C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.17
+          ],
+          "note": "",
+          "tile": "5F",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "5F_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.07
+          ],
+          "note": "spawn token on top edge, straddling 2C/5F seam",
+          "tile": "5F",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.41,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "3C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "3C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.37,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "4D",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4D_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.58
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "2C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.58
+          ],
+          "note": "locked door",
+          "tile": "5F",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "5F_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.41
+          ],
+          "note": "locked door",
+          "tile": "5F",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "5F_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.02
+          ],
+          "note": "spawn token on left edge, straddling 3C/4E seam, partly behind start token",
+          "tile": "4E",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.02
+          ],
+          "note": "start token straddling 3C/4E seam",
+          "tile": "4E",
+          "type": "start",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.01
+          ],
+          "note": "spawn token on right edge, straddling 5F/5C seam",
+          "tile": "5C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.96
+          ],
+          "note": "pimpmobile, straddling tile crossroads 3C/4D/4E/4B",
+          "tile": "4D",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0
+          ],
+          "note": "police car, straddling 2C/2B seam",
+          "tile": "2B",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.12,
+            0
+          ],
+          "note": "police car, straddling 5F/5C seam",
+          "tile": "5C",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.53,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "4E",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4E_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "4B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.43
+          ],
+          "note": "locked door",
+          "tile": "2B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "2B_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.46
+          ],
+          "note": "locked door",
+          "tile": "5C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "5C_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.61
+          ],
+          "note": "locked door",
+          "tile": "5C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "5C_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.25,
+            0.81
+          ],
+          "note": "",
+          "tile": "4E",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4E_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.55,
+            0.87
+          ],
+          "note": "",
+          "tile": "2B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "2B_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.86
+          ],
+          "note": "",
+          "tile": "5C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "5C_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.95
+          ],
+          "note": "spawn token on bottom edge, straddling 2B/5C seam",
+          "tile": "5C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        }
+      ],
+      "specialRules": [
+        "Each objective token taken awards 5 XP.",
+        "Cars may be driven.",
+        "The pimpmobile may be searched once only and holds one of its two special weapons, drawn at random.",
+        "Police cars may be searched repeatedly: draw until a weapon is found and discard the rest; an Aaahh! card spawns a zombie and ends the search."
+      ],
+      "survivors": "4+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "3C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "4D"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "2C"
+        },
+        {
+          "col": 3,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "5F"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "4E"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "4B"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "2B"
+        },
+        {
+          "col": 3,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "5C"
+        }
+      ],
+      "tilesNeeded": [
+        "3C",
+        "4D",
+        "2C",
+        "5F",
+        "4E",
+        "4B",
+        "2B",
+        "5C"
+      ],
+      "uncertain": [
+        "spawn on 5F at 0.02,0.07: spawn token on top edge, straddling 2C/5F seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 4E at 0.05,0.02: spawn token on left edge, straddling 3C/4E seam, partly behind start token; zoneId left null because the token/zone straddles a tile seam",
+        "start on 4E at 0.17,0.02: start token straddling 3C/4E seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5C at 0.95,0.01: spawn token on right edge, straddling 5F/5C seam; zoneId left null because the token/zone straddles a tile seam",
+        "car on 4D at 0.08,0.96: pimpmobile, straddling tile crossroads 3C/4D/4E/4B; zoneId left null because the token/zone straddles a tile seam",
+        "car on 2B at 0.2,0: police car, straddling 2C/2B seam; zoneId left null because the token/zone straddles a tile seam",
+        "car on 5C at 0.12,0: police car, straddling 5F/5C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5C at 0.02,0.95: spawn token on bottom edge, straddling 2B/5C seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s1_m05",
+      "minutes": 180,
+      "name": "Big W",
+      "number": 5,
+      "objectives": [
+        "Take every objective token."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.02,
+            0.08
+          ],
+          "note": "spawn token on top edge, straddling 5D/2C seam",
+          "tile": "2C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.2
+          ],
+          "note": "",
+          "tile": "5D",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "5D_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.2
+          ],
+          "note": "",
+          "tile": "2C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "2C_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.12
+          ],
+          "note": "",
+          "tile": "1C",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "1C_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.73,
+            0.56
+          ],
+          "note": "locked door",
+          "tile": "1C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "1C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "5D",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5D_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.76
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "2C_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.02
+          ],
+          "note": "spawn token on left edge, straddling 5D/7B seam",
+          "tile": "7B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.63,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.62,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "6B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "6B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.51
+          ],
+          "note": "",
+          "tile": "6B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "6B_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.41,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.57,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "5C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "5C_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.74
+          ],
+          "note": "locked door at right edge of tile",
+          "tile": "6B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "6B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.08,
+            0.01
+          ],
+          "note": "spawn token on left edge, straddling 7B/5E seam",
+          "tile": "5E",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.54,
+            0.28
+          ],
+          "note": "locked door",
+          "tile": "5E",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5E_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.45,
+            0.28
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "1B_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.92,
+            0.28
+          ],
+          "note": "locked door at right edge of tile",
+          "tile": "4B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "4B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.82
+          ],
+          "note": "",
+          "tile": "5E",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "5E_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.78,
+            0.82
+          ],
+          "note": "",
+          "tile": "4B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4B_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.93
+          ],
+          "note": "spawn token on bottom edge, straddling 5E/1B seam",
+          "tile": "1B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        }
+      ],
+      "specialRules": [
+        "Each objective token taken awards 5 XP."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "5D"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "2C"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "1C"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "7B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "5C"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "6B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 2,
+          "tile": "5E"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "1B"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 270,
+          "row": 2,
+          "tile": "4B"
+        }
+      ],
+      "tilesNeeded": [
+        "5D",
+        "2C",
+        "1C",
+        "7B",
+        "5C",
+        "6B",
+        "5E",
+        "1B",
+        "4B"
+      ],
+      "uncertain": [
+        "spawn on 2C at 0.02,0.08: spawn token on top edge, straddling 5D/2C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 7B at 0.08,0.02: spawn token on left edge, straddling 5D/7B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5E at 0.08,0.01: spawn token on left edge, straddling 7B/5E seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 1B at 0.02,0.93: spawn token on bottom edge, straddling 5E/1B seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s1_m06",
+      "minutes": 150,
+      "name": "The Escape",
+      "number": 6,
+      "objectives": [
+        "In order: load up to six supply cards (Canned Food, Rice or Water) into the cars.",
+        "Put the remaining survivors into as many cars as needed.",
+        "Drive to the exit zone; a car reaching it leaves the board with its occupants and supplies. Win if at least six supply cards got out."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.62,
+            0.17
+          ],
+          "note": "police car",
+          "tile": "4C",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.35,
+            0.27
+          ],
+          "note": "locked door, partly under police car",
+          "tile": "4C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.07
+          ],
+          "note": "spawn token on top edge, straddling 2C/7B seam",
+          "tile": "7B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.52
+          ],
+          "note": "",
+          "tile": "7B",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "7B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.52
+          ],
+          "note": "no-search marking over the starting building zone",
+          "tile": "7B",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "7B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.58
+          ],
+          "color": "green",
+          "note": "smashed door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.92
+          ],
+          "note": "exit token on right edge, straddling 7B/5D seam",
+          "tile": "7B",
+          "type": "exit",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.12
+          ],
+          "note": "spawn token on right edge, straddling 7B/5D seam, below exit",
+          "tile": "5D",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.91
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2C_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.13
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "1B_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.4
+          ],
+          "color": "green",
+          "note": "smashed door",
+          "tile": "5D",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "5D_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.63
+          ],
+          "note": "spawn token inside building room",
+          "tile": "5D",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5D_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.2,
+            0.86
+          ],
+          "note": "locked door",
+          "tile": "3C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "3C_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.55,
+            0.92
+          ],
+          "note": "pimpmobile",
+          "tile": "3C",
+          "type": "car",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "3C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.95
+          ],
+          "note": "spawn token on bottom edge, straddling 1B/5D seam",
+          "tile": "5D",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        }
+      ],
+      "specialRules": [
+        "The survivors' starting zone cannot be searched.",
+        "For one action, a survivor in a car's zone may place a supply card under that car token, or take one back.",
+        "Cars may be driven.",
+        "The pimpmobile may be searched once only and holds one of its two special weapons, drawn at random.",
+        "Police cars may be searched repeatedly: draw until a weapon is found and discard the rest; an Aaahh! card spawns a Walker and ends the search."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "4C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "2C"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "7B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "3C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "1B"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "5D"
+        }
+      ],
+      "tilesNeeded": [
+        "4C",
+        "2C",
+        "7B",
+        "3C",
+        "1B",
+        "5D"
+      ],
+      "uncertain": [
+        "spawn on 7B at 0.02,0.07: spawn token on top edge, straddling 2C/7B seam; zoneId left null because the token/zone straddles a tile seam",
+        "exit on 7B at 0.95,0.92: exit token on right edge, straddling 7B/5D seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5D at 0.95,0.12: spawn token on right edge, straddling 7B/5D seam, below exit; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5D at 0.02,0.95: spawn token on bottom edge, straddling 1B/5D seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Easy",
+      "id": "cls_s1_m07",
+      "minutes": 45,
+      "name": "Grindhouse",
+      "number": 7,
+      "objectives": [
+        "Neutralize every zombie spawn zone."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.6,
+            0.06
+          ],
+          "note": "spawn token inside building room at top edge",
+          "tile": "3C",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "3C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.48
+          ],
+          "note": "",
+          "tile": "3C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "3C_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.88,
+            0.1
+          ],
+          "note": "objective in street corner zone",
+          "tile": "2C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "2C_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.16,
+            0.62
+          ],
+          "note": "single Walker",
+          "tile": "3C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "3C_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.7,
+            0.22
+          ],
+          "note": "single Walker",
+          "tile": "3C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "3C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.68,
+            0.5
+          ],
+          "note": "single Walker",
+          "tile": "3C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "3C_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0,
+            0.12
+          ],
+          "note": "single Walker, token straddling 3C/2C seam",
+          "tile": "2C",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.5,
+            0.18
+          ],
+          "note": "single Walker",
+          "tile": "2C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "2C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.56
+          ],
+          "note": "single Walker",
+          "tile": "2C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "2C_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.46,
+            0.56
+          ],
+          "note": "single Walker",
+          "tile": "2C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "2C_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.14,
+            0.74
+          ],
+          "note": "locked door",
+          "tile": "3C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "3C_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.72,
+            0.54
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "2C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.99
+          ],
+          "note": "start token at map centre, straddling all four tiles",
+          "tile": "3C",
+          "type": "start",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.9
+          ],
+          "note": "3 permanent noise counters printed in this half of the right-edge street zone",
+          "tile": "2C",
+          "type": "noise",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.9,
+            0.1
+          ],
+          "note": "4 permanent noise counters printed in this half of the right-edge street zone",
+          "tile": "4C",
+          "type": "noise",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.03,
+            0.44
+          ],
+          "note": "locked door at left edge of tile; tile rotation unresolved in printed map",
+          "tile": "2B",
+          "type": "door",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.49
+          ],
+          "note": "single Walker; tile rotation unresolved in printed map",
+          "tile": "2B",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.61,
+            0.48
+          ],
+          "note": "single Walker; tile rotation unresolved in printed map",
+          "tile": "2B",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.83
+          ],
+          "note": "single Walker; tile rotation unresolved in printed map",
+          "tile": "2B",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.6,
+            0.83
+          ],
+          "note": "single Walker; tile rotation unresolved in printed map",
+          "tile": "2B",
+          "type": "other",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.58,
+            0.26
+          ],
+          "note": "locked door",
+          "tile": "4C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "4C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.7,
+            0.41
+          ],
+          "note": "",
+          "tile": "4C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.23,
+            0.41
+          ],
+          "note": "single Walker",
+          "tile": "4C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4C_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.88,
+            0.45
+          ],
+          "note": "single Walker",
+          "tile": "4C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "4C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.1,
+            0.79
+          ],
+          "note": "single Walker",
+          "tile": "4C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B4",
+          "zoneId": "4C_z_b4"
+        },
+        {
+          "approxTileXY": [
+            0.7,
+            0.73
+          ],
+          "note": "single Walker",
+          "tile": "4C",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4C_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.65,
+            0.94
+          ],
+          "note": "spawn token inside building room at bottom edge",
+          "tile": "4C",
+          "type": "spawn",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "4C_z_b2"
+        }
+      ],
+      "specialRules": [
+        "Each objective token taken awards 5 XP.",
+        "Opening one door of a building also opens that building's other door.",
+        "Every building zone starts with one Walker; opening a building still triggers the usual spawn draw.",
+        "Marked zombie-exit zones hold permanent noise counters; a zombie reaching one leaves the board, and if four zombies leave this way the game is lost at once.",
+        "A survivor may neutralize the spawn zone they occupy for one action if it holds no zombies; spawn zones stay active even while doors are locked."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "3C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "2C"
+        },
+        {
+          "col": 0,
+          "rotationDeg": null,
+          "row": 1,
+          "tile": "2B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 90,
+          "row": 1,
+          "tile": "4C"
+        }
+      ],
+      "tilesNeeded": [
+        "3C",
+        "2C",
+        "2B",
+        "4C"
+      ],
+      "uncertain": [
+        "other on 2C at 0,0.12: single Walker, token straddling 3C/2C seam; zoneId left null because the token/zone straddles a tile seam",
+        "start on 3C at 0.81,0.99: start token at map centre, straddling all four tiles; zoneId left null because the token/zone straddles a tile seam",
+        "noise on 2C at 0.9,0.9: 3 permanent noise counters printed in this half of the right-edge street zone; zoneId left null because the token/zone straddles a tile seam",
+        "noise on 4C at 0.9,0.1: 4 permanent noise counters printed in this half of the right-edge street zone; zoneId left null because the token/zone straddles a tile seam",
+        "door on 2B at 0.03,0.44: locked door at left edge of tile; tile rotation unresolved in printed map; zoneId left null because the token/zone straddles a tile seam",
+        "other on 2B at 0.19,0.49: single Walker; tile rotation unresolved in printed map; zoneId left null because the token/zone straddles a tile seam",
+        "other on 2B at 0.61,0.48: single Walker; tile rotation unresolved in printed map; zoneId left null because the token/zone straddles a tile seam",
+        "other on 2B at 0.19,0.83: single Walker; tile rotation unresolved in printed map; zoneId left null because the token/zone straddles a tile seam",
+        "other on 2B at 0.6,0.83: single Walker; tile rotation unresolved in printed map; zoneId left null because the token/zone straddles a tile seam",
+        "Printed map is stretched vertically (tiles about 275x322 px). 2B rotationDeg is null: room arrangement suggests 270 but building/street block position suggests 0, so no single rotation fits the printed art; all 2B token zoneIds are left null",
+        "Noise counters: 7 triangles are printed split 3+4 across the 2C/4C seam in the right-edge street zone; whether the rule means seven per marked zone or seven in total is not resolved from the page, so both noise entries are marked uncertain"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s1_m08",
+      "minutes": 180,
+      "name": "Zombie Police",
+      "number": 8,
+      "objectives": [
+        "Put at least one survivor in the marked bunker zone and clear it of zombies."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.02,
+            0.07
+          ],
+          "note": "spawn token on top edge, straddling 2C/7B seam",
+          "tile": "7B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.07
+          ],
+          "note": "spawn token on top edge, straddling 7B/4B seam",
+          "tile": "4B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.17
+          ],
+          "color": "green",
+          "note": "green objective, 5 XP",
+          "tile": "2C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2C_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.81,
+            0.23
+          ],
+          "color": "blue",
+          "note": "blue objective, 5 XP",
+          "tile": "4B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "4B_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.58
+          ],
+          "color": "blue",
+          "note": "blue door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "2C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.51
+          ],
+          "color": "green",
+          "note": "green door into bunker building",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.52
+          ],
+          "note": "bunker zone label",
+          "tile": "7B",
+          "type": "other",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "7B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.05,
+            0.95
+          ],
+          "color": "blue",
+          "note": "blue spawn token on left edge, straddling 2C/1B seam",
+          "tile": "2C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.11,
+            0.12
+          ],
+          "note": "",
+          "tile": "1B",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "1B_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.96
+          ],
+          "note": "pimpmobile, straddling tile crossroads 2C/7B/1B/5C",
+          "tile": "2C",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.07,
+            0.96
+          ],
+          "note": "police car, straddling tile crossroads 7B/4B/5C/3C",
+          "tile": "4B",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.91
+          ],
+          "note": "locked door",
+          "tile": "4B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "4B_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.14
+          ],
+          "note": "locked door",
+          "tile": "3C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "3C_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.58,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "1B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "5C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5C_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.52
+          ],
+          "color": "red",
+          "note": "plain objective, 5 XP, not a coloured objective",
+          "tile": "5C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.95
+          ],
+          "note": "spawn token on bottom edge, straddling 1B/5C seam",
+          "tile": "5C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.95
+          ],
+          "note": "spawn token on bottom edge, straddling 5C/3C seam",
+          "tile": "3C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        }
+      ],
+      "specialRules": [
+        "The blue door stays shut until the blue objective is taken.",
+        "The blue spawn zone activates only after the blue objective is taken.",
+        "The green door stays shut until the green objective is taken.",
+        "Each objective token taken awards 5 XP.",
+        "Cars may be driven.",
+        "The pimpmobile may be searched once only and holds one of its two special weapons, drawn at random.",
+        "Police cars may be searched repeatedly: draw until a weapon is found and discard the rest; an Aaahh! card spawns a Walker and ends the search."
+      ],
+      "survivors": "6+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "2C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 0,
+          "tile": "7B"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "4B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "1B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "5C"
+        },
+        {
+          "col": 2,
+          "rotationDeg": 180,
+          "row": 1,
+          "tile": "3C"
+        }
+      ],
+      "tilesNeeded": [
+        "2C",
+        "7B",
+        "4B",
+        "1B",
+        "5C",
+        "3C"
+      ],
+      "uncertain": [
+        "spawn on 7B at 0.02,0.07: spawn token on top edge, straddling 2C/7B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 4B at 0.02,0.07: spawn token on top edge, straddling 7B/4B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 2C at 0.05,0.95: blue spawn token on left edge, straddling 2C/1B seam; zoneId left null because the token/zone straddles a tile seam",
+        "car on 2C at 0.93,0.96: pimpmobile, straddling tile crossroads 2C/7B/1B/5C; zoneId left null because the token/zone straddles a tile seam",
+        "car on 4B at 0.07,0.96: police car, straddling tile crossroads 7B/4B/5C/3C; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5C at 0.02,0.95: spawn token on bottom edge, straddling 1B/5C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 3C at 0.02,0.95: spawn token on bottom edge, straddling 5C/3C seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Medium",
+      "id": "cls_s1_m09",
+      "minutes": 90,
+      "name": "Might Makes Right",
+      "number": 9,
+      "objectives": [
+        "Take every objective token.",
+        "Return survivors to the starting zone and move them off the board: four survivors with one player, five with two players, six with three players. Win as soon as the required number has left."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.01,
+            0.06
+          ],
+          "note": "spawn token on top edge, straddling 1B/2B seam",
+          "tile": "2B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.19,
+            0.19
+          ],
+          "note": "",
+          "tile": "1B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B2",
+          "zoneId": "1B_z_b2"
+        },
+        {
+          "approxTileXY": [
+            0.86,
+            0.19
+          ],
+          "note": "",
+          "tile": "2B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2B_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.74,
+            0.58
+          ],
+          "note": "locked door",
+          "tile": "1B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "1B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.28,
+            0.58
+          ],
+          "note": "locked door",
+          "tile": "2B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "2B_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.06,
+            0.02
+          ],
+          "note": "spawn token on left edge, straddling 1B/2C seam",
+          "tile": "2C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.94,
+            0.01
+          ],
+          "note": "spawn token on right edge, straddling 2B/7B seam",
+          "tile": "7B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            1,
+            1
+          ],
+          "note": "police car at map centre, straddling all four tiles; search only, cannot be driven",
+          "tile": "1B",
+          "type": "car",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.74,
+            0.46
+          ],
+          "note": "locked door",
+          "tile": "2C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S4",
+          "zoneId": "2C_z_s4"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.29
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.17,
+            0.86
+          ],
+          "note": "",
+          "tile": "2C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2C_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.52
+          ],
+          "note": "",
+          "tile": "7B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "7B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.01,
+            0.92
+          ],
+          "note": "start token on bottom edge, straddling 2C/7B seam",
+          "tile": "7B",
+          "type": "start",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        }
+      ],
+      "specialRules": [
+        "Designed for one to three players; each player starts with a single survivor.",
+        "Three objective counters are neutral and identical on both sides; the fourth is marked on one side. Place all four face down at random.",
+        "Each objective awards 5 XP. Taking a neutral objective lets the player controlling fewest survivors add a new survivor, without equipment, in that zone; the marked objective grants no new survivor.",
+        "Cars cannot be driven.",
+        "The police car may be searched repeatedly: draw until a weapon is found and discard the rest; an Aaahh! card spawns a Walker and ends the search."
+      ],
+      "survivors": "Special",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 90,
+          "row": 0,
+          "tile": "1B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "2B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "2C"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "7B"
+        }
+      ],
+      "tilesNeeded": [
+        "1B",
+        "2B",
+        "2C",
+        "7B"
+      ],
+      "uncertain": [
+        "spawn on 2B at 0.01,0.06: spawn token on top edge, straddling 1B/2B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 2C at 0.06,0.02: spawn token on left edge, straddling 1B/2C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 7B at 0.94,0.01: spawn token on right edge, straddling 2B/7B seam; zoneId left null because the token/zone straddles a tile seam",
+        "car on 1B at 1,1: police car at map centre, straddling all four tiles; search only, cannot be driven; zoneId left null because the token/zone straddles a tile seam",
+        "start on 7B at 0.01,0.92: start token on bottom edge, straddling 2C/7B seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    },
+    {
+      "difficulty": "Hard",
+      "id": "cls_s1_m10",
+      "minutes": 120,
+      "name": "Small Town",
+      "number": 10,
+      "objectives": [
+        "Take every objective token."
+      ],
+      "setupTokens": [
+        {
+          "approxTileXY": [
+            0.02,
+            0.07
+          ],
+          "note": "spawn token on top edge, straddling 7B/2B seam",
+          "tile": "2B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.28,
+            0.12
+          ],
+          "note": "locked door",
+          "tile": "2B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S5",
+          "zoneId": "2B_z_s5"
+        },
+        {
+          "approxTileXY": [
+            0.85,
+            0.2
+          ],
+          "note": "",
+          "tile": "2B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B3",
+          "zoneId": "2B_z_b3"
+        },
+        {
+          "approxTileXY": [
+            0.29,
+            0.52
+          ],
+          "note": "locked door",
+          "tile": "7B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S3",
+          "zoneId": "7B_z_s3"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.52
+          ],
+          "note": "",
+          "tile": "7B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "7B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.75
+          ],
+          "note": "locked door",
+          "tile": "2B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S1",
+          "zoneId": "2B_z_s1"
+        },
+        {
+          "approxTileXY": [
+            0.07,
+            0.02
+          ],
+          "note": "spawn token on left edge, straddling 7B/5B seam",
+          "tile": "5B",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.95,
+            0.01
+          ],
+          "note": "spawn token on right edge, straddling 2B/5C seam",
+          "tile": "5C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.28
+          ],
+          "note": "locked door",
+          "tile": "5B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S2",
+          "zoneId": "5B_z_s2"
+        },
+        {
+          "approxTileXY": [
+            0.93,
+            0.28
+          ],
+          "note": "locked door at right edge of tile",
+          "tile": "5C",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S7",
+          "zoneId": "5C_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.52,
+            0.51
+          ],
+          "note": "",
+          "tile": "5B",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5B_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.51,
+            0.51
+          ],
+          "note": "",
+          "tile": "5C",
+          "type": "objective",
+          "uncertain": false,
+          "zoneCode": "B1",
+          "zoneId": "5C_z_b1"
+        },
+        {
+          "approxTileXY": [
+            0.75,
+            0.93
+          ],
+          "note": "locked door",
+          "tile": "5B",
+          "type": "door",
+          "uncertain": false,
+          "zoneCode": "S7",
+          "zoneId": "5B_z_s7"
+        },
+        {
+          "approxTileXY": [
+            0.02,
+            0.94
+          ],
+          "note": "spawn token on bottom edge, straddling 5B/5C seam",
+          "tile": "5C",
+          "type": "spawn",
+          "uncertain": true,
+          "zoneCode": null,
+          "zoneId": null
+        },
+        {
+          "approxTileXY": [
+            0.91,
+            0.91
+          ],
+          "note": "",
+          "tile": "5C",
+          "type": "start",
+          "uncertain": false,
+          "zoneCode": "S6",
+          "zoneId": "5C_z_s6"
+        }
+      ],
+      "specialRules": [
+        "Each objective token taken awards 5 XP."
+      ],
+      "survivors": "4+",
+      "tileLayout": [
+        {
+          "col": 0,
+          "rotationDeg": 270,
+          "row": 0,
+          "tile": "7B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 180,
+          "row": 0,
+          "tile": "2B"
+        },
+        {
+          "col": 0,
+          "rotationDeg": 0,
+          "row": 1,
+          "tile": "5B"
+        },
+        {
+          "col": 1,
+          "rotationDeg": 270,
+          "row": 1,
+          "tile": "5C"
+        }
+      ],
+      "tilesNeeded": [
+        "7B",
+        "2B",
+        "5B",
+        "5C"
+      ],
+      "uncertain": [
+        "spawn on 2B at 0.02,0.07: spawn token on top edge, straddling 7B/2B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5B at 0.07,0.02: spawn token on left edge, straddling 7B/5B seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5C at 0.95,0.01: spawn token on right edge, straddling 2B/5C seam; zoneId left null because the token/zone straddles a tile seam",
+        "spawn on 5C at 0.02,0.94: spawn token on bottom edge, straddling 5B/5C seam; zoneId left null because the token/zone straddles a tile seam"
+      ]
+    }
+  ],
+  "series": "Classic",
+  "set": "Season 1",
+  "source": "Classic Season 1 rulebook missions printed pp.20-30 (00 Tutorial + 01-10), text src/cls_s1.txt and rendered pages src/pages_s1/p-20.png..p-30.png; zone polygons from zombicide-cls-s1-zones/map_cls_s1_tile_*.json. rotationDeg is clockwise rotation of the tile in the mission map relative to the zone-JSON (canonical) orientation; approxTileXY is token centre within its tile as printed (x right, y down, 0-1), inverse-rotated for point-in-polygon zone lookup. Door zoneId is the zone containing the token centre (usually street side of the wall). Objectives/special rules paraphrased."
+}

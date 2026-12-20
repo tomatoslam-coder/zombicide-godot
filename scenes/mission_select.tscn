@@ -1,0 +1,90 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/mission_select.gd" id="1"]
+
+[node name="MissionSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.08, 0.12, 1)
+
+[node name="SafeMargin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 12
+
+[node name="VBox" type="VBoxContainer" parent="SafeMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopBar" type="HBoxContainer" parent="SafeMargin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BtnBack" type="Button" parent="SafeMargin/VBox/TopBar"]
+layout_mode = 2
+text = "Back"
+
+[node name="LblHeader" type="Label" parent="SafeMargin/VBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "Mission Select"
+
+[node name="BodyHBox" type="HBoxContainer" parent="SafeMargin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="MissionScroll" type="ScrollContainer" parent="SafeMargin/VBox/BodyHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MissionList" type="VBoxContainer" parent="SafeMargin/VBox/BodyHBox/MissionScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="PreflightPanel" type="PanelContainer" parent="SafeMargin/VBox/BodyHBox"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="SafeMargin/VBox/BodyHBox/PreflightPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="LblTitle" type="Label" parent="SafeMargin/VBox/BodyHBox/PreflightPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Manifest Preflight & Gap Check"
+
+[node name="LblPreflight" type="Label" parent="SafeMargin/VBox/BodyHBox/PreflightPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 13
+text = "Select a mission..."
+autowrap_mode = 3
+
+[node name="BtnStart" type="Button" parent="SafeMargin/VBox/BodyHBox/PreflightPanel/VBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "Start Mission (Offline)"

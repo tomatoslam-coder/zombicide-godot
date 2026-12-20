@@ -1,0 +1,1837 @@
+{
+  "canonicalDriveDate": "2026-12-19",
+  "items": {
+    "aaahh": {
+      "accuracy": null,
+      "armor": null,
+      "card": null,
+      "count_total": 4,
+      "damage": null,
+      "deck": {
+        "standard": 4
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "aaahh",
+      "keywords": [],
+      "name": "Aaahh!!",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "none",
+      "special": "Ambush: place 1 Standard Walker in the Zone you just Searched.",
+      "type": "ambush",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "apples": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/apples.webp",
+      "count_total": 2,
+      "damage": null,
+      "deck": {
+        "standard": 2
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "apples",
+      "keywords": [],
+      "name": "Apples",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "backpack",
+      "special": "Discard this card: gain 1 experience point.",
+      "type": "food",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "axe": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/axe.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 1,
+      "door_open": {
+        "can_open": true,
+        "noisy": true,
+        "requires_roll": false
+      },
+      "dual": true,
+      "id": "axe",
+      "keywords": [],
+      "name": "Axe",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 0,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "bag_of_rice": {
+      "card": "res://assets/packs/cls_s1/equipment/bag_of_rice.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "bag_of_rice",
+      "name": "Bag of Rice",
+      "packId": "cls_s1",
+      "type": "food",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "bismuth": {
+      "card": "res://assets/packs/cls_s1/equipment/bismuth.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "bismuth",
+      "name": "Bismuth",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "bow": {
+      "card": "res://assets/packs/cls_s1/equipment/bow.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "bow",
+      "name": "Bow",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "canned_food": {
+      "card": "res://assets/packs/cls_s1/equipment/canned_food.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "canned_food",
+      "name": "Canned Food",
+      "packId": "cls_s1",
+      "type": "food",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "chainmail_armor": {
+      "accuracy": null,
+      "armor": 4,
+      "card": "res://assets/packs/fan_bp/equipment/chainmail_armor.webp",
+      "count_total": 2,
+      "damage": null,
+      "deck": {
+        "standard": 2
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "chainmail_armor",
+      "keywords": [],
+      "name": "Chainmail Armor",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "body",
+      "special": "Armor roll succeeds on 4+ per Wound.",
+      "type": "armor",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "cherry": {
+      "card": "res://assets/packs/cls_s1/equipment/cherry.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "cherry",
+      "name": "Cherry",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "cookies": {
+      "card": "res://assets/packs/cls_s1/equipment/cookies.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "cookies",
+      "name": "Cookies",
+      "packId": "cls_s1",
+      "type": "food",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "crossbow": {
+      "card": "res://assets/packs/cls_s1/equipment/crossbow.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "crossbow",
+      "name": "Crossbow",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "dagger": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/dagger.webp",
+      "count_total": 4,
+      "damage": 1,
+      "deck": {
+        "standard": 4
+      },
+      "dice": 1,
+      "door_open": {
+        "can_open": true,
+        "noisy": true,
+        "note": "Roll weapon dice; door opens if any die >= accuracy. Noise token placed.",
+        "requires_roll": true
+      },
+      "dual": true,
+      "id": "dagger",
+      "keywords": [],
+      "name": "Dagger",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 0,
+      "range_min": 0,
+      "slot": "hand",
+      "special": "Gain +1 die with another equipped Melee weapon (reciprocal when dual-wielding two Daggers).",
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "death_strike": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/death_strike.webp",
+      "count_total": 2,
+      "damage": 2,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 1,
+      "door_open": null,
+      "dual": true,
+      "id": "death_strike",
+      "keywords": [],
+      "name": "Death Strike",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "combat_spell",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "desert_eagle": {
+      "card": "res://assets/packs/cls_s1/equipment/desert_eagle.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "desert_eagle",
+      "name": "Desert Eagle",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "double_barrel": {
+      "card": "res://assets/packs/cls_s1/equipment/double_barrel.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "double_barrel",
+      "name": "Double Barrel",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "doug_s_dream": {
+      "card": "res://assets/packs/cls_s1/equipment/doug_s_dream.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "doug_s_dream",
+      "name": "Doug's Dream",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "dragon_bile": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/dragon_bile.webp",
+      "count_total": 4,
+      "damage": null,
+      "deck": {
+        "standard": 4
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "dragon_bile",
+      "keywords": [],
+      "name": "Dragon Bile",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": "Spend an Action and discard from Hand: put a Dragon Bile token at Range 0-1.",
+      "type": "item",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "energy_drink": {
+      "card": "res://assets/packs/cls_s1/equipment/energy_drink.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "energy_drink",
+      "name": "Energy Drink",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "evil_twins": {
+      "card": "res://assets/packs/cls_s1/equipment/evil_twins.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "evil_twins",
+      "name": "Evil Twins",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "fireball": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/fireball.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 3,
+      "door_open": null,
+      "dual": true,
+      "id": "fireball",
+      "keywords": [],
+      "name": "Fireball",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "combat_spell",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "flamethrower": {
+      "card": "res://assets/packs/cls_s1/equipment/flamethrower.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "flamethrower",
+      "name": "Flamethrower",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "flashlight": {
+      "card": "res://assets/packs/cls_s1/equipment/flashlight.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "flashlight",
+      "name": "Flashlight",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "gas_mask": {
+      "card": "res://assets/packs/cls_s1/equipment/gas_mask.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "gas_mask",
+      "name": "Gas Mask",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "gasoline_official": {
+      "card": "res://assets/packs/cls_s1/equipment/gasoline_official.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "gasoline_official",
+      "name": "Gasoline",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "gaspard": {
+      "card": "res://assets/packs/cls_s1/equipment/gaspard.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "gaspard",
+      "name": "Gaspard",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "glass_bottles": {
+      "card": "res://assets/packs/cls_s1/equipment/glass_bottles.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "glass_bottles",
+      "name": "Glass Bottles",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "goalie_mask_official": {
+      "card": "res://assets/packs/cls_s1/equipment/goalie_mask_official.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "goalie_mask_official",
+      "name": "Goalie Mask",
+      "packId": "cls_s1",
+      "type": "armor",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "great_sword": {
+      "accuracy": 5,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/great_sword.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 5,
+      "door_open": {
+        "can_open": true,
+        "noisy": true,
+        "note": "Roll weapon dice; door opens if any die >= accuracy. Noise token placed.",
+        "requires_roll": true
+      },
+      "dual": false,
+      "id": "great_sword",
+      "keywords": [],
+      "name": "Great Sword",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 0,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "gunblade": {
+      "card": "res://assets/packs/cls_s1/equipment/gunblade.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "gunblade",
+      "name": "Gunblade",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "gunman": {
+      "card": "res://assets/packs/cls_s1/equipment/gunman.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "gunman",
+      "name": "Gunman",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "hammer": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/hammer.webp",
+      "count_total": 2,
+      "damage": 2,
+      "deck": {
+        "standard": 1,
+        "starting": 1
+      },
+      "dice": 1,
+      "door_open": {
+        "can_open": true,
+        "noisy": true,
+        "note": "Roll weapon dice; door opens if any die >= accuracy. Noise token placed.",
+        "requires_roll": true
+      },
+      "dual": true,
+      "id": "hammer",
+      "keywords": [],
+      "name": "Hammer",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 0,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "hand_crossbow": {
+      "accuracy": 3,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/hand_crossbow.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 2,
+      "door_open": null,
+      "dual": true,
+      "id": "hand_crossbow",
+      "keywords": [
+        "bolts"
+      ],
+      "name": "Hand Crossbow",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": "1 Action to reload; free reload in End Phase. One reload Action reloads both when dual-wielding.",
+      "type": "ranged",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "handcannon": {
+      "card": "res://assets/packs/cls_s1/equipment/handcannon.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "handcannon",
+      "name": "Handcannon",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "handyman": {
+      "card": "res://assets/packs/cls_s1/equipment/handyman.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "handyman",
+      "name": "Handyman",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "healing": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/healing.webp",
+      "count_total": 1,
+      "damage": null,
+      "deck": {
+        "standard": 1
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "healing",
+      "keywords": [],
+      "name": "Healing",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "hand",
+      "special": "Once per Turn. Targeted Survivor recovers 1 Wound (up to starting total). Cannot resurrect. Cast at target Actor/Zone within Line of Sight (no numeric range).",
+      "type": "enchantment",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "hollow_point_rounds": {
+      "card": "res://assets/packs/cls_s1/equipment/hollow_point_rounds.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "hollow_point_rounds",
+      "name": "Hollow-Point Rounds",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "inferno": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/inferno.webp",
+      "count_total": 1,
+      "damage": 2,
+      "deck": {
+        "vault": 1
+      },
+      "dice": 4,
+      "door_open": null,
+      "dual": true,
+      "id": "inferno",
+      "keywords": [
+        "vault"
+      ],
+      "name": "Inferno",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "combat_spell",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "invisibility": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/invisibility.webp",
+      "count_total": 1,
+      "damage": null,
+      "deck": {
+        "standard": 1
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "invisibility",
+      "keywords": [],
+      "name": "Invisibility",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "hand",
+      "special": "Once per Turn. Targeted Survivor benefits from Rotten skill effects until end of Game Round; cancelled if he Attacks or makes Noise. Cast at target Actor/Zone within Line of Sight (no numeric range).",
+      "type": "enchantment",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "jack_jill": {
+      "card": "res://assets/packs/cls_s1/equipment/jack_jill.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "jack_jill",
+      "name": "Jack & Jill",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "king_s_mace": {
+      "card": null,
+      "count_total": null,
+      "deck": {
+        "vault": null
+      },
+      "id": "king_s_mace",
+      "name": "King's Mace",
+      "packId": "unclassified",
+      "unclassifiedNote": "Set unknown; excluded from all pack decks",
+      "verified": false
+    },
+    "la_guillotine": {
+      "card": "res://assets/packs/cls_s1/equipment/la_guillotine.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "la_guillotine",
+      "name": "La Guillotine",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "laser_pointer": {
+      "card": "res://assets/packs/cls_s1/equipment/laser_pointer.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "laser_pointer",
+      "name": "Laser Pointer",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "leather_armor": {
+      "accuracy": null,
+      "armor": 5,
+      "card": "res://assets/packs/fan_bp/equipment/leather_armor.webp",
+      "count_total": 2,
+      "damage": null,
+      "deck": {
+        "standard": 2
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "leather_armor",
+      "keywords": [],
+      "name": "Leather Armor",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "body",
+      "special": "Armor roll succeeds on 5+ per Wound.",
+      "type": "armor",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "lightning_bolt": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/lightning_bolt.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 1,
+      "door_open": null,
+      "dual": true,
+      "id": "lightning_bolt",
+      "keywords": [],
+      "name": "Lightning Bolt",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": 3,
+      "range_min": 0,
+      "slot": "hand",
+      "special": "Damage digit partially obscured in card photo read (appears to be 1); confirm before locking engine data.",
+      "type": "combat_spell",
+      "unverified_fields": [
+        "damage"
+      ],
+      "verified": false
+    },
+    "longbow": {
+      "accuracy": 3,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/longbow.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 1,
+      "door_open": null,
+      "dual": false,
+      "id": "longbow",
+      "keywords": [
+        "arrows"
+      ],
+      "name": "Longbow",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 3,
+      "range_min": 1,
+      "slot": "hand",
+      "special": null,
+      "type": "ranged",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "lucien": {
+      "card": "res://assets/packs/cls_s1/equipment/lucien.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "lucien",
+      "name": "Lucien",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "ma_s_shotgun": {
+      "card": "res://assets/packs/cls_s1/equipment/ma_s_shotgun.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "ma_s_shotgun",
+      "name": "Ma's Shotgun",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "mac_10": {
+      "card": "res://assets/packs/cls_s1/equipment/mac_10.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "mac_10",
+      "name": "MAC-10",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "mana_blast": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/mana_blast.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 1,
+        "starting": 1
+      },
+      "dice": 1,
+      "door_open": null,
+      "dual": true,
+      "id": "mana_blast",
+      "keywords": [],
+      "name": "Mana Blast",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "combat_spell",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "martens": {
+      "card": "res://assets/packs/cls_s1/equipment/martens.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "martens",
+      "name": "Martens",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "molotov": {
+      "card": "res://assets/packs/cls_s1/equipment/molotov.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "molotov",
+      "name": "Molotov",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "moog": {
+      "card": "res://assets/packs/cls_s1/equipment/moog.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "moog",
+      "name": "Moog",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "mp5": {
+      "card": "res://assets/packs/cls_s1/equipment/mp5.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "mp5",
+      "name": "MP5",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "nailbat": {
+      "card": "res://assets/packs/cls_s1/equipment/nailbat.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "nailbat",
+      "name": "Nailbat",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "nails": {
+      "card": "res://assets/packs/cls_s1/equipment/nails.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "nails",
+      "name": "Nails",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "nico_special": {
+      "card": "res://assets/packs/cls_s1/equipment/nico_special.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "nico_special",
+      "name": "Nico Special",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "night_stick": {
+      "card": "res://assets/packs/cls_s1/equipment/night_stick.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "night_stick",
+      "name": "Night Stick",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "orcish_crossbow": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/orcish_crossbow.webp",
+      "count_total": 1,
+      "damage": null,
+      "deck": {
+        "vault": 1
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "orcish_crossbow",
+      "keywords": [
+        "vault",
+        "bolts"
+      ],
+      "name": "Orcish Crossbow",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "hand",
+      "special": "Ranged mode: 1 Action to reload, free reload in End Phase. Melee mode does not require reload.",
+      "type": "melee+ranged",
+      "unverified_fields": [
+        "noisy"
+      ],
+      "verified": false
+    },
+    "pa_s_gun": {
+      "card": "res://assets/packs/cls_s1/equipment/pa_s_gun.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "pa_s_gun",
+      "name": "Pa's Gun",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "pan": {
+      "card": "res://assets/packs/cls_s1/equipment/pan.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "pan",
+      "name": "Pan",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "pink_mp4": {
+      "card": "res://assets/packs/cls_s1/equipment/pink_mp4.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "pink_mp4",
+      "name": "Pink MP4",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "pistol": {
+      "card": "res://assets/packs/cls_s1/equipment/pistol.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "pistol",
+      "name": "Pistol",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "plate_armor": {
+      "accuracy": null,
+      "armor": 3,
+      "card": "res://assets/packs/fan_bp/equipment/plate_armor.webp",
+      "count_total": 1,
+      "damage": null,
+      "deck": {
+        "standard": 1
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "plate_armor",
+      "keywords": [],
+      "name": "Plate Armor",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "body",
+      "special": "Armor roll succeeds on 3+ per Wound.",
+      "type": "armor",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "plenty_of_ammo_bullets": {
+      "card": "res://assets/packs/cls_s1/equipment/plenty_of_ammo_bullets.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "plenty_of_ammo_bullets",
+      "name": "Plenty of Ammo (Bullets)",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "plenty_of_ammo_shells": {
+      "card": "res://assets/packs/cls_s1/equipment/plenty_of_ammo_shells.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "plenty_of_ammo_shells",
+      "name": "Plenty of Ammo (Shells)",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "plenty_of_arrows": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/plenty_of_arrows.webp",
+      "count_total": 3,
+      "damage": null,
+      "deck": {
+        "standard": 3
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "plenty_of_arrows",
+      "keywords": [],
+      "name": "Plenty Of Arrows",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "backpack",
+      "special": "May re-roll all Ranged Attacks once with weapons with the Arrows keyword; new result replaces previous. Applies by keyword, not a named weapon list.",
+      "type": "item",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "plenty_of_bolts": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/plenty_of_bolts.webp",
+      "count_total": 3,
+      "damage": null,
+      "deck": {
+        "standard": 3
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "plenty_of_bolts",
+      "keywords": [],
+      "name": "Plenty Of Bolts",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "backpack",
+      "special": "May re-roll all Ranged Attacks once with weapons with the Bolts keyword; new result replaces previous. Applies by keyword, not a named weapon list.",
+      "type": "item",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "repeating_crossbow": {
+      "accuracy": 5,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/repeating_crossbow.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 3,
+      "door_open": null,
+      "dual": true,
+      "id": "repeating_crossbow",
+      "keywords": [
+        "bolts"
+      ],
+      "name": "Repeating Crossbow",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "ranged",
+      "unverified_fields": [
+        "noisy"
+      ],
+      "verified": false
+    },
+    "repulse": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/repulse.webp",
+      "count_total": 1,
+      "damage": null,
+      "deck": {
+        "standard": 1
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "repulse",
+      "keywords": [],
+      "name": "Repulse",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "hand",
+      "special": "Once per Turn. Select a target Zone in line of sight, then a destination Zone at Range 1 from it sharing an open path and 1 Zone further from the Survivor; Zombies in target Zone are pushed to destination. Cast at target Actor/Zone within Line of Sight (no numeric range).",
+      "type": "enchantment",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "rifle": {
+      "card": "res://assets/packs/cls_s1/equipment/rifle.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "rifle",
+      "name": "Rifle",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "riot_shield": {
+      "card": "res://assets/packs/cls_s1/equipment/riot_shield.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "riot_shield",
+      "name": "Riot Shield",
+      "packId": "cls_s1",
+      "type": "armor",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "salted_meat": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/salted_meat.webp",
+      "count_total": 2,
+      "damage": null,
+      "deck": {
+        "standard": 2
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "salted_meat",
+      "keywords": [],
+      "name": "Salted Meat",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "backpack",
+      "special": "Discard this card: gain 1 experience point.",
+      "type": "food",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "sawed_off": {
+      "card": "res://assets/packs/cls_s1/equipment/sawed_off.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "sawed_off",
+      "name": "Sawed Off",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "scope": {
+      "card": "res://assets/packs/cls_s1/equipment/scope.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "scope",
+      "name": "Scope",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "searcher": {
+      "card": "res://assets/packs/cls_s1/equipment/searcher.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "searcher",
+      "name": "Searcher",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "shield": {
+      "accuracy": null,
+      "armor": 4,
+      "card": "res://assets/packs/fan_bp/equipment/shield.webp",
+      "count_total": 2,
+      "damage": null,
+      "deck": {
+        "standard": 2
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "shield",
+      "keywords": [],
+      "name": "Shield",
+      "noisy": null,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "hand",
+      "special": "Choose 1: Armor 4+, or re-roll once Armor rolls made with another equipped armor (new result replaces previous).",
+      "type": "shield",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "short_bow": {
+      "accuracy": 3,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/short_bow.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 1,
+        "starting": 1
+      },
+      "dice": 1,
+      "door_open": null,
+      "dual": false,
+      "id": "short_bow",
+      "keywords": [
+        "arrows"
+      ],
+      "name": "Short Bow",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "ranged",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "short_sword": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/short_sword.webp",
+      "count_total": 4,
+      "damage": 1,
+      "deck": {
+        "standard": 1,
+        "starting": 3
+      },
+      "dice": 1,
+      "door_open": {
+        "can_open": true,
+        "noisy": true,
+        "note": "Roll weapon dice; door opens if any die >= accuracy. Noise token placed.",
+        "requires_roll": true
+      },
+      "dual": true,
+      "id": "short_sword",
+      "keywords": [],
+      "name": "Short Sword",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 0,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "shotgun": {
+      "card": "res://assets/packs/cls_s1/equipment/shotgun.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "shotgun",
+      "name": "Shotgun",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "sniper": {
+      "card": "res://assets/packs/cls_s1/equipment/sniper.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "sniper",
+      "name": "Sniper",
+      "packId": "cls_s1",
+      "type": "companion",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "spare_change": {
+      "card": "res://assets/packs/cls_s1/equipment/spare_change.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "spare_change",
+      "name": "Spare Change",
+      "packId": "cls_s1",
+      "type": "item",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "spas_12": {
+      "card": "res://assets/packs/cls_s1/equipment/spas_12.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "spas_12",
+      "name": "SPAS 12",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "speed": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/speed.webp",
+      "count_total": 1,
+      "damage": null,
+      "deck": {
+        "standard": 1
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "speed",
+      "keywords": [],
+      "name": "Speed",
+      "noisy": true,
+      "packId": "fan_bp",
+      "range_max": null,
+      "range_min": null,
+      "slot": "hand",
+      "special": "Once per Turn. Select a Survivor in a Zone without Zombies; he may immediately perform a Move Action of up to 2 Zones. Cast at target Actor/Zone within Line of Sight (no numeric range).",
+      "type": "enchantment",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "sub_mg": {
+      "card": "res://assets/packs/cls_s1/equipment/sub_mg.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "sub_mg",
+      "name": "Sub MG",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "sweet_sisters": {
+      "card": "res://assets/packs/cls_s1/equipment/sweet_sisters.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "sweet_sisters",
+      "name": "Sweet Sisters",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "sword": {
+      "accuracy": 4,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/sword.webp",
+      "count_total": 2,
+      "damage": 1,
+      "deck": {
+        "standard": 2
+      },
+      "dice": 2,
+      "door_open": {
+        "can_open": true,
+        "noisy": true,
+        "note": "Roll weapon dice; door opens if any die >= accuracy. Noise token placed.",
+        "requires_roll": true
+      },
+      "dual": true,
+      "id": "sword",
+      "keywords": [],
+      "name": "Sword",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 0,
+      "range_min": 0,
+      "slot": "hand",
+      "special": null,
+      "type": "melee",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "the_holy_pan": {
+      "card": "res://assets/packs/cls_s1/equipment/the_holy_pan.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "the_holy_pan",
+      "name": "The Holy Pan",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "the_zombicider": {
+      "card": "res://assets/packs/cls_s1/equipment/the_zombicider.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "the_zombicider",
+      "name": "The Zombicider",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "thompson": {
+      "card": "res://assets/packs/cls_s1/equipment/thompson.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "thompson",
+      "name": "Thompson",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "torch": {
+      "accuracy": null,
+      "armor": null,
+      "card": "res://assets/packs/fan_bp/equipment/torch.webp",
+      "count_total": 4,
+      "damage": null,
+      "deck": {
+        "standard": 4
+      },
+      "dice": null,
+      "door_open": null,
+      "dual": false,
+      "id": "torch",
+      "keywords": [],
+      "name": "Torch",
+      "noisy": false,
+      "packId": "fan_bp",
+      "range_max": 1,
+      "range_min": 0,
+      "slot": "hand",
+      "special": "Draw two cards when Searching. Spend an Action, discard Torch from Hand and select a Dragon Bile token at Range 0-1: resolve Dragon Fire (no Noise). No melee combat stats and no door-opening symbol.",
+      "type": "item",
+      "unverified_fields": [],
+      "verified": true
+    },
+    "uber_shield": {
+      "card": "res://assets/packs/cls_s1/equipment/uber_shield.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "uber_shield",
+      "name": "Uber Shield",
+      "packId": "cls_s1",
+      "type": "armor",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "water": {
+      "card": "res://assets/packs/cls_s1/equipment/water.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "water",
+      "name": "Water",
+      "packId": "cls_s1",
+      "type": "food",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "winchester": {
+      "card": "res://assets/packs/cls_s1/equipment/winchester.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "winchester",
+      "name": "Winchester",
+      "packId": "cls_s1",
+      "type": "weapon",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    },
+    "wounded": {
+      "card": "res://assets/packs/cls_s1/equipment/wounded.webp",
+      "count_total": null,
+      "deck": null,
+      "id": "wounded",
+      "name": "Wounded",
+      "packId": "cls_s1",
+      "type": "wound",
+      "unverified_fields": [
+        "count_total",
+        "deck",
+        "set",
+        "door_open"
+      ],
+      "verified": true
+    }
+  },
+  "totalItems": 94
+}

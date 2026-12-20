@@ -13,10 +13,10 @@ corner_radius_top_left = 8
 corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
-content_margin_left = 14.0
-content_margin_top = 10.0
-content_margin_right = 14.0
-content_margin_bottom = 10.0
+content_margin_left = 12.0
+content_margin_top = 8.0
+content_margin_right = 12.0
+content_margin_bottom = 8.0
 
 [node name="MainMenu" type="Control"]
 layout_mode = 3
@@ -50,29 +50,35 @@ theme_override_constants/margin_bottom = 12
 
 [node name="RootVBox" type="VBoxContainer" parent="SafeMargin"]
 layout_mode = 2
-theme_override_constants/separation = 12
+theme_override_constants/separation = 10
 
 [node name="HeaderBar" type="HBoxContainer" parent="SafeMargin/RootVBox"]
 layout_mode = 2
+theme_override_constants/separation = 10
 
 [node name="LblTitle" type="Label" parent="SafeMargin/RootVBox/HeaderBar"]
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.95, 0.97, 1, 1)
-theme_override_font_sizes/font_size = 22
-text = "ZOMBICIDE TACTICAL ENGINE  |  GODOT 4.7.2 (STEP 0 SKELETON)"
+theme_override_font_sizes/font_size = 20
+text = "ZOMBICIDE TACTICAL ENGINE  |  GODOT 4.7.2"
+
+[node name="BtnResume" type="Button" parent="SafeMargin/RootVBox/HeaderBar"]
+visible = false
+layout_mode = 2
+text = "Resume Saved Match"
 
 [node name="LblMeta" type="Label" parent="SafeMargin/RootVBox/HeaderBar"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.62, 0.74, 0.88, 1)
-theme_override_font_sizes/font_size = 14
-text = "Viewport 1280x720 | Offline Mode"
+theme_override_font_sizes/font_size = 13
+text = "Offline PCK"
 
 [node name="RealmGrid" type="GridContainer" parent="SafeMargin/RootVBox"]
 layout_mode = 2
 size_flags_vertical = 3
-theme_override_constants/h_separation = 12
-theme_override_constants/v_separation = 12
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
 columns = 3
 
 [node name="CardS1" type="PanelContainer" parent="SafeMargin/RootVBox/RealmGrid"]
@@ -87,16 +93,21 @@ theme_override_constants/separation = 6
 
 [node name="Title" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardS1/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "Classic Season 1 [P1]"
+theme_override_font_sizes/font_size = 17
+text = "Classic Season 1 [READY]"
 
 [node name="Desc" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardS1/VBox"]
 layout_mode = 2
+size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.72, 0.8, 0.9, 1)
-theme_override_font_sizes/font_size = 13
-text = "18/18 Tiles JSON | 11 Missions | 42 Spawn Cards
-Status: Step 0 Architecture Ready"
+theme_override_font_sizes/font_size = 12
+text = "18/18 Tiles | 11 Missions | 42 Spawn Cards | Bundled Offline"
 autowrap_mode = 3
+
+[node name="BtnOpen" type="Button" parent="SafeMargin/RootVBox/RealmGrid/CardS1/VBox"]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "Select Classic S1 Mission"
 
 [node name="CardBP" type="PanelContainer" parent="SafeMargin/RootVBox/RealmGrid"]
 layout_mode = 2
@@ -110,16 +121,21 @@ theme_override_constants/separation = 6
 
 [node name="Title" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardBP/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "Black Plague [P1]"
+theme_override_font_sizes/font_size = 17
+text = "Black Plague [READY]"
 
 [node name="Desc" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardBP/VBox"]
 layout_mode = 2
+size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.72, 0.8, 0.9, 1)
-theme_override_font_sizes/font_size = 13
-text = "18/18 Tiles JSON | 11 Quests | 54 Spawn Cards
-Status: Step 0 Architecture Ready"
+theme_override_font_sizes/font_size = 12
+text = "18/18 Tiles | 11 Quests | 54 Spawn Cards | Bundled Offline"
 autowrap_mode = 3
+
+[node name="BtnOpen" type="Button" parent="SafeMargin/RootVBox/RealmGrid/CardBP/VBox"]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "Select Black Plague Quest"
 
 [node name="CardGH" type="PanelContainer" parent="SafeMargin/RootVBox/RealmGrid"]
 layout_mode = 2
@@ -133,15 +149,14 @@ theme_override_constants/separation = 6
 
 [node name="Title" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardGH/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
+theme_override_font_sizes/font_size = 17
 text = "GH / WB / F&F [P2]"
 
 [node name="Desc" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardGH/VBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6, 0.68, 0.78, 1)
-theme_override_font_sizes/font_size = 13
-text = "32 Tiles JSON (GH 18 + WB 4 + F&F 10)
-Status: Queued for Phase 2"
+theme_override_font_sizes/font_size = 12
+text = "32 Tiles JSON Indexed | Assets Queued for Phase 2"
 autowrap_mode = 3
 
 [node name="CardWD" type="PanelContainer" parent="SafeMargin/RootVBox/RealmGrid"]
@@ -156,15 +171,14 @@ theme_override_constants/separation = 6
 
 [node name="Title" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardWD/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "Western / White Death [P3]"
+theme_override_font_sizes/font_size = 17
+text = "Western / White Death [UNSUPPORTED]"
 
 [node name="Desc" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardWD/VBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6, 0.68, 0.78, 1)
-theme_override_font_sizes/font_size = 13
-text = "Western Train JSON Ready | WD Zones Unannotated
-Status: Queued for Phase 3"
+theme_override_font_sizes/font_size = 12
+text = "Zone JSON Missing | Spawn Unverified"
 autowrap_mode = 3
 
 [node name="CardSciFi" type="PanelContainer" parent="SafeMargin/RootVBox/RealmGrid"]
@@ -179,15 +193,14 @@ theme_override_constants/separation = 6
 
 [node name="Title" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardSciFi/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "Sci-Fi Invader [P4]"
+theme_override_font_sizes/font_size = 17
+text = "Sci-Fi Invader [UNSUPPORTED]"
 
 [node name="Desc" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardSciFi/VBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6, 0.68, 0.78, 1)
-theme_override_font_sizes/font_size = 13
-text = "O2 / Terrain JSON Ready | 36 Equip Art Missing
-Status: Queued for Phase 4"
+theme_override_font_sizes/font_size = 12
+text = "Zone JSON Missing | 36 Equip Art Missing"
 autowrap_mode = 3
 
 [node name="CardM2E" type="PanelContainer" parent="SafeMargin/RootVBox/RealmGrid"]
@@ -202,15 +215,14 @@ theme_override_constants/separation = 6
 
 [node name="Title" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardM2E/VBox"]
 layout_mode = 2
-theme_override_font_sizes/font_size = 18
-text = "Modern 2nd Edition [P5]"
+theme_override_font_sizes/font_size = 17
+text = "Modern 2nd Edition [UNSUPPORTED]"
 
 [node name="Desc" type="Label" parent="SafeMargin/RootVBox/RealmGrid/CardM2E/VBox"]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.6, 0.68, 0.78, 1)
-theme_override_font_sizes/font_size = 13
-text = "Reserved (Lowest Priority) | Spawn Unverified
-Status: Queued for Phase 5"
+theme_override_font_sizes/font_size = 12
+text = "Lowest Priority | Zone JSON & Spawn Unverified"
 autowrap_mode = 3
 
 [node name="FooterBar" type="HBoxContainer" parent="SafeMargin/RootVBox"]
@@ -220,5 +232,5 @@ layout_mode = 2
 layout_mode = 2
 size_flags_horizontal = 3
 theme_override_colors/font_color = Color(0.55, 0.68, 0.82, 1)
-theme_override_font_sizes/font_size = 13
-text = "Data: step0-skeleton | Save: user:// (Atomic + SHA-256 + .bak)"
+theme_override_font_sizes/font_size = 12
+text = "Data: ... | Save: user:// (Atomic + SHA-256 + .bak)"

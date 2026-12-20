@@ -1,0 +1,2405 @@
+{
+  "canonicalDriveDate": "2026-12-19",
+  "packs": {
+    "cls_s1": {
+      "cardCount": 42,
+      "cards": [
+        {
+          "card_number": 1,
+          "category": "standard",
+          "id": "cls_s1_spawn_001",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_001.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 2,
+          "category": "standard",
+          "id": "cls_s1_spawn_002",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_002.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 6,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 3,
+          "category": "standard",
+          "id": "cls_s1_spawn_003",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_003.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 4,
+          "category": "standard",
+          "id": "cls_s1_spawn_004",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_004.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 5,
+          "category": "standard",
+          "id": "cls_s1_spawn_005",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_005.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 6,
+          "category": "standard",
+          "id": "cls_s1_spawn_006",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_006.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 7,
+          "category": "standard",
+          "id": "cls_s1_spawn_007",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_007.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 8,
+          "category": "standard",
+          "id": "cls_s1_spawn_008",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_008.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 9,
+          "category": "standard",
+          "id": "cls_s1_spawn_009",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_009.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 10,
+          "category": "standard",
+          "id": "cls_s1_spawn_010",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_010.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 11,
+          "category": "standard",
+          "id": "cls_s1_spawn_011",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_011.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 12,
+          "category": "standard",
+          "id": "cls_s1_spawn_012",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_012.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 13,
+          "category": "standard",
+          "id": "cls_s1_spawn_013",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_013.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 14,
+          "category": "standard",
+          "id": "cls_s1_spawn_014",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_014.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 6,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 15,
+          "category": "standard",
+          "id": "cls_s1_spawn_015",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_015.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 16,
+          "category": "standard",
+          "id": "cls_s1_spawn_016",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_016.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 17,
+          "category": "standard",
+          "id": "cls_s1_spawn_017",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_017.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "fatty"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 18,
+          "category": "standard",
+          "id": "cls_s1_spawn_018",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_018.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 19,
+          "category": "standard",
+          "id": "cls_s1_spawn_019",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_019.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 20,
+          "category": "standard",
+          "id": "cls_s1_spawn_020",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_020.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 21,
+          "category": "standard",
+          "id": "cls_s1_spawn_021",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_021.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 22,
+          "category": "standard",
+          "id": "cls_s1_spawn_022",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_022.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 23,
+          "category": "standard",
+          "id": "cls_s1_spawn_023",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_023.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 24,
+          "category": "standard",
+          "id": "cls_s1_spawn_024",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_024.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 25,
+          "category": "standard",
+          "id": "cls_s1_spawn_025",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_025.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 26,
+          "category": "standard",
+          "id": "cls_s1_spawn_026",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_026.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 27,
+          "category": "standard",
+          "id": "cls_s1_spawn_027",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_027.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 28,
+          "category": "standard",
+          "id": "cls_s1_spawn_028",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_028.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "abomination"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 29,
+          "category": "standard",
+          "id": "cls_s1_spawn_029",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_029.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "red": {
+              "count": 6,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 30,
+          "category": "standard",
+          "id": "cls_s1_spawn_030",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_030.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 6,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 1,
+              "zombie_type": "abomination"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 31,
+          "category": "standard",
+          "id": "cls_s1_spawn_031",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_031.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "runner"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 8,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 32,
+          "category": "standard",
+          "id": "cls_s1_spawn_032",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_032.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "fatty"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 33,
+          "category": "standard",
+          "id": "cls_s1_spawn_033",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_033.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 34,
+          "category": "standard",
+          "id": "cls_s1_spawn_034",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_034.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 35,
+          "category": "standard",
+          "id": "cls_s1_spawn_035",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_035.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "runner"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": 4,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "fatty"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 36,
+          "category": "standard",
+          "id": "cls_s1_spawn_036",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_036.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "abomination"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "IT'S TIME TO KICK SOME BUTT!",
+          "uncertain": false
+        },
+        {
+          "card_number": 37,
+          "category": "extra_activation_walkers",
+          "id": "cls_s1_spawn_037",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_037.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "JUST WHEN YOU THOUGHT THINGS COULDN'T GET ANY WORSE!",
+          "uncertain": false
+        },
+        {
+          "card_number": 38,
+          "category": "extra_activation_walkers",
+          "id": "cls_s1_spawn_038",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_038.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "walker"
+            },
+            "red": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "walker"
+            },
+            "yellow": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "JUST WHEN YOU THOUGHT THINGS COULDN'T GET ANY WORSE!",
+          "uncertain": false
+        },
+        {
+          "card_number": 39,
+          "category": "extra_activation_fatties",
+          "id": "cls_s1_spawn_039",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_039.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "fatty"
+            },
+            "red": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "fatty"
+            }
+          },
+          "special_text": null,
+          "title": "JUST WHEN YOU THOUGHT THINGS COULDN'T GET ANY WORSE!",
+          "uncertain": false
+        },
+        {
+          "card_number": 40,
+          "category": "extra_activation_runners",
+          "id": "cls_s1_spawn_040",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_040.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": null
+            },
+            "orange": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": null,
+              "effect": "1 extra turn",
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "JUST WHEN YOU THOUGHT THINGS COULDN'T GET ANY WORSE!",
+          "uncertain": false
+        },
+        {
+          "card_number": 41,
+          "category": "manhole",
+          "id": "cls_s1_spawn_041",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_041.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "red": {
+              "count": 1,
+              "zombie_type": "runner"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "walker"
+            }
+          },
+          "special_text": null,
+          "title": "SEWERS LOCATED ON A TILE WITH AT LEAST ONE CHARACTER WILL SPAWN:",
+          "uncertain": false
+        },
+        {
+          "card_number": 42,
+          "category": "manhole",
+          "id": "cls_s1_spawn_042",
+          "image": "res://assets/packs/cls_s1/spawn/cls_s1_spawn_042.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "runner"
+            },
+            "red": {
+              "count": 1,
+              "zombie_type": "fatty"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "runner"
+            }
+          },
+          "special_text": null,
+          "title": "SEWERS LOCATED ON A TILE WITH AT LEAST ONE CHARACTER WILL SPAWN:",
+          "uncertain": false
+        }
+      ],
+      "packId": "cls_s1",
+      "verifiedComplete": true
+    },
+    "fan_bp": {
+      "cardCount": 54,
+      "cards": [
+        {
+          "card_number": 1,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_001",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_001.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": "Nothing in sight!"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 2,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_002",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_002.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": "Nothing in sight!"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 3,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_003",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_003.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": "Nothing in sight!"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 4,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_004",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_004.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 5,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_005",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_005.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 6,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_006",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_006.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 7,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_007",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_007.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 8,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_008",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_008.webp",
+          "rows": {
+            "blue": {
+              "count": 3,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 9,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_009",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_009.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 10,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_010",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_010.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 11,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_011",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_011.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Runner"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 12,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_012",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_012.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Runner"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 13,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_013",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_013.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 14,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_014",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_014.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 15,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_015",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_015.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            },
+            "red": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 16,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_016",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_016.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 17,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_017",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_017.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 18,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_018",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_018.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Runner"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 19,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_019",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_019.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 20,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_020",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_020.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 21,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_021",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_021.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 8,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 22,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_022",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_022.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 23,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_023",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_023.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Runner"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 24,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_024",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_024.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 25,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_025",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_025.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 26,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_026",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_026.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 27,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_027",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_027.webp",
+          "rows": {
+            "blue": {
+              "count": 2,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            },
+            "red": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 28,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_028",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_028.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 1,
+              "zombie_type": "Abomination"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 29,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_029",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_029.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 30,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_030",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_030.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Runner"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 31,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_031",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_031.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 32,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_032",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_032.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 6,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 1,
+              "zombie_type": "Runner"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 33,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_033",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_033.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Walker"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Runner"
+            },
+            "red": {
+              "count": 8,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 34,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_034",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_034.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 2,
+              "zombie_type": "Fatty"
+            },
+            "red": {
+              "count": 7,
+              "zombie_type": "Walker"
+            },
+            "yellow": {
+              "count": 2,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 35,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_035",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_035.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Runner"
+            },
+            "orange": {
+              "count": 4,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Fatty"
+            },
+            "yellow": {
+              "count": 4,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 36,
+          "category": "standard_invasion",
+          "id": "fan_bp_spawn_036",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_036.webp",
+          "rows": {
+            "blue": {
+              "count": 1,
+              "zombie_type": "Fatty"
+            },
+            "orange": {
+              "count": 5,
+              "zombie_type": "Walker"
+            },
+            "red": {
+              "count": 3,
+              "zombie_type": "Runner"
+            },
+            "yellow": {
+              "count": 3,
+              "zombie_type": "Walker"
+            }
+          },
+          "special_text": null,
+          "title": "Standard Zombies Invasion",
+          "uncertain": false
+        },
+        {
+          "card_number": 37,
+          "category": "extra_activation",
+          "id": "fan_bp_spawn_037",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_037.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": "No one"
+            },
+            "orange": {
+              "count": null,
+              "zombie_type": "All Standard Walkers"
+            },
+            "red": {
+              "count": null,
+              "zombie_type": "All Standard Walkers"
+            },
+            "yellow": {
+              "count": null,
+              "zombie_type": "All Standard Walkers"
+            }
+          },
+          "special_text": null,
+          "title": "1 Extra Activation",
+          "uncertain": false
+        },
+        {
+          "card_number": 38,
+          "category": "extra_activation",
+          "id": "fan_bp_spawn_038",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_038.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": "No one"
+            },
+            "orange": {
+              "count": null,
+              "zombie_type": "All Standard Walkers"
+            },
+            "red": {
+              "count": null,
+              "zombie_type": "All Standard Walkers"
+            },
+            "yellow": {
+              "count": null,
+              "zombie_type": "All Standard Walkers"
+            }
+          },
+          "special_text": null,
+          "title": "1 Extra Activation",
+          "uncertain": false
+        },
+        {
+          "card_number": 39,
+          "category": "extra_activation",
+          "id": "fan_bp_spawn_039",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_039.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": "No one"
+            },
+            "orange": {
+              "count": null,
+              "zombie_type": "All Standard Fatties"
+            },
+            "red": {
+              "count": null,
+              "zombie_type": "All Standard Fatties"
+            },
+            "yellow": {
+              "count": null,
+              "zombie_type": "All Standard Fatties"
+            }
+          },
+          "special_text": null,
+          "title": "1 Extra Activation",
+          "uncertain": false
+        },
+        {
+          "card_number": 40,
+          "category": "extra_activation",
+          "id": "fan_bp_spawn_040",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_040.webp",
+          "rows": {
+            "blue": {
+              "count": 0,
+              "zombie_type": "No one"
+            },
+            "orange": {
+              "count": null,
+              "zombie_type": "All Standard Runners"
+            },
+            "red": {
+              "count": null,
+              "zombie_type": "All Standard Runners"
+            },
+            "yellow": {
+              "count": null,
+              "zombie_type": "All Standard Runners"
+            }
+          },
+          "special_text": null,
+          "title": "1 Extra Activation",
+          "uncertain": false
+        },
+        {
+          "card_number": 41,
+          "category": "necromancer",
+          "id": "fan_bp_spawn_041",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_041.webp",
+          "rows": null,
+          "special_text": "Spawn a Necromancer (with its Necromancer Spawn Zone). All Necromancers already on the board gain an Extra Activation.",
+          "title": "Necromancer!",
+          "uncertain": false
+        },
+        {
+          "card_number": 42,
+          "category": "necromancer",
+          "id": "fan_bp_spawn_042",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_042.webp",
+          "rows": null,
+          "special_text": "Spawn a Necromancer (with its Necromancer Spawn Zone). All Necromancers already on the board gain an Extra Activation.",
+          "title": "Necromancer!",
+          "uncertain": false
+        },
+        {
+          "card_number": 43,
+          "category": "necromancer",
+          "id": "fan_bp_spawn_043",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_043.webp",
+          "rows": null,
+          "special_text": "Spawn a Necromancer (with its Necromancer Spawn Zone). All Necromancers already on the board gain an Extra Activation.",
+          "title": "Necromancer!",
+          "uncertain": false
+        },
+        {
+          "card_number": 44,
+          "category": "necromancer",
+          "id": "fan_bp_spawn_044",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_044.webp",
+          "rows": null,
+          "special_text": "Spawn a Necromancer (with its Necromancer Spawn Zone). All Necromancers already on the board gain an Extra Activation.",
+          "title": "Necromancer!",
+          "uncertain": false
+        },
+        {
+          "card_number": 45,
+          "category": "necromancer",
+          "id": "fan_bp_spawn_045",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_045.webp",
+          "rows": null,
+          "special_text": "Spawn a Necromancer (with its Necromancer Spawn Zone). All Necromancers already on the board gain an Extra Activation.",
+          "title": "Necromancer!",
+          "uncertain": false
+        },
+        {
+          "card_number": 46,
+          "category": "necromancer",
+          "id": "fan_bp_spawn_046",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_046.webp",
+          "rows": null,
+          "special_text": "Spawn a Necromancer (with its Necromancer Spawn Zone). All Necromancers already on the board gain an Extra Activation.",
+          "title": "Necromancer!",
+          "uncertain": false
+        },
+        {
+          "card_number": 47,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_047",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_047.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        },
+        {
+          "card_number": 48,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_048",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_048.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        },
+        {
+          "card_number": 49,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_049",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_049.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        },
+        {
+          "card_number": 50,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_050",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_050.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        },
+        {
+          "card_number": 51,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_051",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_051.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        },
+        {
+          "card_number": 52,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_052",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_052.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        },
+        {
+          "card_number": 53,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_053",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_053.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        },
+        {
+          "card_number": 54,
+          "category": "double_spawn",
+          "id": "fan_bp_spawn_054",
+          "image": "res://assets/packs/fan_bp/spawn/fan_bp_spawn_054.webp",
+          "rows": null,
+          "special_text": "Don't Spawn Zombies here. Spawn two Zombie cards on the next Zone.",
+          "title": "Double Spawn!",
+          "uncertain": false
+        }
+      ],
+      "packId": "fan_bp",
+      "verifiedComplete": true
+    },
+    "fan_special": {
+      "missingCardRange": "#267-#284 (18 cards missing)",
+      "packId": "fan_special",
+      "verifiedComplete": false
+    },
+    "m2e_core": {
+      "packId": "m2e_core",
+      "reason": "FULL_DECK_UNVERIFIED",
+      "verifiedComplete": false
+    },
+    "sci_core": {
+      "packId": "sci_core",
+      "reason": "FULL_DECK_UNVERIFIED",
+      "verifiedComplete": false
+    },
+    "wes_core": {
+      "packId": "wes_core",
+      "reason": "FULL_DECK_UNVERIFIED",
+      "verifiedComplete": false
+    }
+  }
+}

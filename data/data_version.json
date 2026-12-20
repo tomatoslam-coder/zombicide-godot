@@ -1,0 +1,10 @@
+{
+  "bundledP1Packs": [
+    "fan_bp",
+    "cls_s1"
+  ],
+  "canonicalDriveDate": "2026-12-19",
+  "converterVersion": "1.0.0",
+  "dataVersion": "2026-12-19.d58ebd77",
+  "manifestSha256Short": "d58ebd77"
+}
