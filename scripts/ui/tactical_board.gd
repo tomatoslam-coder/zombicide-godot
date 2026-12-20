@@ -182,16 +182,67 @@ func _update_footer() -> void:
 	]
 
 
+func _run_zombie_and_spawn_demo() -> void:
+	if board_canvas.graph == null:
+		return
+	var g: MovementGraph = board_canvas.graph
+	var pack_id := str(GameState.current_state.get("packId", "fan_bp"))
+	var survivors := [{"id": "fan_clovis", "zoneId": board_canvas.active_survivor_zone, "eliminated": false}]
+	# Demonstrate ZombieAI LOS/Noise pathfinding from 9R_z_s1 toward survivors in 9R_z_s3
+	var z_step := ZombieAI.choose_target_steps(g, "9R_z_s1", survivors, {}, "ZOMBIE")
+	var step_summary := "Zombie[9R_z_s1] -> %s (%s)" % [
+		str(z_step.get("firstSteps", [])),
+		str(z_step.get("reason", ""))
+	]
+	# Demonstrate deterministic SpawnManager draw from real BP 54-card deck + immediate atomic save
+	var bp_cards := DataRegistry.get_pack_spawn_cards(pack_id)
+	var by_id := {}
+	for c in bp_cards:
+		by_id[str(c.get("id", ""))] = c
+	var sp_st := SpawnManager.create_deck_state(bp_cards, 20261220)
+	var sp_zones := ["9R_z_s1", "4V_z_s1"]
+	var drawn_res := SpawnManager.step_next_spawn_zone(sp_st, sp_zones, "blue", by_id)
+	var ev: Dictionary = drawn_res["events"][0] if not drawn_res["events"].is_empty() else {}
+	if not ev.is_empty():
+		var card_obj: Dictionary = by_id.get(str(ev["cardId"]), {})
+		var sp_tex := DataRegistry.load_texture_by_res_path(card_obj.get("image"))
+		if sp_tex:
+			tex_spawn_card.texture = sp_tex
+
+	# Persist mid-spawn state immediately via atomic SaveManager
+	GameState.current_state["phase"] = "ZOMBIE_SPAWN_PHASE"
+	GameState.current_state["spawnState"] = sp_st
+	SaveManager.save_now(GameState.current_state)
+
+	lbl_preflight.text = "ZOMBIE PHASE | Seed:20261220 | Drawn:1/2"
+	lbl_move_info.text = "%s | Spawn[%s]: %s (%s x%d)" % [
+		step_summary,
+		str(ev.get("zoneId", "")),
+		str(ev.get("title", "")),
+		str(ev.get("zombieType", "")),
+		int(ev.get("count", 0))
+	]
+	btn_confirm_move.text = "Next Spawn"
+	btn_confirm_move.disabled = false
+	btn_cancel_move.text = "Skip Anim"
+	btn_cancel_move.disabled = false
+	board_canvas.set_movement_preview({}, "")
+
+
 func _handle_cli_args() -> void:
 	var out_path := ""
 	var want_preview := false
+	var want_zombie_phase := false
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--screenshot="):
 			out_path = arg.substr("--screenshot=".length())
 		elif arg == "--preview-move=1":
 			want_preview = true
-	if want_preview and not _reachable.is_empty():
-		# Select the farthest reachable zone (e.g., cross-tile street) to show full multi-step path + Confirm/Cancel
+		elif arg == "--zombie-phase=1":
+			want_zombie_phase = true
+	if want_zombie_phase:
+		_run_zombie_and_spawn_demo()
+	elif want_preview and not _reachable.is_empty():
 		var best_z := ""
 		var best_cost := -1
 		for zid in _reachable:
